@@ -3,6 +3,7 @@ import { ScrollView, View, Text, TouchableOpacity } from 'react-native';
 import { findTopic } from '../data/subjects';
 import { Section, P } from '../components/Section';
 import DynamicDiagram from '../components/DynamicDiagram';
+import TimelineExplorer from '../components/TimelineExplorer';
 import { saveJSON, useBookmarks } from '../storage';
 import { useTheme } from '../theme';
 
@@ -35,6 +36,12 @@ export default function TopicScreen({ route, navigation }) {
         <Section emoji="❓" title="Why it matters"><P>{topic.why}</P></Section>
       )}
 
+      {topic.timeline && (
+        <Section emoji="📜" title="History timeline">
+          <TimelineExplorer spec={topic.timeline} />
+        </Section>
+      )}
+
       {topic.history?.length > 0 && (
         <Section emoji="📜" title="History">
           {topic.history.map((h, i) => (
@@ -51,7 +58,7 @@ export default function TopicScreen({ route, navigation }) {
       )}
 
       {(topic.how?.length > 0 || topic.diagram) && (
-        <Section emoji="⚙️" title="How it works">
+        <Section emoji="⚙️" title={topic.timeline ? 'Scope and tools' : 'How it works'}>
           {topic.diagram && <View style={{ marginBottom: 14 }}><DynamicDiagram spec={topic.diagram} /></View>}
           {topic.how?.map((s, i) => (
             <View key={i} style={{ flexDirection: 'row', marginBottom: 8 }}>

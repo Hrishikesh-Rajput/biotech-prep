@@ -1,7 +1,7 @@
 export default {
   id: 'cb-cell-theory',
-  title: 'History, Scope and Cell Theory',
-  summary: 'How the cell was discovered and why it is the basic unit of life.',
+title: 'Cell Theory',
+summary: 'The three ideas of cell theory and how they were established.',
 
   why: 'Every living thing, from a bacterium to a blue whale, is built from cells. Cell theory gives biology its foundation: diseases, drugs, vaccines, cancer and genetic engineering are all understood and tested at the level of the cell. For a biotechnologist, the cell is the factory, the test subject and often the product.',
 
