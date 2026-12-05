@@ -4,8 +4,13 @@ import { findTopic } from '../data/subjects';
 import { Section, P } from '../components/Section';
 import DynamicDiagram from '../components/DynamicDiagram';
 import TimelineExplorer from '../components/TimelineExplorer';
+import CellAnatomy from '../components/CellAnatomy';
+import CellCrossSection from '../components/CellCrossSection';
+import SizeScale from '../components/SizeScale';
 import { saveJSON, useBookmarks } from '../storage';
 import { useTheme } from '../theme';
+
+const EXPLORERS = { cellAnatomy: CellAnatomy, crossSection: CellCrossSection, sizeScale: SizeScale };
 
 export default function TopicScreen({ route, navigation }) {
   const topic = findTopic(route.params.topicId);
@@ -13,6 +18,7 @@ export default function TopicScreen({ route, navigation }) {
   const { ids, toggle } = useBookmarks();
   const saved = ids.includes(topic.id);
   const fs = settings.fontScale;
+  const Explorer = topic.explorer ? EXPLORERS[topic.explorer.type] : null;
 
   useEffect(() => { saveJSON('lastRead', topic.id); }, [topic.id]);
 
@@ -34,6 +40,12 @@ export default function TopicScreen({ route, navigation }) {
 
       {topic.why && (
         <Section emoji="❓" title="Why it matters"><P>{topic.why}</P></Section>
+      )}
+
+      {Explorer && (
+        <Section emoji="🎛️" title={topic.explorer.title}>
+          <Explorer spec={topic.explorer} />
+        </Section>
       )}
 
       {topic.timeline && (
