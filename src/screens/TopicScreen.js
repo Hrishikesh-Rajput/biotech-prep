@@ -1,0 +1,85 @@
+import React, { useEffect, useLayoutEffect } from 'react';
+import { ScrollView, View, Text, TouchableOpacity } from 'react-native';
+import { findTopic } from '../data/subjects';
+import { Section, P } from '../components/Section';
+import DynamicDiagram from '../components/DynamicDiagram';
+import { saveJSON, useBookmarks } from '../storage';
+import { useTheme } from '../theme';
+
+export default function TopicScreen({ route, navigation }) {
+  const topic = findTopic(route.params.topicId);
+  const { colors, settings } = useTheme();
+  const { ids, toggle } = useBookmarks();
+  const saved = ids.includes(topic.id);
+  const fs = settings.fontScale;
+
+  useEffect(() => { saveJSON('lastRead', topic.id); }, [topic.id]);
+
+  useLayoutEffect(() => {
+    navigation.setOptions({
+      title: topic.title,
+      headerRight: () => (
+        <TouchableOpacity onPress={() => toggle(topic.id)}>
+          <Text style={{ fontSize: 22 }}>{saved ? '⭐' : '☆'}</Text>
+        </TouchableOpacity>
+      ),
+    });
+  }, [navigation, saved, topic.id]);
+
+  return (
+    <ScrollView style={{ backgroundColor: colors.bg }} contentContainerStyle={{ padding: 16, paddingBottom: 60 }}>
+      <Text style={{ color: colors.sub, fontSize: 13 * fs }}>{topic.subjectTitle} › {topic.chapterTitle}</Text>
+      <Text style={{ color: colors.text, fontSize: 24 * fs, fontWeight: '800', marginTop: 4 }}>{topic.title}</Text>
+
+      {topic.why && (
+        <Section emoji="❓" title="Why it matters"><P>{topic.why}</P></Section>
+      )}
+
+      {topic.history?.length > 0 && (
+        <Section emoji="📜" title="History">
+          {topic.history.map((h, i) => (
+            <View key={i} style={{ flexDirection: 'row', marginBottom: 10 }}>
+              <Text style={{ width: 56, color: colors.primary, fontWeight: '800', fontSize: 14 * fs }}>{h.year}</Text>
+              <View style={{ flex: 1 }}><P>{h.event}</P></View>
+            </View>
+          ))}
+        </Section>
+      )}
+
+      {topic.now && (
+        <Section emoji="🌍" title="Where it's used today"><P>{topic.now}</P></Section>
+      )}
+
+      {(topic.how?.length > 0 || topic.diagram) && (
+        <Section emoji="⚙️" title="How it works">
+          {topic.diagram && <View style={{ marginBottom: 14 }}><DynamicDiagram spec={topic.diagram} /></View>}
+          {topic.how?.map((s, i) => (
+            <View key={i} style={{ flexDirection: 'row', marginBottom: 8 }}>
+              <Text style={{ width: 26, color: colors.primary, fontWeight: '800', fontSize: 15 * fs }}>{i + 1}.</Text>
+              <View style={{ flex: 1 }}><P>{s}</P></View>
+            </View>
+          ))}
+        </Section>
+      )}
+
+      {topic.production?.length > 0 && (
+        <Section emoji="🏭" title="Real-life & production use">
+          {topic.production.map((p, i) => (
+            <View key={i} style={{ backgroundColor: colors.card, padding: 12, borderRadius: 10, marginBottom: 10, borderWidth: 1, borderColor: colors.border }}>
+              <Text style={{ color: colors.text, fontWeight: '700', fontSize: 15 * fs, marginBottom: 3 }}>{p.title}</Text>
+              <P>{p.text}</P>
+            </View>
+          ))}
+        </Section>
+      )}
+
+      {topic.keyPoints?.length > 0 && (
+        <Section emoji="✅" title="Key points">
+          <View style={{ backgroundColor: colors.accent, padding: 12, borderRadius: 10 }}>
+            {topic.keyPoints.map((k, i) => <P key={i} style={{ marginBottom: 4 }}>• {k}</P>)}
+          </View>
+        </Section>
+      )}
+    </ScrollView>
+  );
+}
