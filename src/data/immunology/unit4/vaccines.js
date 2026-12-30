@@ -1,0 +1,60 @@
+import { node } from '../../cellbiology/unit4/node';
+
+export default {
+  id: "im-vaccines",
+  title: "Vaccines, Schedules and Herd Immunity",
+  summary: "How vaccines teach the immune system, the types, and how coverage protects a population.",
+  what: "A vaccine contains a harmless form of a pathogen, a part of it, or the genetic instructions for it, and gives active immunity and memory without causing disease. The primary response is slow (lag 5-10 days, mostly IgM then IgG); a booster gives a secondary response that is faster, larger, mainly IgG and of higher affinity. Passive immunisation gives ready-made antibody (immunoglobulin, antitoxin, anti-D, antivenom): it works at once but is short-lived with no memory. Types: live attenuated (BCG, oral polio, MMR, yellow fever; strong and long lasting but unsafe in pregnancy and immunodeficiency), inactivated (Salk polio, rabies, hepatitis A), subunit, recombinant and virus-like particle (hepatitis B from yeast, HPV), toxoid (tetanus, diphtheria), conjugate (Hib, pneumococcal; turns a T-independent polysaccharide into a T-dependent antigen), mRNA (COVID-19 vaccines in lipid nanoparticles), viral vector (ChAdOx1) and DNA (ZyCoV-D). Adjuvants such as alum, MF59, AS01 and CpG make killed and subunit vaccines stronger. The cold chain (2-8 degrees C, never freeze adsorbed vaccines) must stay unbroken. Development goes through pre-clinical tests, phases I, II and III, licensing and phase IV surveillance. Schedules (India's Universal Immunization Programme: BCG, OPV and hepatitis B at birth; pentavalent, rotavirus, IPV and PCV at 6, 10 and 14 weeks; MR at 9-12 months, then boosters) vary and change, so the current official schedule must be checked. Herd immunity protects the unimmune when enough people are immune. R0 is the number of people one case infects in a fully susceptible population. The herd immunity threshold is HIT = 1 - 1/R0, and the vaccination coverage needed is HIT divided by vaccine effectiveness.",
+  why: "Vaccines prevent more disease than any other medical measure, and herd immunity protects people who cannot be vaccinated.",
+  history: [
+    {"year":"1796","event":"Edward Jenner uses cowpox material to protect against smallpox."},
+    {"year":"1885","event":"Louis Pasteur gives the first rabies vaccine to a boy."},
+    {"year":"1980","event":"WHO declares smallpox eradicated."},
+  ],
+  now: "mRNA and vector vaccines were developed within a year for COVID-19, and HPV and hepatitis B vaccines prevent cancers.",
+  how: [
+    "Active immunity: the vaccine antigen is taken up by APCs, which activate helper T cells and B cells; plasma cells make antibody and memory cells stay for later.",
+    "Booster doses (at least 4 weeks after the first) give a secondary response, so killed, subunit and toxoid vaccines need them (tetanus every 10 years).",
+    "Recombinant hepatitis B vaccine: clone the HBsAg gene into yeast, ferment, purify, let the protein form 22 nm particles, adsorb on alum and store at 2-8 degrees C.",
+    "mRNA and vector vaccines make the cell produce the antigen itself, so it is shown on both MHC I and MHC II (CD8, CD4 and antibody responses).",
+    "Herd immunity threshold: HIT = 1 - 1/R0 (as a percentage of the population that must be immune).",
+    "Coverage needed = HIT divided by effectiveness E. Worked example: measles R0 = 15, HIT = 1 - 1/15 = 93.33 percent; with E = 97 percent, coverage = 93.33 / 0.97 = 96.22 percent, so about 96 percent must be vaccinated.",
+  ],
+  production: [
+    {"title":"Disease control","text":"Eradication of smallpox (1980) and wild polio types 2 and 3; India was certified polio-free in 2014."},
+    {"title":"Cancer prevention","text":"Hepatitis B vaccine prevents liver cancer; HPV vaccine prevents cervical cancer."},
+    {"title":"Programme planning","text":"Polio check: R0 = 6 gives HIT = 83.33 percent; with E = 90 percent, coverage needed = 92.59 percent. Local gaps in coverage still allow outbreaks."},
+  ],
+  keyPoints: [
+    "Vaccine types: live attenuated, inactivated, subunit/recombinant, toxoid, conjugate, mRNA, viral vector, DNA.",
+    "Live vaccines are strong but avoided in pregnancy and immunodeficiency; killed and subunit vaccines need adjuvant and boosters.",
+    "Secondary response: shorter lag (1-3 days), mainly IgG, 10-100 times higher, higher affinity, longer lasting.",
+    "HIT = 1 - 1/R0; coverage needed = HIT / vaccine effectiveness; R0 above 1 means the outbreak grows.",
+    "Passive immunity is immediate but short and has no memory; always check the current official schedule.",
+  ],
+  diagram: {
+    width: 320,
+    height: 380,
+    nodes: [
+      node('n0', 20, 20, 130, 60, "Active vs passive", '#3B82F6', "Active: vaccine antigen; passive: ready antibody.", "Active is slow with memory; passive is fast and short.", "BCG vs anti-D or tetanus immunoglobulin.", "Passive gives no memory."),
+      node('n1', 170, 20, 130, 60, "Live and killed", '#EF4444', "Live attenuated vs inactivated whole pathogen.", "Live: strong, one or two doses; killed: safe, needs boosters.", "MMR and OPV vs Salk and rabies.", "Live avoided in pregnancy."),
+      node('n2', 20, 110, 130, 60, "Subunit and toxoid", '#F59E0B', "Purified protein, VLP or inactivated toxin.", "Safe; needs adjuvant and boosters.", "Hepatitis B, HPV, tetanus.", "Hepatitis B is made in yeast."),
+      node('n3', 170, 110, 130, 60, "Conjugate", '#10B981', "Polysaccharide joined to carrier protein.", "Makes a T-dependent response with memory in infants.", "Hib and pneumococcal PCV.", "Fixes weak T-independent response."),
+      node('n4', 20, 200, 130, 60, "mRNA and vector", '#8B5CF6', "Cell makes the antigen itself.", "Lipid nanoparticle or adenovirus delivers the gene.", "Pfizer, Moderna; Covishield.", "Both MHC I and II presentation."),
+      node('n5', 170, 200, 130, 60, "Schedule", '#3B82F6', "Age-wise plan of doses.", "Birth: BCG, OPV, hep B; 6-10-14 weeks; 9-12 months MR.", "India UIP.", "Intervals of at least 4 weeks; check current schedule."),
+      node('n6', 20, 290, 130, 60, "R0 and HIT", '#EF4444', "R0 = cases per case in a susceptible population.", "HIT = 1 - 1/R0.", "Measles R0 15 gives 93.33 percent.", "Re must fall below 1."),
+      node('n7', 170, 290, 130, 60, "Coverage needed", '#F59E0B', "HIT is divided by vaccine effectiveness.", "Coverage = HIT / E.", "93.33 / 0.97 = 96.22 percent.", "Higher than HIT because vaccines are imperfect."),
+    ],
+    edges: [],
+    steps: [
+      { title: "Active vs passive", text: "Active: vaccine antigen; passive: ready antibody. Active is slow with memory; passive is fast and short.", highlight: ['n0'] },
+      { title: "Live and killed", text: "Live attenuated vs inactivated whole pathogen. Live: strong, one or two doses; killed: safe, needs boosters.", highlight: ['n1'] },
+      { title: "Subunit and toxoid", text: "Purified protein, VLP or inactivated toxin. Safe; needs adjuvant and boosters.", highlight: ['n2'] },
+      { title: "Conjugate", text: "Polysaccharide joined to carrier protein. Makes a T-dependent response with memory in infants.", highlight: ['n3'] },
+      { title: "mRNA and vector", text: "Cell makes the antigen itself. Lipid nanoparticle or adenovirus delivers the gene.", highlight: ['n4'] },
+      { title: "Schedule", text: "Age-wise plan of doses. Birth: BCG, OPV, hep B; 6-10-14 weeks; 9-12 months MR.", highlight: ['n5'] },
+      { title: "R0 and HIT", text: "R0 = cases per case in a susceptible population. HIT = 1 - 1/R0.", highlight: ['n6'] },
+      { title: "Coverage needed", text: "HIT is divided by vaccine effectiveness. Coverage = HIT / E.", highlight: ['n7'] },
+    ],
+  },
+};

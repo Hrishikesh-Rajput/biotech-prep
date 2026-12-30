@@ -1,0 +1,60 @@
+import { node } from '../../cellbiology/unit4/node';
+
+export default {
+  id: "im-immune-disorders",
+  title: "Autoimmunity, Immunodeficiency, Transplantation and Tumour Immunity",
+  summary: "When immunity attacks self, fails, rejects grafts or misses cancer.",
+  what: "Autoimmunity is an immune response against self antigens. It occurs when central tolerance (negative selection in thymus and bone marrow, AIRE gene) or peripheral tolerance (anergy, Treg with FOXP3) fails, in a person with risk genes plus a trigger. Mechanisms are molecular mimicry (rheumatic fever), loss of tolerance, epitope spreading and release of hidden antigens. Organ-specific diseases include Hashimoto thyroiditis, Graves disease, type 1 diabetes, multiple sclerosis and myasthenia gravis; systemic diseases include SLE (anti-dsDNA, immune complexes) and rheumatoid arthritis (rheumatoid factor, anti-CCP, TNF-alpha). Immunodeficiency is primary (inborn) or secondary (acquired). Primary examples: SCID, X-linked agammaglobulinaemia (BTK), DiGeorge syndrome (22q11.2 deletion), chronic granulomatous disease (NADPH oxidase) and complement deficiencies. Secondary causes include HIV, malnutrition, drugs and cancer. HIV is an RNA retrovirus that binds CD4 with CCR5 or CXCR4 co-receptors, uses reverse transcriptase and integrase, and causes AIDS when the CD4 count falls below 200 per microlitre; treatment is combination antiretroviral therapy. Transplantation: autografts and isografts are not rejected, allografts are, and xenografts are rejected most. Matching of HLA-A, -B, -DR, ABO compatibility and a negative cross-match are needed. Rejection is hyperacute (minutes, pre-formed antibody), acute (days to weeks, T cells) or chronic (months to years). Graft-versus-host disease follows bone-marrow transplant. Drugs include ciclosporin and tacrolimus (calcineurin), mycophenolate (IMPDH), azathioprine, sirolimus (mTOR) and steroids. Tumour immunity: immunoediting has elimination, equilibrium and escape. Antigens are tumour-specific (neoantigens, viral) or tumour-associated (HER2, CD20), plus oncofetal AFP and CEA. CD8 T cells and NK cells kill tumours; tumours escape by losing MHC I, lacking B7 and using PD-L1, TGF-beta and Treg. Immunotherapy includes monoclonal antibodies, checkpoint inhibitors, CAR-T cells, cytokines and vaccines.",
+  why: "These conditions cause major diseases and drive modern therapies such as biologics, transplantation and cancer immunotherapy.",
+  history: [
+    {"year":"1957","event":"Burnet and Thomas propose immune surveillance of tumours."},
+    {"year":"1983","event":"HIV is isolated by Barre-Sinoussi and Montagnier."},
+    {"year":"2018","event":"Allison and Honjo win the Nobel Prize for checkpoint blockade."},
+  ],
+  now: "Biologics, antiretroviral therapy, HLA-matched transplants and CAR-T cells are standard care.",
+  how: [
+    "Autoimmunity: tolerance fails, autoreactive T and B cells make autoantibodies or attack tissue; diagnose by autoantibodies (ANA, anti-dsDNA, anti-CCP, anti-TPO); treat with replacement, immunosuppressants and biologics.",
+    "Primary immunodeficiency is suspected from the infection pattern: B-cell defects give pyogenic bacteria after 6 months; T-cell defects give viruses and fungi; phagocyte defects give abscesses; complement defects give Neisseria.",
+    "HIV: gp120 binds CD4 and CCR5; gp41 fuses; reverse transcriptase makes DNA; integrase inserts it; new virus buds and protease matures it; CD4 cells fall to AIDS.",
+    "Graft work-up: ABO and HLA-A, -B, -DR typing and a cross-match; give immunosuppressants such as tacrolimus, mycophenolate and prednisolone; watch for rejection and infection.",
+    "Tumour escape: loss of MHC I or antigen, no co-stimulation, Treg and TGF-beta, PD-L1 on tumour binds PD-1 on T cells.",
+    "CAR-T therapy: collect patient T cells, add a CAR gene with a lentiviral vector, expand, give lymphodepleting chemotherapy, infuse; the cells kill CD19-positive B cells, and cytokine release syndrome must be watched.",
+  ],
+  production: [
+    {"title":"Autoimmune care","text":"Thyroxine and insulin replacement, methotrexate, anti-TNF, rituximab, tocilizumab, IVIG, plasmapheresis."},
+    {"title":"Infection and transplant care","text":"HIV is detected by ELISA and PCR, CD4 count by flow cytometry; BMT or gene therapy treats SCID; IVIG treats agammaglobulinaemia."},
+    {"title":"Cancer therapy","text":"Rituximab, trastuzumab, pembrolizumab, nivolumab, ipilimumab, CD19 CAR-T, IL-2, interferon-alpha, HPV and BCG vaccines."},
+  ],
+  keyPoints: [
+    "Autoimmunity: failure of self-tolerance; mimicry, epitope spreading, AIRE or FOXP3 defects; ANA and anti-dsDNA in SLE; RF and anti-CCP in RA.",
+    "Primary immunodeficiency: SCID (T and B), XLA (BTK), DiGeorge (no thymus), CGD (NADPH oxidase); secondary: HIV, malnutrition, drugs.",
+    "HIV: gp120-CD4-CCR5/CXCR4; AIDS when CD4 is below 200 per microlitre; treated by combination ART.",
+    "Transplant: autograft/isograft not rejected, xenograft most; hyperacute (minutes), acute (T cells), chronic; GVHD after bone-marrow transplant.",
+    "Tumour immunity: elimination, equilibrium, escape; CD8 and NK kill; checkpoint inhibitors, CAR-T and antibodies treat cancer.",
+  ],
+  diagram: {
+    width: 320,
+    height: 380,
+    nodes: [
+      node('n0', 20, 20, 130, 60, "Autoimmunity", '#3B82F6', "Failure of self-tolerance.", "Mimicry, epitope spreading, lost Treg function.", "Rheumatic fever, Hashimoto, Graves.", "Autoantibodies are diagnostic."),
+      node('n1', 170, 20, 130, 60, "SLE and RA", '#EF4444', "Systemic autoimmune diseases.", "SLE: anti-dsDNA complexes; RA: RF, anti-CCP, TNF.", "Butterfly rash; joint erosion.", "SLE is type III; low C3 and C4."),
+      node('n2', 20, 110, 130, 60, "Primary IDs", '#F59E0B', "Inborn immune defects.", "SCID, XLA, DiGeorge, CGD, complement lack.", "SCID: gamma-c, ADA or RAG genes.", "Match infection type to defect."),
+      node('n3', 170, 110, 130, 60, "HIV and AIDS", '#10B981', "RNA retrovirus infects CD4 cells.", "Reverse transcriptase, integrase, protease; ART blocks them.", "CD4 below 200 means AIDS.", "Window period before antibody appears."),
+      node('n4', 20, 200, 130, 60, "Rejection", '#8B5CF6', "Immune attack on graft.", "Direct and indirect allorecognition.", "Hyperacute, acute, chronic.", "HLA-A, -B, -DR matching and cross-match."),
+      node('n5', 170, 200, 130, 60, "GVHD and drugs", '#3B82F6', "Donor T cells attack the host.", "Ciclosporin, tacrolimus, mycophenolate, sirolimus, steroids.", "Skin, liver and gut damage.", "Drugs raise infection and cancer risk."),
+      node('n6', 20, 290, 130, 60, "Tumour immunity", '#EF4444', "Surveillance and immunoediting.", "CD8 and NK cells kill; tumours escape via PD-L1.", "HER2, CD20, AFP, CEA antigens.", "Elimination, equilibrium, escape."),
+      node('n7', 170, 290, 130, 60, "Immunotherapy", '#F59E0B', "Using immunity to treat cancer.", "Antibodies, checkpoint blockers, CAR-T, cytokines, vaccines.", "Pembrolizumab; CD19 CAR-T.", "Immune-related side effects."),
+    ],
+    edges: [],
+    steps: [
+      { title: "Autoimmunity", text: "Failure of self-tolerance. Mimicry, epitope spreading, lost Treg function.", highlight: ['n0'] },
+      { title: "SLE and RA", text: "Systemic autoimmune diseases. SLE: anti-dsDNA complexes; RA: RF, anti-CCP, TNF.", highlight: ['n1'] },
+      { title: "Primary IDs", text: "Inborn immune defects. SCID, XLA, DiGeorge, CGD, complement lack.", highlight: ['n2'] },
+      { title: "HIV and AIDS", text: "RNA retrovirus infects CD4 cells. Reverse transcriptase, integrase, protease; ART blocks them.", highlight: ['n3'] },
+      { title: "Rejection", text: "Immune attack on graft. Direct and indirect allorecognition.", highlight: ['n4'] },
+      { title: "GVHD and drugs", text: "Donor T cells attack the host. Ciclosporin, tacrolimus, mycophenolate, sirolimus, steroids.", highlight: ['n5'] },
+      { title: "Tumour immunity", text: "Surveillance and immunoediting. CD8 and NK cells kill; tumours escape via PD-L1.", highlight: ['n6'] },
+      { title: "Immunotherapy", text: "Using immunity to treat cancer. Antibodies, checkpoint blockers, CAR-T, cytokines, vaccines.", highlight: ['n7'] },
+    ],
+  },
+};

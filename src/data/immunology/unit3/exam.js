@@ -1,0 +1,33 @@
+// Unit 3 exam practice. answer is the index of the correct option (0 = A).
+export default {
+  id: 'im-u3-exam',
+  title: 'Exam: Unit 3',
+  summary: '15 MCQs and 6 theory questions.',
+  exam: {
+    mcqs: [
+      {"q":"MHC class I molecules show peptides to","options":["CD4 helper T cells","B cells","NK cells","CD8 cytotoxic T cells"],"answer":3,"why":"Class I goes with CD8, class II with CD4."},
+      {"q":"The peptide groove of MHC class II is formed by","options":["alpha1 and alpha2 domains","alpha3 and beta2 domains","alpha1 and beta1 domains","beta-2 microglobulin only"],"answer":2,"why":"The groove is open at both ends and takes 13-25 aa."},
+      {"q":"Peptides are moved from the cytosol into the ER by","options":["Invariant chain","TAP1/TAP2","HLA-DM","CLIP"],"answer":1,"why":"TAP is the transporter associated with antigen processing."},
+      {"q":"The invariant chain of the class II pathway","options":["blocks the peptide groove in the ER","loads peptides in the cytosol","transports peptides into the ER","binds CD8"],"answer":0,"why":"It is cut to leave CLIP, which HLA-DM removes."},
+      {"q":"HLA genes are best described as","options":["monomorphic and recessive","located on chromosome 15","expressed only on red cells","polymorphic, polygenic and codominant"],"answer":3,"why":"Both parental alleles are expressed on the same cell."},
+      {"q":"A naive T cell that gets signal 1 without co-stimulation becomes","options":["a memory cell","a plasma cell","anergic","a Treg"],"answer":2,"why":"Lack of CD28-B7 gives unresponsiveness."},
+      {"q":"The master transcription factor of Th2 cells is","options":["T-bet","GATA3","RORgammat","FOXP3"],"answer":1,"why":"T-bet is Th1, RORgammat is Th17, FOXP3 is Treg."},
+      {"q":"T-independent antigens such as bacterial polysaccharides mainly produce","options":["IgM with little memory","IgE with strong memory","IgG with affinity maturation","no antibody"],"answer":0,"why":"There is no T-cell help, so little switching."},
+      {"q":"Compared with the primary response, the secondary response has","options":["a longer lag and lower titre","only IgM","the same height and speed","a shorter lag and higher IgG titre"],"answer":3,"why":"Memory B and T cells respond faster and higher."},
+      {"q":"The common gamma chain is shared by the receptors for","options":["IFN-alpha and IFN-gamma only","TNF-alpha and Fas","IL-2, IL-4, IL-7, IL-9, IL-15 and IL-21","CXCL8 and CCL5"],"answer":2,"why":"Mutation of it causes X-linked SCID."},
+      {"q":"STAT proteins are activated by","options":["SMAD proteins","JAK kinases","MyD88","caspases"],"answer":1,"why":"The pathway is JAK-STAT."},
+      {"q":"One cytokine acting on many cell types with different effects is called","options":["pleiotropy","redundancy","synergy","antagonism"],"answer":0,"why":"IL-4 acts on B cells, T cells and mast cells."},
+      {"q":"The classical pathway C3 convertase is","options":["C3bBb","C4b2a3b","C5b-9","C4b2a"],"answer":3,"why":"C3bBb is the alternative convertase."},
+      {"q":"The pathway that uses properdin and factor B on microbial surfaces is the","options":["classical pathway","lectin pathway","alternative pathway","terminal pathway"],"answer":2,"why":"Factor D cleaves B to make C3bBb."},
+      {"q":"The membrane attack complex is made of","options":["C1q, C1r and C1s","C5b, C6, C7, C8 and C9","C3a and C5a","factor H and factor I"],"answer":1,"why":"Many C9 form a pore of about 10 nm."},
+    ],
+    theory: [
+      {"marks":2,"q":"What are the invariant chain, CLIP and HLA-DM?","points":["Ii blocks the MHC II groove in the ER","Ii guides MHC II to the endosome","Ii is cut leaving CLIP","HLA-DM removes CLIP","antigenic peptide then binds"],"more":{"what":"A set of helpers in MHC class II loading.","where":"APC endosomal compartment (MIIC).","how":"Ii protects the groove, then HLA-DM swaps CLIP for peptide.","real":"Defects cause poor CD4 responses."}},
+      {"marks":5,"q":"Compare MHC class I and class II.","points":["class I: alpha chain + beta-2 microglobulin","class II: alpha + beta","groove closed 8-10 aa vs open 13-25 aa","CD8 binds alpha3, CD4 binds beta2","all nucleated cells vs APCs","endogenous vs exogenous peptides"],"more":{"what":"Two classes of antigen-presenting molecules.","where":"Chromosome 6 HLA genes; cell surface.","how":"Class I shows CD8 cells what is inside; class II shows CD4 cells what was ingested.","real":"Used in HLA typing for transplants."}},
+      {"marks":5,"q":"Describe the three signals for T-cell activation and anergy.","points":["signal 1 TCR-CD3 with pMHC and CD4/CD8","signal 2 CD28-B7","signal 3 cytokines","IL-2 drives expansion","signal 1 alone gives anergy","CTLA-4 and PD-1 checkpoints"],"more":{"what":"Rules that switch on a naive T cell.","where":"Lymph nodes and spleen.","how":"Dendritic cell shows peptide with B7 and cytokines.","real":"Checkpoint inhibitors treat cancer."}},
+      {"marks":5,"q":"Write short notes on cytokine properties and JAK-STAT signalling.","points":["small proteins, autocrine, paracrine, endocrine","pleiotropy, redundancy, synergy, antagonism","cytokine binding","JAK phosphorylation","STAT dimer to nucleus","SOCS inhibition"],"more":{"what":"Messenger proteins of the immune system.","where":"Immune cells and target cells.","how":"Receptor chains join, JAKs activate STATs, genes switch on.","real":"JAK inhibitors treat rheumatoid arthritis."}},
+      {"marks":10,"q":"Describe the MHC class I and class II pathways of antigen processing and presentation.","points":["class I: proteasome","TAP1/TAP2","ERAP trimming","calnexin, tapasin, calreticulin, ERp57","Golgi to surface","CD8 recognition","viral evasion","class II: endocytosis","cathepsins","Ii and CLIP","HLA-DM","surface","CD4 recognition","cross-presentation"],"more":{"what":"How peptides reach MHC molecules.","where":"Class I in the ER; class II in MIIC endosomes.","how":"Draw both pathways step by step.","real":"Virus escape by blocking TAP; cross-presenting vaccines."}},
+      {"marks":10,"q":"Describe the classical, lectin and alternative complement pathways with their regulation.","points":["classical C1q, C1r, C1s, C4b2a","lectin MBL, MASP, C4b2a","alternative tick-over, factors B and D, properdin, C3bBb","C5 convertase","C5a and C5b","MAC","opsonization and anaphylatoxins","regulators C1-INH, DAF, factor H and I, CD59","deficiencies"],"more":{"what":"A plasma protein cascade that kills microbes.","where":"Blood and tissue fluid.","how":"Three pathways meet at C3 and share a terminal pathway.","real":"Eculizumab for PNH; low C3 in lupus."}},
+    ],
+  },
+};

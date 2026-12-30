@@ -1,0 +1,60 @@
+import { node } from '../../cellbiology/unit4/node';
+
+export default {
+  id: "im-immunoassays",
+  title: "Immunoassays: Precipitation, Agglutination, ELISA, RIA, Immunofluorescence, Flow Cytometry and Western Blot",
+  summary: "Tests that use antibody-antigen binding to detect or measure molecules and cells.",
+  what: "Immunoassays are laboratory tests that use the very specific binding of an antibody to its antigen to detect, identify or measure either one in a sample. The binding is made visible as a precipitate, clumps, colour, radioactivity or fluorescence. Precipitation: a soluble antigen and antibody cross-link into a lattice; the precipitin curve has antibody excess (prozone), equivalence (maximum precipitate) and antigen excess (post-zone). Gel methods are single radial immunodiffusion (ring diameter squared is proportional to concentration), Ouchterlony double diffusion (identity, non-identity, partial identity), immunoelectrophoresis and rocket electrophoresis. Agglutination: antibody clumps particulate antigen (red cells, bacteria, latex beads); IgM is the best agglutinin; examples are ABO and Rh grouping, the Widal test, latex tests and the Coombs test (direct on patient cells, indirect on serum). The titre of an antibody is the reciprocal of the highest dilution that is still positive; the dilution in well n equals D1 x f to the power (n-1), where D1 is the reciprocal of the first dilution and f is the dilution factor. ELISA captures antigen or antibody on a polystyrene plate and detects it with an enzyme-labelled antibody (HRP with TMB, ALP with pNPP); the types are direct, indirect, sandwich and competitive. RIA is a competitive assay with radioactive iodine-125 antigen (Yalow and Berson, 1959). Immunofluorescence uses fluorophore-labelled antibody (FITC green, rhodamine red) under a fluorescence microscope, direct or indirect. Flow cytometry measures single cells in a stream: forward scatter shows size, side scatter shows granularity and fluorescence shows markers; FACS sorts cells by charged droplets. Western blot separates proteins by SDS-PAGE, transfers them to a membrane and detects a band with primary and enzyme-labelled secondary antibodies.",
+  why: "These tests diagnose infection, allergy, autoimmunity and cancer, and measure hormones, drugs and antibody levels.",
+  history: [
+    {"year":"1941","event":"Albert Coons labels antibody with a fluorescent dye (immunofluorescence)."},
+    {"year":"1959","event":"Yalow and Berson develop radioimmunoassay for insulin; Yalow wins the Nobel Prize in 1977."},
+    {"year":"1971","event":"Engvall and Perlmann (and van Weemen and Schuurs) introduce ELISA."},
+  ],
+  now: "ELISA, rapid lateral-flow tests and flow cytometry are routine in hospitals and research labs.",
+  how: [
+    "Titre: dilute the serum step by step; dilution in well n = D1 x f^(n-1); titre = reciprocal of the highest positive dilution.",
+    "Worked titre example: two-fold series from 1:2, wells 1-6 positive, 7 onward negative; well 6 = 2 x 2^5 = 64, so the titre is 64. A ten-fold series from 1:10 with last positive well 4 gives 10 x 10^3 = 10000.",
+    "Indirect ELISA: coat the well with antigen, block, add patient serum, wash, add enzyme-labelled anti-human antibody, wash, add substrate, stop, and read the colour (OD) against the cut-off.",
+    "RIA: a fixed amount of antibody and labelled antigen competes with sample antigen; count the bound radioactivity; more sample antigen gives less bound label; read the sample on a standard curve.",
+    "Flow cytometry: sheath fluid focuses cells in single file past a laser; FSC and SSC plus fluorescence give a dot plot; gates pick populations; FACS charges droplets and deflection plates sort the cells.",
+    "Western blot: lyse cells, SDS-PAGE, transfer to a membrane, block, add primary antibody, wash, add enzyme-labelled secondary antibody, add ECL substrate and image the band.",
+  ],
+  production: [
+    {"title":"Infection screening","text":"ELISA for HIV, hepatitis B and C, and dengue NS1; Widal test for typhoid; latex and rapid tests; Western blot as an older HIV confirmatory test."},
+    {"title":"Autoimmunity and blood work","text":"ANA by immunofluorescence for lupus; ABO and Rh grouping and Coombs test for transfusion and haemolytic disease of the newborn."},
+    {"title":"Hormones and cell counts","text":"RIA and ELISA for insulin and thyroid hormones; flow cytometry gives CD4 counts in HIV (below 200 cells per microlitre defines AIDS) and types leukaemias."},
+  ],
+  keyPoints: [
+    "Precipitation needs a soluble antigen; agglutination needs a particulate antigen; maximum precipitate is at equivalence.",
+    "Radial immunodiffusion: ring diameter squared is proportional to antigen concentration; Ouchterlony shows identity, non-identity and partial identity.",
+    "Coombs test: anti-human globulin; direct tests patient red cells, indirect tests serum.",
+    "Titre = reciprocal of the highest positive dilution; dilution in well n = D1 x f^(n-1); a four-fold rise in paired sera shows recent infection.",
+    "ELISA: indirect detects antibody, sandwich detects antigen (two epitopes), competitive gives an inverse signal; RIA uses iodine-125 and is a hazard; FSC = size, SSC = granularity; Western = protein, Southern = DNA, Northern = RNA.",
+  ],
+  diagram: {
+    width: 320,
+    height: 380,
+    nodes: [
+      node('n0', 20, 20, 130, 60, "Precipitation", '#3B82F6', "Soluble antigen plus antibody makes a lattice.", "Precipitin curve: prozone, equivalence, post-zone; gel methods show lines.", "Mancini RID, Ouchterlony, rocket IEP.", "Max precipitate at equivalence; ring diameter squared is proportional to amount."),
+      node('n1', 170, 20, 130, 60, "Agglutination", '#EF4444', "Antibody clumps particulate antigen.", "Direct, passive (latex) and reverse passive; Coombs test.", "Widal, ABO blood group.", "IgM is best; prozone can give false negative."),
+      node('n2', 20, 110, 130, 60, "Titre", '#F59E0B', "Reciprocal of highest positive dilution.", "Dilution in well n = D1 x f^(n-1).", "Wells 1-6 positive from 1:2 gives titre 64.", "Four-fold rise in paired sera means recent infection."),
+      node('n3', 170, 110, 130, 60, "ELISA", '#10B981', "Enzyme-labelled antibody gives colour on a plate.", "Coat, block, sample, wash, conjugate, wash, substrate, read OD.", "HIV and hepatitis B screening.", "Direct, indirect, sandwich, competitive."),
+      node('n4', 20, 200, 130, 60, "RIA", '#8B5CF6', "Radiolabelled antigen competes with sample antigen.", "Count bound iodine-125; read a standard curve.", "Insulin and thyroid hormones.", "More antigen means less bound label; hazardous."),
+      node('n5', 170, 200, 130, 60, "Immunofluorescence", '#3B82F6', "Fluorescent antibody marks antigen in cells.", "Excite with blue light, see green or red emission.", "ANA test; rabies in brain smear.", "Direct uses labelled primary; indirect is stronger."),
+      node('n6', 20, 290, 130, 60, "Flow cytometry", '#EF4444', "Single cells pass a laser one by one.", "FSC size, SSC granularity, fluorescence markers; gates; FACS sorts.", "CD4 count; leukaemia typing.", "Sorting uses charged droplets and deflection plates."),
+      node('n7', 170, 290, 130, 60, "Western blot", '#F59E0B', "Detects one protein after size separation.", "SDS-PAGE, transfer, block, primary, secondary, ECL.", "Check recombinant protein expression.", "Loading control such as actin; Western = protein."),
+    ],
+    edges: [],
+    steps: [
+      { title: "Precipitation", text: "Soluble antigen plus antibody makes a lattice. Precipitin curve: prozone, equivalence, post-zone; gel methods show lines.", highlight: ['n0'] },
+      { title: "Agglutination", text: "Antibody clumps particulate antigen. Direct, passive (latex) and reverse passive; Coombs test.", highlight: ['n1'] },
+      { title: "Titre", text: "Reciprocal of highest positive dilution. Dilution in well n = D1 x f^(n-1).", highlight: ['n2'] },
+      { title: "ELISA", text: "Enzyme-labelled antibody gives colour on a plate. Coat, block, sample, wash, conjugate, wash, substrate, read OD.", highlight: ['n3'] },
+      { title: "RIA", text: "Radiolabelled antigen competes with sample antigen. Count bound iodine-125; read a standard curve.", highlight: ['n4'] },
+      { title: "Immunofluorescence", text: "Fluorescent antibody marks antigen in cells. Excite with blue light, see green or red emission.", highlight: ['n5'] },
+      { title: "Flow cytometry", text: "Single cells pass a laser one by one. FSC size, SSC granularity, fluorescence markers; gates; FACS sorts.", highlight: ['n6'] },
+      { title: "Western blot", text: "Detects one protein after size separation. SDS-PAGE, transfer, block, primary, secondary, ECL.", highlight: ['n7'] },
+    ],
+  },
+};
