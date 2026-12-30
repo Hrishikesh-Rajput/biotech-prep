@@ -13,6 +13,12 @@ const clip = (b, dx, dy) => {
   return { x: b.cx + dx * t, y: b.cy + dy * t };
 };
 
+const Btn = ({ label, onPress, colors }) => (
+  <TouchableOpacity onPress={onPress} style={{ paddingVertical: 8, paddingHorizontal: 16, borderRadius: 8, backgroundColor: colors.accent }}>
+    <Text style={{ color: colors.primary, fontWeight: '700', fontSize: 16 }}>{label}</Text>
+  </TouchableOpacity>
+);
+
 export default function DynamicDiagram({ spec }) {
   const { colors, settings } = useTheme();
   const fs = settings.fontScale;
@@ -44,12 +50,6 @@ export default function DynamicDiagram({ spec }) {
   let cardText = '';
   if (step !== null) { cardTitle = steps[step].title; cardText = steps[step].text; }
   else if (picked) { cardTitle = byId[picked].label.replace('\n', ' '); cardText = byId[picked].info || ''; }
-
-  const Btn = ({ label, onPress }) => (
-    <TouchableOpacity onPress={onPress} style={{ paddingVertical: 8, paddingHorizontal: 16, borderRadius: 8, backgroundColor: colors.accent }}>
-      <Text style={{ color: colors.primary, fontWeight: '700', fontSize: 16 }}>{label}</Text>
-    </TouchableOpacity>
-  );
 
   return (
     <View style={{ backgroundColor: colors.card, borderRadius: 14, padding: 12, borderWidth: 1, borderColor: colors.border }}>
@@ -98,10 +98,10 @@ export default function DynamicDiagram({ spec }) {
       </View>
 
       <View style={{ flexDirection: 'row', justifyContent: 'center', gap: 10, marginVertical: 10 }}>
-        <Btn label="◀" onPress={() => go(-1)} />
-        <Btn label={playing ? '⏸' : '▶'} onPress={() => { setPicked(null); setPlaying((p) => !p); }} />
-        <Btn label="▶|" onPress={() => go(1)} />
-        <Btn label="↺" onPress={() => { setPlaying(false); setStep(null); setPicked(null); }} />
+        <Btn colors={colors} label="◀" onPress={() => go(-1)} />
+        <Btn colors={colors} label={playing ? '⏸' : '▶'} onPress={() => { setPicked(null); setPlaying((p) => !p); }} />
+        <Btn colors={colors} label="▶|" onPress={() => go(1)} />
+        <Btn colors={colors} label="↺" onPress={() => { setPlaying(false); setStep(null); setPicked(null); }} />
       </View>
 
       <View style={{ backgroundColor: colors.accent, borderRadius: 10, padding: 10 }}>

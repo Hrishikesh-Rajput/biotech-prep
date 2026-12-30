@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { View, Text, TouchableOpacity } from 'react-native';
 import { useTheme } from '../theme';
-import FilterRow from './FilterRow';
+import { Tabs, Button, ProgressBar } from './ui';
 
 const PARTS = [{ id: 'mcqs', label: 'MCQ' }, { id: 'theory', label: 'Theory' }];
 const LETTERS = ['A', 'B', 'C', 'D'];
@@ -66,27 +66,34 @@ export default function ExamPaper({ exam }) {
   const fs = settings.fontScale;
   const [part, setPart] = useState('mcqs');
   const [picks, setPicks] = useState({});
+  const [at, setAt] = useState(0);
+  const total = exam.mcqs.length;
   const tried = Object.keys(picks).length;
   const score = Object.entries(picks).filter(([i, p]) => exam.mcqs[i].answer === p).length;
   const marks = [...new Set(exam.theory.map((t) => t.marks))];
 
   return (
     <View style={{ marginTop: 16 }}>
-      <FilterRow title="QUESTION TYPE" list={PARTS} value={part} onChange={setPart} />
+      <View style={{ marginBottom: 14 }}><Tabs list={PARTS} value={part} onChange={setPart} /></View>
 
       {part === 'mcqs' ? (
         <>
-          <View style={{ flexDirection: 'row', justifyContent: 'space-between', marginBottom: 10 }}>
-            <Text style={{ color: colors.sub, fontSize: 13 * fs }}>Score {score} / {tried} answered, {exam.mcqs.length} questions</Text>
-            {tried > 0 && (
-              <TouchableOpacity onPress={() => setPicks({})}>
-                <Text style={{ color: colors.primary, fontWeight: '700', fontSize: 13 * fs }}>Try again</Text>
-              </TouchableOpacity>
-            )}
+          <View style={{ flexDirection: 'row', justifyContent: 'space-between', marginBottom: 8 }}>
+            <Text style={{ color: colors.sub, fontSize: 13 * fs }}>Question {at + 1} of {total}</Text>
+            <Text style={{ color: colors.sub, fontSize: 13 * fs }}>Score {score} of {tried} answered</Text>
           </View>
-          {exam.mcqs.map((m, i) => (
-            <Mcq key={m.q} item={m} n={i + 1} picked={picks[i]} onPick={(p) => setPicks((cur) => ({ ...cur, [i]: p }))} />
-          ))}
+          <View style={{ marginBottom: 12 }}><ProgressBar value={tried / total} /></View>
+          <Mcq key={exam.mcqs[at].q} item={exam.mcqs[at]} n={at + 1} picked={picks[at]} onPick={(p) => setPicks((cur) => ({ ...cur, [at]: p }))} />
+          <View style={{ flexDirection: 'row', gap: 10 }}>
+            <Button label="◀ Back" disabled={at === 0} onPress={() => setAt(at - 1)} style={{ flex: 1 }} />
+            <Button label={picks[at] === undefined ? 'Skip ▶' : 'Next question ▶'} solid disabled={at === total - 1} onPress={() => setAt(at + 1)} style={{ flex: 1 }} />
+          </View>
+          {tried === total && (
+            <Text style={{ color: colors.text, fontWeight: '800', fontSize: 16 * fs, textAlign: 'center', marginTop: 14 }}>
+              Finished: {score} out of {total} correct.
+            </Text>
+          )}
+          {tried > 0 && <Button label="Try again" onPress={() => { setPicks({}); setAt(0); }} style={{ marginTop: 10 }} />}
         </>
       ) : (
         marks.map((m) => (

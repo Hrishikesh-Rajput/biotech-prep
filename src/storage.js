@@ -23,3 +23,14 @@ export function useBookmarks() {
   };
   return { ids, toggle };
 }
+
+// Topics the reader has opened, used for the ticks and progress bars.
+export async function markOpened(id) {
+  const cur = await loadJSON('opened', []);
+  if (!cur.includes(id)) await saveJSON('opened', [...cur, id]);
+}
+export function useOpened() {
+  const [ids, setIds] = useState([]);
+  useFocusEffect(useCallback(() => { loadJSON('opened', []).then(setIds); }, []));
+  return ids;
+}

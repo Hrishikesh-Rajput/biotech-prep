@@ -1,5 +1,5 @@
 import React from 'react';
-import { View, Text, TouchableOpacity } from 'react-native';
+import { View, TouchableOpacity } from 'react-native';
 import { NavigationContainer, DefaultTheme, DarkTheme } from '@react-navigation/native';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
@@ -13,8 +13,10 @@ import SearchScreen from './src/screens/SearchScreen';
 import BookmarksScreen from './src/screens/BookmarksScreen';
 import SettingsScreen from './src/screens/SettingsScreen';
 import GlossaryScreen from './src/screens/GlossaryScreen';
+import Icon from './src/components/Icon';
 
 const Stack = createNativeStackNavigator();
+const HOME_ICONS = [['search', 'Search'], ['book', 'Glossary'], ['bookmark', 'Bookmarks'], ['settings', 'Settings']];
 
 function Root() {
   const { colors, isDark } = useTheme();
@@ -33,11 +35,12 @@ function Root() {
           options={({ navigation }) => ({
             title: 'Biotech Notes',
             headerRight: () => (
-              <View style={{ flexDirection: 'row', gap: 14 }}>
-                <TouchableOpacity onPress={() => navigation.navigate('Search')}><Text style={{ fontSize: 20 }}>🔍</Text></TouchableOpacity>
-                <TouchableOpacity onPress={() => navigation.navigate('Glossary')}><Text style={{ fontSize: 20 }}>📖</Text></TouchableOpacity>
-                <TouchableOpacity onPress={() => navigation.navigate('Bookmarks')}><Text style={{ fontSize: 20 }}>🔖</Text></TouchableOpacity>
-                <TouchableOpacity onPress={() => navigation.navigate('Settings')}><Text style={{ fontSize: 20 }}>⚙️</Text></TouchableOpacity>
+              <View style={{ flexDirection: 'row', gap: 18 }}>
+                {HOME_ICONS.map(([icon, screen]) => (
+                  <TouchableOpacity key={screen} onPress={() => navigation.navigate(screen)} hitSlop={8} accessibilityLabel={screen}>
+                    <Icon name={icon} size={23} color={colors.text} />
+                  </TouchableOpacity>
+                ))}
               </View>
             ),
           })}

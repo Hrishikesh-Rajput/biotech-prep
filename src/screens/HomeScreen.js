@@ -1,40 +1,69 @@
 import React, { useState, useCallback } from 'react';
-import { ScrollView, Text, TouchableOpacity } from 'react-native';
+import { ScrollView, View, Text, TouchableOpacity } from 'react-native';
 import { useFocusEffect } from '@react-navigation/native';
 import { subjects, findTopic } from '../data/subjects';
-import { loadJSON } from '../storage';
+import { loadJSON, useOpened } from '../storage';
 import { useTheme } from '../theme';
+import { card, plural, ProgressBar, RADIUS } from '../components/ui';
+
+const lessonsOf = (s) => s.chapters.flatMap((c) => c.topics).filter((t) => !t.exam);
+const ready = subjects.filter((s) => lessonsOf(s).length);
+const soon = subjects.filter((s) => !lessonsOf(s).length);
 
 export default function HomeScreen({ navigation }) {
   const { colors, settings } = useTheme();
   const [last, setLast] = useState(null);
   useFocusEffect(useCallback(() => { loadJSON('lastRead', null).then(setLast); }, []));
+  const opened = useOpened();
   const lastTopic = last ? findTopic(last) : null;
   const fs = settings.fontScale;
+  const open = (s) => navigation.navigate('Subject', { subjectId: s.id, title: s.title });
+  const heading = { color: colors.sub, fontWeight: '800', fontSize: 12.5 * fs, letterSpacing: 1, marginBottom: 10, marginTop: 8 };
 
   return (
-    <ScrollView style={{ backgroundColor: colors.bg }} contentContainerStyle={{ padding: 16 }}>
+    <ScrollView style={{ backgroundColor: colors.bg }} contentContainerStyle={{ padding: 16, paddingBottom: 40 }}>
       {lastTopic && (
         <TouchableOpacity onPress={() => navigation.navigate('Topic', { topicId: lastTopic.id })}
-          style={{ backgroundColor: colors.accent, padding: 14, borderRadius: 12, marginBottom: 16 }}>
-          <Text style={{ color: colors.sub, fontSize: 12 * fs }}>CONTINUE READING</Text>
-          <Text style={{ color: colors.text, fontWeight: '700', fontSize: 16 * fs, marginTop: 2 }}>{lastTopic.title}</Text>
+          style={{ backgroundColor: colors.primary, padding: 16, borderRadius: RADIUS, marginBottom: 12 }}>
+          <Text style={{ color: colors.onPrimary, fontSize: 12 * fs, fontWeight: '800', letterSpacing: 1 }}>CONTINUE READING ▶</Text>
+          <Text style={{ color: colors.onPrimary, fontWeight: '800', fontSize: 18 * fs, marginTop: 4 }}>{lastTopic.title}</Text>
+          <Text style={{ color: colors.onPrimary, fontSize: 13 * fs, marginTop: 2 }}>{lastTopic.subjectTitle}</Text>
         </TouchableOpacity>
       )}
-      {subjects.map((s) => {
-        const count = s.chapters.reduce((n, c) => n + c.topics.length, 0);
+
+      <Text style={heading}>YOUR SUBJECTS</Text>
+      {ready.map((s) => {
+        const lessons = lessonsOf(s);
+        const done = lessons.filter((t) => opened.includes(t.id)).length;
+        const units = s.chapters.filter((c) => c.topics.length).length;
         return (
-          <TouchableOpacity key={s.id} onPress={() => navigation.navigate('Subject', { subjectId: s.id, title: s.title })}
-            style={{ backgroundColor: colors.card, padding: 16, borderRadius: 14, marginBottom: 12,
-              borderLeftWidth: 6, borderLeftColor: s.color, borderWidth: 1, borderColor: colors.border }}>
-            <Text style={{ fontSize: 28 }}>{s.icon}</Text>
-            <Text style={{ color: colors.text, fontWeight: '800', fontSize: 18 * fs, marginTop: 6 }}>{s.title}</Text>
-            <Text style={{ color: colors.sub, marginTop: 2, fontSize: 13 * fs }}>
-              {count === 0 ? 'Coming soon' : `${s.chapters.filter((c) => c.topics.length).length} units · ${count} topics`}
-            </Text>
+          <TouchableOpacity key={s.id} onPress={() => open(s)} style={[card(colors), { marginBottom: 12 }]}>
+            <View style={{ flexDirection: 'row', alignItems: 'center' }}>
+              <View style={{ width: 52, height: 52, borderRadius: RADIUS, marginRight: 14, alignItems: 'center', justifyContent: 'center', backgroundColor: s.color + '26' }}>
+                <Text allowFontScaling={false} style={{ fontSize: 28 }}>{s.icon}</Text>
+              </View>
+              <View style={{ flex: 1 }}>
+                <Text style={{ color: colors.text, fontWeight: '800', fontSize: 18 * fs }}>{s.title}</Text>
+                <Text style={{ color: colors.sub, marginTop: 2, fontSize: 13 * fs }}>{plural(units, 'unit')} · {plural(lessons.length, 'topic')}</Text>
+              </View>
+            </View>
+            <View style={{ marginTop: 12 }}>
+              <ProgressBar value={done / lessons.length} color={s.color} />
+              <Text style={{ color: colors.sub, fontSize: 12 * fs, marginTop: 5 }}>{done} of {lessons.length} opened</Text>
+            </View>
           </TouchableOpacity>
         );
       })}
+
+      <Text style={heading}>COMING SOON</Text>
+      <View style={{ flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'space-between' }}>
+        {soon.map((s) => (
+          <TouchableOpacity key={s.id} onPress={() => open(s)} style={[card(colors), { width: '48.5%', marginBottom: 10, padding: 12 }]}>
+            <Text allowFontScaling={false} style={{ fontSize: 22 }}>{s.icon}</Text>
+            <Text style={{ color: colors.sub, fontWeight: '700', fontSize: 13.5 * fs, marginTop: 6 }}>{s.title}</Text>
+          </TouchableOpacity>
+        ))}
+      </View>
     </ScrollView>
   );
 }
