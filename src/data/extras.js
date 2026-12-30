@@ -1,4 +1,6 @@
-export const extras = {
+import { subjectExtras as geneticsExtras } from './genetics';
+
+const baseExtras = {
   'cb-cell-theory': {
     tips: [
       'Know the three classic statements of cell theory and who proposed each.',
@@ -898,3 +900,5 @@ export const extras = {
     ],
   },
 };
+
+export const extras = { ...baseExtras, ...geneticsExtras };
