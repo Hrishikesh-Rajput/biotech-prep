@@ -1,27 +1,36 @@
 import cellBiology from './cellbiology';
-import pcr from './topics/pcr';
+import molbio from './molbio';
+import genetics from './genetics';
+import microbiology from './microbiology';
+import biochemistry from './biochemistry';
+import immunology from './immunology';
+import geneticEngineering from './geneticengineering';
+import bioprocess from './bioprocess';
+import enzyme from './enzyme';
+import plantBiotech from './plantbiotech';
+import animalBiotech from './animalbiotech';
+import environmentalBiotech from './environmentalbiotech';
+import industrialBiotech from './industrialbiotech';
+import bioinformatics from './bioinformatics';
+import genomics from './genomics';
 
-const stub = (id, title, icon, color) => ({ id, title, icon, color, chapters: [] });
-
+// Add content in each subject folder, not here.
 export const subjects = [
   cellBiology,
-  {
-    id: 'molbio', title: 'Molecular Biology', icon: '🧬', color: '#3B82F6',
-    chapters: [{ id: 'mb-temp', title: 'DNA Technology (sample)', topics: [pcr] }],
-  },
-  stub('genetics', 'Genetics', '🧫', '#8B5CF6'),
-  stub('microbio', 'Microbiology', '🦠', '#F59E0B'),
-  stub('biochem', 'Biochemistry', '⚗️', '#EF4444'),
-  stub('immuno', 'Immunology', '🛡️', '#EC4899'),
-  stub('geneng', 'Genetic Engineering', '✂️', '#14B8A6'),
-  stub('bioprocess', 'Bioprocess Engineering', '🏭', '#6366F1'),
-  stub('enzyme', 'Enzyme Technology', '🔩', '#F97316'),
-  stub('plantbt', 'Plant Biotechnology', '🌱', '#22C55E'),
-  stub('animalbt', 'Animal Biotechnology', '🐄', '#A16207'),
-  stub('envbt', 'Environmental Biotechnology', '🌍', '#0EA5E9'),
-  stub('indbt', 'Industrial Biotechnology', '🧪', '#64748B'),
-  stub('bioinfo', 'Bioinformatics', '💻', '#7C3AED'),
-  stub('genomics', 'Genomics and Proteomics', '🧬', '#DB2777'),
+  molbio,
+  genetics,
+  microbiology,
+  biochemistry,
+  immunology,
+  geneticEngineering,
+  bioprocess,
+  enzyme,
+  plantBiotech,
+  animalBiotech,
+  environmentalBiotech,
+  industrialBiotech,
+  bioinformatics,
+  genomics,
 ];
 
 export const allTopics = subjects.flatMap((s) =>
