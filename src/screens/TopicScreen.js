@@ -8,6 +8,8 @@ import TimelineExplorer from '../components/TimelineExplorer';
 import CellAnatomy from '../components/CellAnatomy';
 import CellCrossSection from '../components/CellCrossSection';
 import SizeScale from '../components/SizeScale';
+import ExamDrawing from '../components/ExamDrawing';
+import ExamPaper from '../components/ExamPaper';
 import { saveJSON, useBookmarks } from '../storage';
 import { useTheme } from '../theme';
 
@@ -39,6 +41,8 @@ export default function TopicScreen({ route, navigation }) {
     <ScrollView style={{ backgroundColor: colors.bg }} contentContainerStyle={{ padding: 16, paddingBottom: 60 }}>
       <Text style={{ color: colors.sub, fontSize: 13 * fs }}>{topic.subjectTitle} › {topic.chapterTitle}</Text>
       <Text style={{ color: colors.text, fontSize: 24 * fs, fontWeight: '800', marginTop: 4 }}>{topic.title}</Text>
+
+      {topic.exam && <ExamPaper exam={topic.exam} />}
 
       {topic.why && (
         <Section emoji="❓" title="Why it matters"><P>{topic.why}</P></Section>
@@ -100,6 +104,17 @@ export default function TopicScreen({ route, navigation }) {
             {topic.keyPoints.map((k, i) => <P key={i} style={{ marginBottom: 4 }}>• {k}</P>)}
           </View>
         </Section>
+      )}
+
+      {topic.examNotes && (
+        <>
+          <Section emoji="📝" title="Exam notes">
+            {topic.examNotes.notes.map((n, i) => <P key={i} style={{ marginBottom: 6 }}>• {n}</P>)}
+          </Section>
+          <Section emoji="✏️" title="Diagram to draw in the exam">
+            <ExamDrawing drawing={topic.examNotes.drawing} />
+          </Section>
+        </>
       )}
 
       {extra.tips?.length > 0 && (

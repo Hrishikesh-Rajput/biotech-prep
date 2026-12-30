@@ -13,6 +13,8 @@ import golgi from './unit2/golgi';
 import lysoPerox from './unit2/lysoPerox';
 import ribosomes from './unit2/ribosomes';
 import cytoskeleton from './unit2/cytoskeleton';
+import unit2Exam from './unit2/exam';
+import unit2Notes from './unit2/examNotes';
 import { plantAnimalExplorer, componentsExplorer, sizeScaleExplorer } from './unit1/explorers';
 
 export default {
@@ -36,7 +38,10 @@ export default {
     {
       id: 'cb-u2',
       title: 'Cell Structure and Organelles',
-      topics: [plasmaMembrane, wallEcm, nucleus, mitoChloro, er, golgi, lysoPerox, ribosomes, cytoskeleton],
+      topics: [
+        ...[plasmaMembrane, wallEcm, nucleus, mitoChloro, er, golgi, lysoPerox, ribosomes, cytoskeleton].map((t) => ({ ...t, examNotes: unit2Notes[t.id] })),
+        unit2Exam,
+      ],
     },
     { id: 'cb-u3', title: 'Membrane Transport and Cell Communication', topics: [] },
     { id: 'cb-u4', title: 'Cell Cycle and Cell Division', topics: [] },

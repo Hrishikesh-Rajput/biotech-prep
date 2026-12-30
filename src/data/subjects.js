@@ -47,4 +47,6 @@ export const topicText = (t) =>
     (t.keyPoints || []).join(' '),
     (t.history || []).map((h) => h.event).join(' '),
     (t.production || []).map((p) => p.title + ' ' + p.text).join(' '),
+    (t.examNotes?.notes || []).join(' '),
+    (t.exam ? [...t.exam.mcqs, ...t.exam.theory] : []).map((x) => x.q).join(' '),
   ].join(' ').toLowerCase();
