@@ -4,6 +4,15 @@ import plantAnimal from './unit1/plantAnimal';
 import components from './unit1/components';
 import sizeShape from './unit1/sizeShape';
 import historyScope from './unit1/historyScope';
+import plasmaMembrane from './unit2/plasmaMembrane';
+import wallEcm from './unit2/wallEcm';
+import nucleus from './unit2/nucleus';
+import mitoChloro from './unit2/mitoChloro';
+import er from './unit2/er';
+import golgi from './unit2/golgi';
+import lysoPerox from './unit2/lysoPerox';
+import ribosomes from './unit2/ribosomes';
+import cytoskeleton from './unit2/cytoskeleton';
 import { plantAnimalExplorer, componentsExplorer, sizeScaleExplorer } from './unit1/explorers';
 
 export default {
@@ -24,7 +33,11 @@ export default {
         historyScope,
       ],
     },
-    { id: 'cb-u2', title: 'Cell Structure and Organelles', topics: [] },
+    {
+      id: 'cb-u2',
+      title: 'Cell Structure and Organelles',
+      topics: [plasmaMembrane, wallEcm, nucleus, mitoChloro, er, golgi, lysoPerox, ribosomes, cytoskeleton],
+    },
     { id: 'cb-u3', title: 'Membrane Transport and Cell Communication', topics: [] },
     { id: 'cb-u4', title: 'Cell Cycle and Cell Division', topics: [] },
     { id: 'cb-u5', title: 'Cellular Processes and Applications', topics: [] },

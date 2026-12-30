@@ -57,6 +57,89 @@ export const extras = {
       { text: 'Hooke Looked, Leeuwenhoek Lived, Schleiden-Schwann Said, Virchow Verified.', meaning: 'Order of the key discoverers.' },
     ],
   },
+  'cb-membrane': {
+    tips: [
+      'Name the model, the authors and the year: fluid mosaic, Singer and Nicolson, 1972.',
+      'Membrane thickness differs between textbooks (about 7 to 10 nm). Use your university textbook value.',
+      'Cholesterol is a fluidity buffer. Plant membranes have related sterols and little cholesterol.',
+    ],
+    mnemonics: [
+      { text: 'Heads love water, Tails hate it.', meaning: 'Why phospholipids form a bilayer.' },
+    ],
+  },
+  'cb-wall-ecm': {
+    tips: [
+      'Match wall to organism: plant = cellulose, bacteria = peptidoglycan, fungi = chitin. Archaea lack true peptidoglycan.',
+      'Gram-positive bacteria have a thick peptidoglycan layer; Gram-negative have a thin one plus an outer membrane.',
+    ],
+    mnemonics: [
+      { text: 'Please Be Friendly: Plant cellulose, Bacteria peptidoglycan, Fungi chitin.', meaning: 'Wall material by organism.' },
+    ],
+  },
+  'cb-nucleus': {
+    tips: [
+      'The nucleolus has no membrane. This is a common true or false question.',
+      'Euchromatin is lightly stained and active; heterochromatin is darkly stained and mostly inactive.',
+    ],
+    mnemonics: [
+      { text: 'EU is "open for use", HETERO is "held back".', meaning: 'Euchromatin and heterochromatin.' },
+    ],
+  },
+  'cb-mito-chloro': {
+    tips: [
+      'Compare them in a table: membranes, DNA, ribosomes, site of reactions, proton gradient direction.',
+      'In mitochondria protons are pumped into the intermembrane space; in chloroplasts into the thylakoid lumen.',
+      'ATP yield per glucose is given as about 30 to 32 in newer books and 36 to 38 in older ones.',
+    ],
+    mnemonics: [
+      { text: 'Grana Get light, Stroma Stores sugar.', meaning: 'Light reactions in grana, sugar made in the stroma.' },
+    ],
+  },
+  'cb-er': {
+    tips: [
+      'Cells that secrete much protein have plentiful rough ER; liver and steroid-making cells have plentiful smooth ER.',
+      'N-linked glycosylation starts in the ER; O-linked glycosylation happens mainly in the Golgi.',
+    ],
+    mnemonics: [
+      { text: 'Rough makes pRoteins, Smooth makes Steroids.', meaning: 'Main jobs of the two types of ER.' },
+    ],
+  },
+  'cb-golgi': {
+    tips: [
+      'Remember the direction: ER, cis, medial, trans, destination.',
+      'I-cell disease: lysosomal enzymes are not tagged with mannose 6-phosphate and are secreted instead.',
+    ],
+    mnemonics: [
+      { text: 'cis = close to ER, trans = towards the exit.', meaning: 'The two faces of the Golgi.' },
+    ],
+  },
+  'cb-lyso-perox': {
+    tips: [
+      'Lysosomes are sometimes called "suicide bags", but most programmed cell death (apoptosis) is carried out by caspases.',
+      'Peroxisomes are not made by budding from the Golgi.',
+    ],
+    mnemonics: [
+      { text: 'LYSosome LYSes; PEROXisome handles PEROXide.', meaning: 'The name tells the job.' },
+    ],
+  },
+  'cb-ribosomes': {
+    tips: [
+      'Know which subunit each antibiotic targets.',
+      '16S rRNA belongs to bacteria and archaea; 18S rRNA belongs to eukaryotes.',
+    ],
+    mnemonics: [
+      { text: 'Odd for bacteria: 30, 50, 70. Even for eukaryotes: 40, 60, 80.', meaning: 'Read as tens: 3, 5, 7 are odd and 4, 6, 8 are even.' },
+    ],
+  },
+  'cb-cytoskeleton': {
+    tips: [
+      'Arrange by diameter: actin, intermediate filament, microtubule.',
+      'Cilia and flagella have 9 + 2; centrioles and basal bodies have 9 triplets and no central pair.',
+    ],
+    mnemonics: [
+      { text: 'AIM from thin to thick: Actin, Intermediate, Microtubule.', meaning: 'Order of filament diameters.' },
+    ],
+  },
   pcr: {
     tips: [
       'Know the three steps with temperatures: denaturation about 95 °C, annealing 50-65 °C, extension about 72 °C.',
