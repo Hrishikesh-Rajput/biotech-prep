@@ -5,6 +5,7 @@ import FilterRow from './FilterRow';
 
 const PARTS = [{ id: 'mcqs', label: 'MCQ' }, { id: 'theory', label: 'Theory' }];
 const LETTERS = ['A', 'B', 'C', 'D'];
+const PARTS_OF_ANSWER = [['what', 'What'], ['where', 'Where'], ['how', 'How'], ['real', 'Real life']];
 
 function Mcq({ item, n, picked, onPick }) {
   const { colors, settings } = useTheme();
@@ -40,11 +41,22 @@ function Theory({ item, n }) {
     <View style={{ backgroundColor: colors.card, borderRadius: 12, padding: 12, marginBottom: 10, borderWidth: 1, borderColor: colors.border }}>
       <Text style={{ color: colors.text, fontWeight: '700', fontSize: 15.5 * fs, lineHeight: 23 * fs }}>{n}. {item.q}</Text>
       <TouchableOpacity onPress={() => setOpen((v) => !v)} style={{ paddingVertical: 8 }}>
-        <Text style={{ color: colors.primary, fontWeight: '700', fontSize: 14 * fs }}>{open ? 'Hide answer points' : 'Show answer points'}</Text>
+        <Text style={{ color: colors.primary, fontWeight: '700', fontSize: 14 * fs }}>{open ? 'Hide answer' : 'Show answer'}</Text>
       </TouchableOpacity>
-      {open && item.points.map((p) => (
-        <Text key={p} style={{ color: colors.text, fontSize: 14.5 * fs, lineHeight: 22 * fs }}>• {p}</Text>
-      ))}
+      {open && (
+        <>
+          {item.more && PARTS_OF_ANSWER.map(([key, label]) => (
+            <View key={key} style={{ marginBottom: 8 }}>
+              <Text style={{ color: colors.primary, fontWeight: '800', fontSize: 13 * fs }}>{label.toUpperCase()}</Text>
+              <Text style={{ color: colors.text, fontSize: 14.5 * fs, lineHeight: 22 * fs }}>{item.more[key]}</Text>
+            </View>
+          ))}
+          <Text style={{ color: colors.primary, fontWeight: '800', fontSize: 13 * fs, marginBottom: 2 }}>POINTS TO INCLUDE</Text>
+          {item.points.map((p) => (
+            <Text key={p} style={{ color: colors.text, fontSize: 14.5 * fs, lineHeight: 22 * fs }}>• {p}</Text>
+          ))}
+        </>
+      )}
     </View>
   );
 }
