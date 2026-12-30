@@ -14,10 +14,14 @@ import StageSlider from '../components/StageSlider';
 import CellQuiz from '../components/CellQuiz';
 import OsmosisLab from '../components/OsmosisLab';
 import DnaToProtein from '../components/DnaToProtein';
+import StrandBuilder from '../components/StrandBuilder';
+import SpliceLab from '../components/SpliceLab';
+import MutationLab from '../components/MutationLab';
+import LacSwitch from '../components/LacSwitch';
 import { saveJSON, useBookmarks } from '../storage';
 import { useTheme } from '../theme';
 
-const EXPLORERS = { cellAnatomy: CellAnatomy, crossSection: CellCrossSection, sizeScale: SizeScale, stageSlider: StageSlider, cellQuiz: CellQuiz, osmosisLab: OsmosisLab, dnaToProtein: DnaToProtein };
+const EXPLORERS = { cellAnatomy: CellAnatomy, crossSection: CellCrossSection, sizeScale: SizeScale, stageSlider: StageSlider, cellQuiz: CellQuiz, osmosisLab: OsmosisLab, dnaToProtein: DnaToProtein, strandBuilder: StrandBuilder, spliceLab: SpliceLab, mutationLab: MutationLab, lacSwitch: LacSwitch };
 
 export default function TopicScreen({ route, navigation }) {
   const topic = findTopic(route.params.topicId);

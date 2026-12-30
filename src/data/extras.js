@@ -359,6 +359,270 @@ export const extras = {
       { text: '37, 5 and 7.4.', meaning: 'Temperature, % CO2 and pH.' },
     ],
   },
+  'mb-history': {
+    tips: [
+      "Define molecular biology in one line, then give its scope.",
+    ],
+    mnemonics: [
+      {"text":"DNA makes RNA makes Protein.","meaning":"The three molecules in order."},
+    ],
+  },
+  'mb-genetic-material': {
+    tips: [
+      "State the organism and the conclusion for each experiment.",
+    ],
+    mnemonics: [
+      {"text":"Griffith Guessed, Avery Affirmed, Hershey confirmed.","meaning":"Order of the experiments."},
+    ],
+  },
+  'mb-dna-structure': {
+    tips: [
+      "Draw the strands antiparallel and label 5' and 3' ends.",
+    ],
+    mnemonics: [
+      {"text":"Apple Tree, Car in Garage.","meaning":"A pairs T, C pairs G."},
+    ],
+  },
+  'mb-rna': {
+    tips: [
+      "Give structure and function for each type.",
+    ],
+    mnemonics: [
+      {"text":"M carries, T transfers, R builds.","meaning":"The three main RNAs."},
+    ],
+  },
+  'mb-denaturation': {
+    tips: [
+      "Draw the sigmoid melting curve and mark Tm.",
+    ],
+    mnemonics: [
+      {"text":"GC: Gets Hotter.","meaning":"More G-C raises Tm."},
+    ],
+  },
+  'mb-genome': {
+    tips: [
+      "Compare prokaryote and eukaryote genomes in a table.",
+    ],
+    mnemonics: [
+      {"text":"Pro is compact, Eu has extras.","meaning":"Introns and repeats."},
+    ],
+  },
+  'mb-replication-models': {
+    tips: [
+      "Draw the band positions for each generation.",
+    ],
+    mnemonics: [
+      {"text":"Semi means half old, half new.","meaning":"The accepted model."},
+    ],
+  },
+  'mb-replication-enzymes': {
+    tips: [
+      "Write each enzyme with its E. coli gene name if your course asks.",
+    ],
+    mnemonics: [
+      {"text":"Hi Sam, Please Pass the Ladle.","meaning":"Helicase, SSB, Primase, Polymerase, Ligase."},
+    ],
+  },
+  'mb-prok-replication': {
+    tips: [
+      "Draw the theta structure with two forks.",
+    ],
+    mnemonics: [
+      {"text":"I Eat Toast.","meaning":"Initiation, Elongation, Termination."},
+    ],
+  },
+  'mb-euk-replication': {
+    tips: [
+      "Explain why circular chromosomes have no end problem.",
+    ],
+    mnemonics: [
+      {"text":"Telomeres are shoelace tips.","meaning":"They protect chromosome ends."},
+    ],
+  },
+  'mb-mutations': {
+    tips: [
+      "Give one example for each mutation type.",
+    ],
+    mnemonics: [
+      {"text":"Silent says nothing, Missense swaps, Nonsense stops.","meaning":"Effects of substitutions."},
+    ],
+  },
+  'mb-repair': {
+    tips: [
+      "Match each disease to its faulty pathway.",
+    ],
+    mnemonics: [
+      {"text":"Direct, Excise, Mismatch, Break.","meaning":"Four repair routes."},
+    ],
+  },
+  'mb-recombination': {
+    tips: [
+      "Distinguish homologous, site-specific and transposition.",
+    ],
+    mnemonics: [
+      {"text":"McClintock: maize that moves.","meaning":"Who found jumping genes."},
+    ],
+  },
+  'mb-rna-polymerase': {
+    tips: [
+      "Draw the promoter with positions marked.",
+    ],
+    mnemonics: [
+      {"text":"TATA at Ten.","meaning":"The -10 box."},
+    ],
+  },
+  'mb-prok-transcription': {
+    tips: [
+      "Draw both terminator types.",
+    ],
+    mnemonics: [
+      {"text":"Hairpin and U: we are through.","meaning":"Intrinsic termination."},
+    ],
+  },
+  'mb-euk-transcription': {
+    tips: [
+      "Make a table of polymerase, product and location.",
+    ],
+    mnemonics: [
+      {"text":"1, 2, 3: R, M, T.","meaning":"Pol I rRNA, II mRNA, III tRNA."},
+    ],
+  },
+  'mb-rna-processing': {
+    tips: [
+      "Draw pre-mRNA and mature mRNA side by side.",
+    ],
+    mnemonics: [
+      {"text":"Cap, Cut, Tail: Introns out, Exons exit.","meaning":"What happens and where they go."},
+    ],
+  },
+  'mb-alt-splicing': {
+    tips: [
+      "Use apoB as the editing example.",
+    ],
+    mnemonics: [
+      {"text":"Same book, different editions.","meaning":"Isoforms from one gene."},
+    ],
+  },
+  'mb-transcription-inhibitors': {
+    tips: [
+      "Give target and use for each inhibitor.",
+    ],
+    mnemonics: [
+      {"text":"RIFampicin: RNA Initiation Fails.","meaning":"It stops RNA synthesis early."},
+    ],
+  },
+  'mb-genetic-code': {
+    tips: [
+      "List the properties of the code with one line each.",
+    ],
+    mnemonics: [
+      {"text":"U Are Away, U Are Gone, U Go Away.","meaning":"UAA, UAG, UGA stop."},
+    ],
+  },
+  'mb-trna': {
+    tips: [
+      "Draw the cloverleaf and label every arm.",
+    ],
+    mnemonics: [
+      {"text":"Activate, then Attach.","meaning":"The two steps of charging."},
+    ],
+  },
+  'mb-ribosome-translation': {
+    tips: [
+      "Draw the three sites in order with the mRNA direction.",
+    ],
+    mnemonics: [
+      {"text":"APE: Arrive, Peptide, Exit.","meaning":"What each site does."},
+    ],
+  },
+  'mb-translation-steps': {
+    tips: [
+      "Write the factors for bacteria if your syllabus asks.",
+    ],
+    mnemonics: [
+      {"text":"Start, Stretch, Stop.","meaning":"Three stages."},
+    ],
+  },
+  'mb-ptm': {
+    tips: [
+      "Give a protein example for every modification.",
+    ],
+    mnemonics: [
+      {"text":"PGCD: Please Give Cells Direction.","meaning":"Phosphate, Glycan, Cleavage, Disulphide."},
+    ],
+  },
+  'mb-folding': {
+    tips: [
+      "Link misfolding to a named disease.",
+    ],
+    mnemonics: [
+      {"text":"Ubiquitin is the kiss of death.","meaning":"Tag for destruction."},
+    ],
+  },
+  'mb-translation-inhibitors': {
+    tips: [
+      "Make a table of drug, subunit and step.",
+    ],
+    mnemonics: [
+      {"text":"Buy AT 30, CEll at 50.","meaning":"Aminoglycosides and Tetracycline on 30S; Chloramphenicol and Erythromycin on 50S."},
+    ],
+  },
+  'mb-lac-operon': {
+    tips: [
+      "Show all four glucose and lactose conditions.",
+    ],
+    mnemonics: [
+      {"text":"Lactose in, repressor off; Glucose out, CAP on.","meaning":"Conditions for high expression."},
+    ],
+  },
+  'mb-trp-operon': {
+    tips: [
+      "Compare lac and trp in a table.",
+    ],
+    mnemonics: [
+      {"text":"Lac is induced, Trp is repressed.","meaning":"The key contrast."},
+    ],
+  },
+  'mb-euk-regulation': {
+    tips: [
+      "Organise the answer by level of control.",
+    ],
+    mnemonics: [
+      {"text":"Acetyl Activates, Methyl often Mutes.","meaning":"Common effects of marks."},
+    ],
+  },
+  'mb-rnai': {
+    tips: [
+      "Contrast siRNA and miRNA.",
+    ],
+    mnemonics: [
+      {"text":"Dicer dices, RISC risks the message.","meaning":"Order of action."},
+    ],
+  },
+  'mb-gel-blotting': {
+    tips: [
+      "Draw the flow and name the probe for each blot.",
+    ],
+    mnemonics: [
+      {"text":"SNoW DRoP.","meaning":"Southern-DNA, Northern-RNA, Western-Protein."},
+    ],
+  },
+  'mb-sequencing': {
+    tips: [
+      "Explain why ddNTP stops the chain.",
+    ],
+    mnemonics: [
+      {"text":"Dideoxy: Dead end.","meaning":"No further addition."},
+    ],
+  },
+  'mb-recombinant': {
+    tips: [
+      "Draw the cloning steps with a plasmid map.",
+    ],
+    mnemonics: [
+      {"text":"Cut, Paste, Deliver, Select.","meaning":"Steps of cloning."},
+    ],
+  },
   pcr: {
     tips: [
       'Know the three steps with temperatures: denaturation about 95 °C, annealing 50-65 °C, extension about 72 °C.',
