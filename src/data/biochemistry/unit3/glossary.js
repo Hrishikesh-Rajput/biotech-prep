@@ -1,0 +1,16 @@
+export default [
+  { term: "Apoenzyme", aliases: [], def: "The protein part of an enzyme without its cofactor; inactive." },
+  { term: "Holoenzyme", aliases: [], def: "The active enzyme: apoenzyme plus its cofactor." },
+  { term: "Coenzyme", aliases: [], def: "A small organic helper molecule, often from a vitamin, that carries electrons or groups." },
+  { term: "Active site", aliases: ["catalytic site"], def: "The cleft on an enzyme where the substrate binds and the reaction occurs." },
+  { term: "Induced fit", aliases: [], def: "Model where binding of the substrate changes the shape of the active site (Koshland)." },
+  { term: "Activation energy", aliases: ["Ea"], def: "The energy needed to reach the transition state; enzymes lower it." },
+  { term: "Michaelis constant", aliases: ["Km"], def: "Substrate concentration at which the velocity is half of Vmax." },
+  { term: "Vmax", aliases: ["maximum velocity"], def: "The highest rate of an enzyme when it is fully saturated with substrate." },
+  { term: "Lineweaver-Burk plot", aliases: ["double-reciprocal plot"], def: "A plot of 1/v against 1/[S] that gives a straight line." },
+  { term: "Competitive inhibitor", aliases: [], def: "A molecule like the substrate that binds the active site; raises Km, Vmax unchanged." },
+  { term: "Allosteric enzyme", aliases: [], def: "An enzyme regulated at a site apart from the active site, often with a sigmoid curve." },
+  { term: "Isozyme", aliases: ["isoenzyme"], def: "Different forms of an enzyme that catalyse the same reaction." },
+  { term: "Free energy", aliases: ["Gibbs free energy"], def: "The energy available to do work; its change ΔG shows if a reaction is spontaneous." },
+  { term: "Exergonic", aliases: [], def: "A reaction with negative ΔG that releases free energy." },
+];

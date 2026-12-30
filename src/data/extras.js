@@ -901,4 +901,9 @@ const baseExtras = {
   },
 };
 
-export const extras = { ...baseExtras, ...geneticsExtras };
+import { subjectExtras as geneticsExtras } from './genetics';
+import { subjectExtras as biochemistryExtras } from './biochemistry';
+
+const baseExtras = { ...baseExtras, ...geneticsExtras };
+
+export const extras = { ...baseExtras, ...geneticsExtras, ...biochemistryExtras };
