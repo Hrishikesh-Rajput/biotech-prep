@@ -2,6 +2,7 @@ import { subjectExtras as geneticsExtras } from './genetics';
 import { subjectExtras as biochemistryExtras } from './biochemistry';
 import { subjectExtras as immunologyExtras } from './immunology';
 import { subjectExtras as genengExtras } from './geneticengineering';
+import { subjectExtras as bioprocessExtras } from './bioprocess';
 
 const baseExtras = {
   'cb-cell-theory': {
@@ -904,4 +905,4 @@ const baseExtras = {
   },
 };
 
-export const extras = { ...baseExtras, ...geneticsExtras, ...biochemistryExtras, ...immunologyExtras, ...genengExtras };
+export const extras = { ...baseExtras, ...geneticsExtras, ...biochemistryExtras, ...immunologyExtras, ...genengExtras, ...bioprocessExtras };
