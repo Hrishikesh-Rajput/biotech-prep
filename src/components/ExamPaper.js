@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { View, Text, TouchableOpacity } from 'react-native';
 import { useTheme } from '../theme';
 import { Tabs, Button, ProgressBar } from './ui';
+import { saveScore } from '../storage';
 
 const PARTS = [{ id: 'mcqs', label: 'MCQ' }, { id: 'theory', label: 'Theory' }];
 const LETTERS = ['A', 'B', 'C', 'D'];
@@ -61,7 +62,7 @@ function Theory({ item, n }) {
   );
 }
 
-export default function ExamPaper({ exam }) {
+export default function ExamPaper({ id, exam }) {
   const { colors, settings } = useTheme();
   const fs = settings.fontScale;
   const [part, setPart] = useState('mcqs');
@@ -70,6 +71,13 @@ export default function ExamPaper({ exam }) {
   const total = exam.mcqs.length;
   const tried = Object.keys(picks).length;
   const score = Object.entries(picks).filter(([i, p]) => exam.mcqs[i].answer === p).length;
+  const answer = (p) => {
+    const next = { ...picks, [at]: p };
+    setPicks(next);
+    if (Object.keys(next).length === total) {
+      saveScore(id, exam.mcqs.filter((m, i) => m.answer === next[i]).length, total);
+    }
+  };
   const marks = [...new Set(exam.theory.map((t) => t.marks))];
 
   return (
@@ -83,7 +91,7 @@ export default function ExamPaper({ exam }) {
             <Text style={{ color: colors.sub, fontSize: 13 * fs }}>Score {score} of {tried} answered</Text>
           </View>
           <View style={{ marginBottom: 12 }}><ProgressBar value={tried / total} /></View>
-          <Mcq key={exam.mcqs[at].q} item={exam.mcqs[at]} n={at + 1} picked={picks[at]} onPick={(p) => setPicks((cur) => ({ ...cur, [at]: p }))} />
+          <Mcq key={exam.mcqs[at].q} item={exam.mcqs[at]} n={at + 1} picked={picks[at]} onPick={answer} />
           <View style={{ flexDirection: 'row', gap: 10 }}>
             <Button label="◀ Back" disabled={at === 0} onPress={() => setAt(at - 1)} style={{ flex: 1 }} />
             <Button label={picks[at] === undefined ? 'Skip ▶' : 'Next question ▶'} solid disabled={at === total - 1} onPress={() => setAt(at + 1)} style={{ flex: 1 }} />

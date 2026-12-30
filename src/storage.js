@@ -34,3 +34,15 @@ export function useOpened() {
   useFocusEffect(useCallback(() => { loadJSON('opened', []).then(setIds); }, []));
   return ids;
 }
+
+// Best MCQ score for each unit quiz, saved once every question has been answered.
+export async function saveScore(id, score, total) {
+  const all = await loadJSON('quizScores', {});
+  const best = Math.max(score, all[id]?.best ?? 0);
+  await saveJSON('quizScores', { ...all, [id]: { best, total, last: score } });
+}
+export async function resetProgress() {
+  await saveJSON('opened', []);
+  await saveJSON('quizScores', {});
+  await saveJSON('lastRead', null);
+}

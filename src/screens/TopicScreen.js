@@ -82,7 +82,7 @@ export default function TopicScreen({ route, navigation }) {
       )}
 
       <View style={{ paddingHorizontal: 16 }}>
-        {topic.exam ? <ExamPaper exam={topic.exam} /> : (
+        {topic.exam ? <ExamPaper key={topic.id} id={topic.id} exam={topic.exam} /> : (
           <>
           <View style={shown('learn')}>
             {topic.what && (

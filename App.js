@@ -14,9 +14,10 @@ import BookmarksScreen from './src/screens/BookmarksScreen';
 import SettingsScreen from './src/screens/SettingsScreen';
 import GlossaryScreen from './src/screens/GlossaryScreen';
 import Icon from './src/components/Icon';
+import ProfileScreen from './src/screens/ProfileScreen';
 
 const Stack = createNativeStackNavigator();
-const HOME_ICONS = [['search', 'Search'], ['book', 'Glossary'], ['bookmark', 'Bookmarks'], ['settings', 'Settings']];
+const HOME_ICONS = [['search', 'Search'], ['book', 'Glossary'], ['bookmark', 'Bookmarks'], ['user', 'Profile']];
 
 function Root() {
   const { colors, isDark } = useTheme();
@@ -50,6 +51,7 @@ function Root() {
         <Stack.Screen name="Search" component={SearchScreen} />
         <Stack.Screen name="Glossary" component={GlossaryScreen} options={{ title: 'Glossary' }} />
         <Stack.Screen name="Bookmarks" component={BookmarksScreen} />
+        <Stack.Screen name="Profile" component={ProfileScreen} options={{ title: 'My progress' }} />
         <Stack.Screen name="Settings" component={SettingsScreen} />
       </Stack.Navigator>
     </NavigationContainer>
