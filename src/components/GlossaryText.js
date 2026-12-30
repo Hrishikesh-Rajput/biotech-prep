@@ -1,5 +1,5 @@
 import React, { createContext, useContext, useMemo, useState } from 'react';
-import { Text, Modal, Pressable, View } from 'react-native';
+import { Text, Modal, Pressable } from 'react-native';
 import { useTheme } from '../theme';
 import { splitText } from '../data/glossary';
 

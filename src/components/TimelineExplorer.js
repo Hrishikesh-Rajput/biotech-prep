@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
-import { View, Text, TouchableOpacity, ScrollView } from 'react-native';
+import { View, Text, TouchableOpacity } from 'react-native';
 import Svg, { Rect, Circle, Ellipse, Path, Line } from 'react-native-svg';
+import FilterRow from './FilterRow';
 import { useTheme } from '../theme';
 
 const SCIENTISTS = [
@@ -135,28 +136,11 @@ export default function TimelineExplorer({ spec }) {
   const profile = sel ? spec.profiles[sel.sci] : null;
   const filtered = sci !== 'all' || disc !== 'all' || per !== 'all';
 
-  const Chip = ({ label, on, onPress }) => (
-    <TouchableOpacity onPress={onPress}
-      style={{ paddingVertical: 7, paddingHorizontal: 12, borderRadius: 18, marginRight: 8,
-        backgroundColor: on ? colors.primary : colors.card, borderWidth: 1, borderColor: colors.border }}>
-      <Text style={{ color: on ? '#fff' : colors.text, fontWeight: '600', fontSize: 13 * fs }}>{label}</Text>
-    </TouchableOpacity>
-  );
-
-  const Row = ({ title, list, value, set }) => (
-    <View style={{ marginBottom: 10 }}>
-      <Text style={{ color: colors.sub, fontSize: 12 * fs, fontWeight: '700', marginBottom: 5 }}>{title}</Text>
-      <ScrollView horizontal showsHorizontalScrollIndicator={false}>
-        {list.map((o) => <Chip key={o.id} label={o.label} on={value === o.id} onPress={() => set(o.id)} />)}
-      </ScrollView>
-    </View>
-  );
-
   return (
     <View>
-      <Row title="SCIENTIST" list={SCIENTISTS} value={sci} set={setSci} />
-      <Row title="DISCOVERY" list={DISCOVERIES} value={disc} set={setDisc} />
-      <Row title="PERIOD" list={PERIODS} value={per} set={setPer} />
+      <FilterRow title="SCIENTIST" list={SCIENTISTS} value={sci} onChange={setSci} />
+      <FilterRow title="DISCOVERY" list={DISCOVERIES} value={disc} onChange={setDisc} />
+      <FilterRow title="PERIOD" list={PERIODS} value={per} onChange={setPer} />
 
       <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', marginBottom: 8 }}>
         <Text style={{ color: colors.sub, fontSize: 12 * fs }}>{events.length} event{events.length === 1 ? '' : 's'} shown</Text>
