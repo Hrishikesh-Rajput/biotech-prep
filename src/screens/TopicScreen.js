@@ -10,10 +10,11 @@ import CellCrossSection from '../components/CellCrossSection';
 import SizeScale from '../components/SizeScale';
 import ExamDrawing from '../components/ExamDrawing';
 import ExamPaper from '../components/ExamPaper';
+import StageSlider from '../components/StageSlider';
 import { saveJSON, useBookmarks } from '../storage';
 import { useTheme } from '../theme';
 
-const EXPLORERS = { cellAnatomy: CellAnatomy, crossSection: CellCrossSection, sizeScale: SizeScale };
+const EXPLORERS = { cellAnatomy: CellAnatomy, crossSection: CellCrossSection, sizeScale: SizeScale, stageSlider: StageSlider };
 
 export default function TopicScreen({ route, navigation }) {
   const topic = findTopic(route.params.topicId);

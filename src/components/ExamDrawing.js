@@ -1,15 +1,8 @@
 import React, { useState } from 'react';
 import { View, Text, TouchableOpacity } from 'react-native';
-import Svg, { Circle, Ellipse, Rect, Path, Line, G, Text as SvgText } from 'react-native-svg';
+import Svg, { Circle, Line, G, Text as SvgText } from 'react-native-svg';
 import { useTheme } from '../theme';
-
-function Shape({ s }) {
-  const paint = { fill: s.fill, stroke: s.stroke, strokeWidth: s.sw };
-  if (s.type === 'ellipse') return <Ellipse cx={s.cx} cy={s.cy} rx={s.rx} ry={s.ry} {...paint} />;
-  if (s.type === 'circle') return <Circle cx={s.cx} cy={s.cy} r={s.r} {...paint} />;
-  if (s.type === 'rect') return <Rect x={s.x} y={s.y} width={s.w} height={s.h} rx={s.rx} {...paint} />;
-  return <Path d={s.d} strokeLinecap="round" {...paint} />;
-}
+import Shape from './Shape';
 
 // A labelled drawing to practise for exams. Tap a number or a name to see what it is.
 export default function ExamDrawing({ drawing }) {

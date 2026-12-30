@@ -212,6 +212,77 @@ export const extras = {
       { text: 'Tight seals, Desmosomes hold, Gaps talk.', meaning: 'Job of each junction.' },
     ],
   },
+  'cb-cycle': {
+    tips: [
+      'Do not list M phase as part of interphase.',
+      'Quote durations as approximate.',
+    ],
+    mnemonics: [
+      { text: 'Go Sally Go! Make (children).', meaning: 'G1, S, G2, M in order.' },
+    ],
+  },
+  'cb-phases': {
+    tips: [
+      'State DNA content and chromosome number separately.',
+      'A human cell has 46 chromosomes in both G1 and G2.',
+    ],
+    mnemonics: [
+      { text: 'S for Synthesis; G for Gap.', meaning: 'What the letters mean.' },
+    ],
+  },
+  'cb-checkpoints': {
+    tips: [
+      'Write the cyclin and its CDK together.',
+      'Books differ on which CDK pairs with cyclin A in G2; both CDK2 and CDK1 are involved.',
+    ],
+    mnemonics: [
+      { text: 'D, E, A, B: cyclins in order of appearance.', meaning: 'D then E then A then B.' },
+    ],
+  },
+  'cb-mitosis': {
+    tips: [
+      'Draw with 2n = 4 to keep diagrams quick and clear.',
+      'Mention prometaphase if your textbook includes it.',
+    ],
+    mnemonics: [
+      { text: 'PMAT.', meaning: 'Prophase, Metaphase, Anaphase, Telophase.' },
+    ],
+  },
+  'cb-meiosis': {
+    tips: [
+      'Homologues separate in anaphase I, chromatids in anaphase II.',
+      'Chiasmata are seen clearly in diplotene.',
+    ],
+    mnemonics: [
+      { text: 'Lazy Zebras Play During Day.', meaning: 'Leptotene, Zygotene, Pachytene, Diplotene, Diakinesis.' },
+    ],
+  },
+  'cb-mit-mei': {
+    tips: [
+      'Give at least five differences for five marks.',
+    ],
+    mnemonics: [
+      { text: 'MiTosis = Two cells; MEiosis makes Eggs (and sperm).', meaning: 'Which makes what.' },
+    ],
+  },
+  'cb-apoptosis': {
+    tips: [
+      'Use the words shrinkage, blebbing and apoptotic bodies.',
+      'Initiators: caspase-8 and 9. Executioners: 3 and 7.',
+    ],
+    mnemonics: [
+      { text: '8 for Extrinsic, 9 for Intrinsic.', meaning: 'Initiator caspases.' },
+    ],
+  },
+  'cb-cancer': {
+    tips: [
+      'Say gain of function for oncogenes and loss of function for suppressors.',
+      'Not every tumour is cancer: benign tumours do not spread.',
+    ],
+    mnemonics: [
+      { text: 'Oncogene = accelerator stuck; suppressor = brake broken.', meaning: 'The two kinds of change.' },
+    ],
+  },
   pcr: {
     tips: [
       'Know the three steps with temperatures: denaturation about 95 °C, annealing 50-65 °C, extension about 72 °C.',

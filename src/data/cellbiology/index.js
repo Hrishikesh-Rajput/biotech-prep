@@ -25,6 +25,17 @@ import receptors from './unit3/receptors';
 import junctions from './unit3/junctions';
 import unit3Exam from './unit3/exam';
 import unit3Notes from './unit3/examNotes';
+import cellCycle from './unit4/cellCycle';
+import phases from './unit4/phases';
+import checkpoints from './unit4/checkpoints';
+import mitosis from './unit4/mitosis';
+import meiosis from './unit4/meiosis';
+import compare from './unit4/compare';
+import apoptosis from './unit4/apoptosis';
+import cancer from './unit4/cancer';
+import unit4Exam from './unit4/exam';
+import unit4Notes from './unit4/examNotes';
+import { mitosisStages, meiosisStages } from './unit4/stages';
 import { plantAnimalExplorer, componentsExplorer, sizeScaleExplorer } from './unit1/explorers';
 
 export default {
@@ -61,7 +72,19 @@ export default {
         unit3Exam,
       ],
     },
-    { id: 'cb-u4', title: 'Cell Cycle and Cell Division', topics: [] },
+    {
+      id: 'cb-u4',
+      title: 'Cell Cycle and Cell Division',
+      topics: [
+        ...[
+          cellCycle, phases, checkpoints,
+          { ...mitosis, explorer: mitosisStages },
+          { ...meiosis, explorer: meiosisStages },
+          compare, apoptosis, cancer,
+        ].map((t) => ({ ...t, examNotes: unit4Notes[t.id] })),
+        unit4Exam,
+      ],
+    },
     { id: 'cb-u5', title: 'Cellular Processes and Applications', topics: [] },
   ],
 };
