@@ -140,6 +140,78 @@ export const extras = {
       { text: 'AIM from thin to thick: Actin, Intermediate, Microtubule.', meaning: 'Order of filament diameters.' },
     ],
   },
+  'cb-fluid-mosaic': {
+    tips: [
+      'Quote the year and both authors: Singer and Nicolson, 1972.',
+      'Cholesterol has opposite effects at high and low temperature. Say both.',
+    ],
+    mnemonics: [
+      { text: 'Fluid for movement, Mosaic for the pattern.', meaning: 'What each word means.' },
+    ],
+  },
+  'cb-passive': {
+    tips: [
+      'Both kinds of diffusion are passive; only one needs a protein.',
+      'A saturation curve points to a carrier.',
+    ],
+    mnemonics: [
+      { text: 'Passive is Pay nothing.', meaning: 'No ATP is spent.' },
+    ],
+  },
+  'cb-active': {
+    tips: [
+      'Always state the ratio 3:2 and the ATP.',
+      'Secondary active transport uses ATP only indirectly.',
+    ],
+    mnemonics: [
+      { text: '3 Na out, 2 K in: "salty banana" - sodium (salt) out, potassium (banana) in.', meaning: 'Direction of the pump.' },
+    ],
+  },
+  'cb-osmosis': {
+    tips: [
+      'Water moves towards the higher solute concentration.',
+      'In water potential terms, water moves from higher to lower water potential.',
+    ],
+    mnemonics: [
+      { text: 'HypO makes the cell like an O.', meaning: 'Hypotonic solution makes cells swell.' },
+    ],
+  },
+  'cb-endo-exo': {
+    tips: [
+      'Endo = into, Exo = out of.',
+      'Do not call bulk transport passive.',
+    ],
+    mnemonics: [
+      { text: 'ENdo ENters, EXo EXits.', meaning: 'Direction of each process.' },
+    ],
+  },
+  'cb-signalling': {
+    tips: [
+      'A common question asks you to tell paracrine from endocrine by distance.',
+      'Some molecules act in more than one mode.',
+    ],
+    mnemonics: [
+      { text: 'Auto = self, Para = beside, Endo = through blood.', meaning: 'Signalling types.' },
+    ],
+  },
+  'cb-receptors': {
+    tips: [
+      'GPCRs have seven transmembrane helices.',
+      'Water-soluble ligands usually use surface receptors.',
+    ],
+    mnemonics: [
+      { text: 'Really Good Actors Can Perform: Receptor, G protein, Adenylyl cyclase, cAMP, PKA.', meaning: 'Order of the cAMP pathway.' },
+    ],
+  },
+  'cb-junctions': {
+    tips: [
+      'Match each junction with its protein and filament.',
+      'Plasmodesmata are the plant counterpart often compared with gap junctions.',
+    ],
+    mnemonics: [
+      { text: 'Tight seals, Desmosomes hold, Gaps talk.', meaning: 'Job of each junction.' },
+    ],
+  },
   pcr: {
     tips: [
       'Know the three steps with temperatures: denaturation about 95 °C, annealing 50-65 °C, extension about 72 °C.',

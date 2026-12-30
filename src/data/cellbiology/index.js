@@ -15,6 +15,16 @@ import ribosomes from './unit2/ribosomes';
 import cytoskeleton from './unit2/cytoskeleton';
 import unit2Exam from './unit2/exam';
 import unit2Notes from './unit2/examNotes';
+import fluidMosaic from './unit3/fluidMosaic';
+import passive from './unit3/passive';
+import active from './unit3/active';
+import osmosis from './unit3/osmosis';
+import bulk from './unit3/bulk';
+import signalling from './unit3/signalling';
+import receptors from './unit3/receptors';
+import junctions from './unit3/junctions';
+import unit3Exam from './unit3/exam';
+import unit3Notes from './unit3/examNotes';
 import { plantAnimalExplorer, componentsExplorer, sizeScaleExplorer } from './unit1/explorers';
 
 export default {
@@ -43,7 +53,14 @@ export default {
         unit2Exam,
       ],
     },
-    { id: 'cb-u3', title: 'Membrane Transport and Cell Communication', topics: [] },
+    {
+      id: 'cb-u3',
+      title: 'Membrane Transport and Cell Communication',
+      topics: [
+        ...[fluidMosaic, passive, active, osmosis, bulk, signalling, receptors, junctions].map((t) => ({ ...t, examNotes: unit3Notes[t.id] })),
+        unit3Exam,
+      ],
+    },
     { id: 'cb-u4', title: 'Cell Cycle and Cell Division', topics: [] },
     { id: 'cb-u5', title: 'Cellular Processes and Applications', topics: [] },
   ],
