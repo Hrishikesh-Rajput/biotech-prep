@@ -1,0 +1,17 @@
+export default [
+  { term: "Competent cell", aliases: ["competent cells"], def: "Bacterial cell treated so that it can take up foreign DNA." },
+  { term: "Ligation", aliases: [], def: "Joining of DNA ends by T4 DNA ligase to make a phosphodiester bond." },
+  { term: "Blue-white screening", aliases: ["X-gal screening"], def: "Colour test that finds recombinant colonies because an insert breaks lacZ alpha." },
+  { term: "X-gal", aliases: [], def: "Colourless substrate that beta-galactosidase cuts to a blue product." },
+  { term: "IPTG", aliases: [], def: "Non-metabolisable lactose analogue that induces the lac promoter." },
+  { term: "cDNA library", aliases: [], def: "Collection of clones made from mRNA copies, without introns." },
+  { term: "Genomic library", aliases: [], def: "Collection of clones that together hold all the DNA of an organism." },
+  { term: "Taq polymerase", aliases: ["Taq"], def: "Heat-stable DNA polymerase from Thermus aquaticus used in PCR." },
+  { term: "Ct value", aliases: ["Ct","threshold cycle"], def: "Cycle number in qPCR at which fluorescence crosses the threshold." },
+  { term: "Probe", aliases: [], def: "Labelled single-stranded nucleic acid used to find a complementary sequence." },
+  { term: "Colony hybridization", aliases: [], def: "Screening of bacterial colonies on a membrane with a labelled probe." },
+  { term: "PAM", aliases: ["protospacer adjacent motif"], def: "Short sequence (NGG for SpCas9) next to the target needed for Cas9 cutting." },
+  { term: "Guide RNA", aliases: ["sgRNA"], def: "RNA that directs Cas9 to a matching DNA target." },
+  { term: "NHEJ", aliases: ["non-homologous end joining"], def: "Error-prone repair of a double-strand break that causes indels." },
+  { term: "HDR", aliases: ["homology-directed repair"], def: "Precise repair of a break using a homologous template." },
+];

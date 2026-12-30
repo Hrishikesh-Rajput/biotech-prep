@@ -1,6 +1,7 @@
 import { subjectGlossary as geneticsGlossary } from './genetics';
 import { subjectGlossary as biochemistryGlossary } from './biochemistry';
 import { subjectGlossary as immunologyGlossary } from './immunology';
+import { subjectGlossary as genengGlossary } from './geneticengineering';
 
 const baseGlossary = [
   { term: 'Cell theory', aliases: [], def: 'All living things are made of cells, the cell is the basic unit of life, and all cells arise from pre-existing cells.' },
@@ -155,7 +156,7 @@ const baseGlossary = [
 
 // Terms added by the subject folders. A term is skipped if the name or an alias is already defined.
 const known = new Set(baseGlossary.flatMap((g) => [g.term, ...g.aliases].map((x) => x.toLowerCase())));
-const extraTerms = [...geneticsGlossary, ...biochemistryGlossary, ...immunologyGlossary].filter((g) => {
+const extraTerms = [...geneticsGlossary, ...biochemistryGlossary, ...immunologyGlossary, ...genengGlossary].filter((g) => {
   const names = [g.term, ...g.aliases].map((x) => x.toLowerCase());
   if (names.some((n) => known.has(n))) return false;
   names.forEach((n) => known.add(n));

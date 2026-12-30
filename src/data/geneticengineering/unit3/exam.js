@@ -1,0 +1,33 @@
+// Unit 3 exam practice. answer is the index of the correct option (0 = A).
+export default {
+  id: 'gx-u3-exam',
+  title: 'Exam: Unit 3',
+  summary: '15 MCQs and 6 theory questions.',
+  exam: {
+    mcqs: [
+      {"q":"In gel electrophoresis DNA moves towards the","options":["cathode (negative pole)","centre of the gel","no pole","anode (positive pole)"],"answer":3,"why":"Phosphate groups make DNA negatively charged."},
+      {"q":"Which gel is best for separating DNA fragments that differ by one base?","options":["0.5 percent agarose","starch","polyacrylamide","filter paper"],"answer":2,"why":"PAGE has the smallest pores."},
+      {"q":"Migration distance of linear DNA is proportional to","options":["the square of size","negative log of fragment size","the size itself","the GC content only"],"answer":1,"why":"Gives a straight line on a semi-log plot."},
+      {"q":"Ethidium bromide stains DNA by","options":["intercalating between the bases","binding the phosphates covalently","cutting the DNA","digesting the protein"],"answer":0,"why":"It glows orange under UV light."},
+      {"q":"In SDS-PAGE proteins separate mainly by","options":["natural charge","shape and charge","isoelectric point","mass"],"answer":3,"why":"SDS gives equal charge per mass."},
+      {"q":"In a two-colour microarray a red spot means the gene is","options":["more expressed in the control","equally expressed","more expressed in the test sample","not on the chip"],"answer":2,"why":"Cy5 (red) labels the test cDNA and Cy3 (green) the control."},
+      {"q":"On a plot of log size against distance, a marker of 10 kb at 10 mm and 1 kb at 40 mm gives a band at 25 mm of about","options":["5.5 kb","3.2 kb","2 kb","7 kb"],"answer":1,"why":"Log size = 0.5 at midpoint, 10 to the 0.5 = 3.16."},
+      {"q":"Southern blotting detects","options":["a DNA sequence","an RNA molecule","a protein","a lipid"],"answer":0,"why":"Named after Edwin Southern."},
+      {"q":"Which step is not used in a Northern blot?","options":["transfer to a membrane","hybridisation with a probe","detection of the label","alkali denaturation of the gel"],"answer":3,"why":"NaOH would hydrolyse RNA; a denaturing formaldehyde gel is used."},
+      {"q":"A Western blot detects a protein using","options":["a DNA probe","a restriction enzyme","an antibody","ethidium bromide"],"answer":2,"why":"Primary and enzyme-linked secondary antibodies are used."},
+      {"q":"In Sanger sequencing chain termination occurs because ddNTP lacks the","options":["5 phosphate","3-OH group","base","sugar ring"],"answer":1,"why":"No phosphodiester bond can form at the next position."},
+      {"q":"Illumina sequencing is based on","options":["reversible terminator sequencing by synthesis","measuring current through a pore","chemical cleavage of bases","restriction mapping"],"answer":0,"why":"One labelled base is added and imaged each cycle."},
+      {"q":"Which method gives the longest reads?","options":["Illumina","Sanger","chain-terminator gel","nanopore sequencing"],"answer":3,"why":"Reads of tens of kb or more are possible."},
+      {"q":"The coverage of a 4.6 Mb genome by 1 million reads of 150 bases is about","options":["3 times","330 times","33 times","150 times"],"answer":2,"why":"(150 x 1,000,000) / 4,600,000."},
+      {"q":"Short tandem repeats have repeat units of","options":["9 to 100 bases","2 to 6 bases","about 500 bases","1 kb or more"],"answer":1,"why":"VNTR minisatellites are longer."},
+    ],
+    theory: [
+      {"marks":2,"q":"What is a ddNTP?","points":["dideoxynucleotide","no 3-OH group","stops chain growth","used in Sanger sequencing"],"more":{"what":"A nucleotide lacking the 3-OH group.","where":"Added to sequencing reactions.","how":"When incorporated, no next nucleotide can be joined and the chain ends.","real":"Basis of Sanger sequencing."}},
+      {"marks":5,"q":"Explain how DNA fragments are separated and sized by agarose gel electrophoresis.","points":["DNA is negative","moves to anode","small fragments move farther","gel percentage matters","loading dye and marker","ethidium bromide staining","log size against distance graph"],"more":{"what":"Separation of DNA by size in an electric field.","where":"Molecular biology lab.","how":"Pour gel, load samples and ladder, run, stain, view under UV, plot log size against distance.","real":"Checking restriction digests and PCR products."}},
+      {"marks":5,"q":"Describe the steps of a Southern blot.","points":["restriction digest","agarose gel","denature with alkali","capillary transfer to nylon or nitrocellulose","fix","hybridise with labelled probe","wash","autoradiography"],"more":{"what":"Detects a specific DNA sequence.","where":"Gene analysis labs.","how":"Digest, run, denature, transfer, probe, wash, detect.","real":"Finding a transgene in a plant."}},
+      {"marks":5,"q":"Describe Sanger chain termination sequencing and how it was automated.","points":["template and primer","DNA polymerase","dNTP and ddNTP","chain stops at each base","fragments of all lengths","fluorescent dyes","capillary electrophoresis","laser reads colours"],"more":{"what":"Chain termination method of 1977.","where":"Sequencing labs.","how":"Polymerase copies template and stops randomly at ddNTP; dye order read in capillary.","real":"Human Genome Project and clone checking."}},
+      {"marks":10,"q":"Compare Southern, Northern and Western blotting and explain how a probe or antibody detects the target.","points":["Southern DNA, Northern RNA, Western protein","gels used","denaturation","membranes","probe hybridisation","antibody detection","labels such as 32P, biotin, digoxigenin","stringency","applications","table"],"more":{"what":"Blotting is transfer and detection of molecules on a membrane.","where":"Research and diagnostic labs.","how":"Compare target, gel, transfer, probe and result.","real":"HIV confirmation by Western blot; mRNA size by Northern blot."}},
+      {"marks":10,"q":"Explain DNA fingerprinting by STR analysis and describe how it is used in forensic and paternity cases. Add a note on DNA microarrays.","points":["STR repeat units 2 to 6 bases","VNTR 9 to 100","RFLP","PCR with fluorescent primers","capillary electrophoresis","compare profiles","product rule","paternity bands from parents","microarray with Cy3 and Cy5 cDNA hybridised to probes","expression profiling"],"more":{"what":"DNA fingerprinting uses variable repeat numbers.","where":"Crime labs and paternity testing.","how":"Extract DNA, PCR loci, size products, compare, calculate match probability.","real":"Identification of criminals and fathers; array studies of cancer."}},
+    ],
+  },
+};

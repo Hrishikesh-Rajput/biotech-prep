@@ -1,0 +1,33 @@
+// Unit 4 exam practice. answer is the index of the correct option (0 = A).
+export default {
+  id: 'gx-u4-exam',
+  title: 'Exam: Unit 4',
+  summary: '15 MCQs and 6 theory questions.',
+  exam: {
+    mcqs: [
+      {"q":"Which signal induces the vir genes of the Ti plasmid?","options":["Acetosyringone from wounded plant cells","Opines","Auxin","Kanamycin"],"answer":0,"why":"Phenolic compounds released by wounds switch on VirA/VirG."},
+      {"q":"The T-DNA of the Ti plasmid is flanked by","options":["IS elements","Inverted telomeres","lac operators","25 bp border repeats"],"answer":3,"why":"Left and right borders mark what is transferred."},
+      {"q":"In a binary vector system the vir genes are located on","options":["the same plasmid as the T-DNA","the bacterial chromosome of E. coli","a separate helper plasmid","the plant chromosome"],"answer":2,"why":"The T-DNA plasmid is small and the vir genes are in trans."},
+      {"q":"Which method is most suitable for transforming many monocot cells directly?","options":["Calcium phosphate in bacteria","Gene gun (biolistics)","Heat shock of leaf discs","Phage transduction"],"answer":1,"why":"DNA-coated gold or tungsten particles penetrate cell walls."},
+      {"q":"Bt cotton protects against bollworm because it makes","options":["a Cry protein toxin from Bacillus thuringiensis","Vitamin A","Glyphosate-resistant EPSPS","Coat protein of a virus"],"answer":0,"why":"The Cry crystal protein kills larvae."},
+      {"q":"Golden Rice makes beta-carotene because it carries","options":["bar gene only","cry1Ac","nptII only","psy and crtI genes"],"answer":3,"why":"Phytoene synthase and carotene desaturase complete the pathway."},
+      {"q":"Kanamycin resistance in transgenic plant selection is given by","options":["bar","gusA","nptII","cry1Ac"],"answer":2,"why":"Neomycin phosphotransferase II inactivates kanamycin."},
+      {"q":"The first giant mice were made by injecting the gene for","options":["insulin","rat growth hormone","Factor VIII","tPA"],"answer":1,"why":"Palmiter and Brinster used a metallothionein promoter."},
+      {"q":"In the ES cell gene-targeting method, cells with random integration are killed by","options":["ganciclovir acting on HSV-tk","G418 acting on neo","kanamycin on bar","hygromycin"],"answer":0,"why":"The tk gene is lost with correct homologous recombination, so correct cells survive ganciclovir."},
+      {"q":"Dolly the sheep was produced by","options":["pronuclear microinjection","ES cell targeting","in vitro fertilisation only","nuclear transfer from an adult mammary cell"],"answer":3,"why":"SCNT put a somatic nucleus into an enucleated egg."},
+      {"q":"Which host is best for making glycosylated human erythropoietin?","options":["E. coli","Bacillus subtilis","CHO cells","Cell-free ribosome extract"],"answer":2,"why":"Mammalian cells give human-like glycosylation."},
+      {"q":"The first recombinant drug approved for use in humans (1982) was","options":["growth hormone","human insulin","tPA","interferon"],"answer":1,"why":"Humulin was made by Genentech and Eli Lilly."},
+      {"q":"Insoluble aggregates of overexpressed protein in E. coli are called","options":["inclusion bodies","plasmid clusters","peroxisomes","polysomes"],"answer":0,"why":"They need solubilising in urea or guanidine HCl and refolding."},
+      {"q":"ADA-SCID was the first disease treated in human gene therapy by","options":["germline injection of embryos","CRISPR editing of liver","oral vaccine","ex vivo transfer of the ADA gene into T cells"],"answer":3,"why":"The 1990 trial used a retroviral vector."},
+      {"q":"Biosafety level 3 is needed for working with","options":["non-pathogenic E. coli K-12","Ebola virus","Mycobacterium tuberculosis","baker's yeast"],"answer":2,"why":"BSL-3 covers serious airborne agents; Ebola is BSL-4."},
+    ],
+    theory: [
+      {"marks":2,"q":"Define transgenic organism and name two methods of gene transfer into plants.","points":["foreign gene stably integrated","passed to progeny","Agrobacterium Ti plasmid","gene gun","electroporation of protoplasts"],"more":{"what":"Organism with an added gene.","where":"Plants, animals and microbes.","how":"Gene is inserted, selected and inherited.","real":"Bt cotton."}},
+      {"marks":5,"q":"Explain the role of the Ti plasmid in Agrobacterium-mediated gene transfer.","points":["T-DNA","border repeats","vir genes","acetosyringone","T-strand and VirE2","tumour genes removed","binary vector"],"more":{"what":"Natural plant gene transfer system.","where":"Soil bacterium and wounded plant.","how":"Vir proteins cut and move the T-DNA to the plant nucleus.","real":"Disarmed Ti plasmids are used for transgenic crops."}},
+      {"marks":5,"q":"Describe the production of knockout mice by the ES cell method.","points":["ES cells from inner cell mass","targeting vector","homologous recombination","neo and tk selection","inject into blastocyst","chimera","germline transmission","homozygous mice"],"more":{"what":"Gene inactivated in mouse.","where":"Mouse blastocyst and foster mother.","how":"Targeting, selection, chimera, breeding.","real":"Models of human disease."}},
+      {"marks":5,"q":"Compare E. coli, yeast and mammalian cells as hosts for recombinant protein production.","points":["E. coli fast and cheap","no glycosylation","inclusion bodies","yeast secretion and glycosylation","mammalian correct modification","cost and speed","examples insulin, HBsAg, EPO"],"more":{"what":"Choice of expression host.","where":"Industry fermenters.","how":"Match host to protein properties.","real":"Insulin, hepatitis B vaccine, EPO."}},
+      {"marks":10,"q":"Describe the steps from gene to purified recombinant human insulin or growth hormone, including the problem of inclusion bodies.","points":["cDNA","expression vector","promoter","transformation","screening","fermenter","induction","harvest","inclusion bodies","refolding","chromatography","quality control","example Humulin"],"more":{"what":"Making a protein drug.","where":"From lab flask to factory.","how":"Clone, express, ferment, purify.","real":"Diabetes and growth hormone deficiency."}},
+      {"marks":10,"q":"Discuss gene therapy and the biosafety and ethical issues of genetic engineering.","points":["ex vivo and in vivo","somatic and germline","viral vectors","ADA-SCID","CAR-T","CRISPR therapy","risks","BSL levels","containment","Cartagena Protocol","GEAC and RCGM","consent","equity","germline editing"],"more":{"what":"Treating disease by gene transfer.","where":"Hospitals and regulated labs.","how":"Vectors, cells, and approval by committees.","real":"Casgevy, CAR-T, Bt cotton rules."}},
+    ],
+  },
+};

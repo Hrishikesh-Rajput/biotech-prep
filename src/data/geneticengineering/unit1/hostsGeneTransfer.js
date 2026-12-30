@@ -1,0 +1,61 @@
+import { node } from '../../cellbiology/unit4/node';
+
+export default {
+  id: "gx-hosts-gene-transfer",
+  title: "Host Cells and Gene Transfer Methods",
+  summary: "Hosts for cloning and ways to put DNA into cells.",
+  what: "The host is the cell in which the recombinant DNA is copied or expressed. E. coli is the common choice because it grows fast and is easy to manipulate; cloning strains such as DH5-alpha are recA- and endA- for stable plasmids, and BL21 lacks the Lon and OmpT proteases for expression. Yeast (Saccharomyces cerevisiae, Pichia pastoris) is eukaryotic, grows fast and can modify proteins. Insect cells (Sf9) with baculovirus give high yields with eukaryotic folding. Mammalian cells (CHO, HEK293) give full human-type glycosylation. DNA enters bacteria by transformation: cells are made competent with ice-cold CaCl2 and given a heat shock at 42 °C for 30 to 90 seconds. Electroporation uses a short high-voltage pulse that opens pores. Microinjection puts DNA into a nucleus with a fine needle. The gene gun fires DNA-coated gold or tungsten particles into cells. Liposomes (lipofection) fuse with the cell membrane and carry the DNA in. Agrobacterium, calcium phosphate and viral vectors are other methods. Transformation efficiency = number of transformant colonies divided by micrograms of DNA used.",
+  why: "Choosing the right host and delivery method decides if the gene is copied or expressed well.",
+  history: [
+    {"year":"1970","event":"Mandel and Higa show that CaCl2-treated E. coli take up lambda DNA."},
+    {"year":"1982","event":"Neumann and colleagues use electroporation to transfect mammalian cells."},
+    {"year":"1987","event":"John Sanford and colleagues invent the gene gun (biolistics)."},
+  ],
+  now: "Electroporation and lipofection are routine, and CHO cells make most antibody drugs.",
+  how: [
+    "Grow cells to early log phase, chill and wash them in cold CaCl2 to make them competent.",
+    "Add the DNA, keep on ice for 30 minutes, heat shock at 42 °C for 30 to 90 seconds and return to ice.",
+    "Add rich medium and incubate at 37 °C for 1 hour so that the resistance gene is expressed.",
+    "Plate on agar with antibiotic and count the colonies the next day.",
+    "Worked example: 10 ng (0.01 microgram) of plasmid is used and the cells are recovered in 1 mL. A 100 microlitre sample gives 200 colonies. Total colonies = 200 x (1000/100) = 2000. Efficiency = 2000 / 0.01 = 2 x 10^5 transformants per microgram DNA.",
+  ],
+  production: [
+    {"title":"Cloning","text":"Heat shock transformation of E. coli is the routine step in making plasmids."},
+    {"title":"Transgenic plants","text":"Gene gun and Agrobacterium deliver genes into plant cells."},
+    {"title":"Gene therapy and cell lines","text":"Lipofection and electroporation introduce DNA into mammalian cells."},
+  ],
+  keyPoints: [
+    "CaCl2 neutralises the charge on DNA and cell surface; heat shock helps DNA enter.",
+    "Electroporation efficiency is about 10^9 to 10^10 per microgram, higher than chemical methods at about 10^6 to 10^8.",
+    "Microinjection is used for eggs and nuclei; the gene gun is used for plant cells.",
+    "Insect cells Sf9 and baculovirus; mammalian cells CHO and HEK293; yeast Pichia pastoris.",
+    "Transformation efficiency = colonies / micrograms of DNA.",
+  ],
+  diagram: {
+    width: 320,
+    height: 470,
+    nodes: [
+      node('n0', 20, 20, 130, 60, "E. coli", '#3B82F6', "Prokaryote.", "Fast and cheap.", "DH5-alpha, BL21.", "No glycosylation."),
+      node('n1', 170, 20, 130, 60, "Yeast", '#EF4444', "Eukaryote, single cell.", "Secretes proteins.", "S. cerevisiae, Pichia.", "Some glycosylation."),
+      node('n2', 20, 110, 130, 60, "Insect cells", '#F59E0B', "Sf9 with baculovirus.", "Virus promoter drives gene.", "Vaccines.", "High yield."),
+      node('n3', 170, 110, 130, 60, "Mammalian cells", '#10B981', "CHO, HEK293.", "Transfection.", "Antibodies.", "Human-like glycosylation."),
+      node('n4', 20, 200, 130, 60, "CaCl2 heat shock", '#8B5CF6', "Chemical competence.", "0 °C then 42 °C.", "Plasmids into E. coli.", "Cheap."),
+      node('n5', 170, 200, 130, 60, "Electroporation", '#3B82F6', "Electric pulse.", "Pores open briefly.", "Bacteria, yeast, animal cells.", "High efficiency."),
+      node('n6', 20, 290, 130, 60, "Microinjection", '#EF4444', "Needle injection.", "DNA put into nucleus.", "Transgenic mouse eggs.", "One cell at a time."),
+      node('n7', 170, 290, 130, 60, "Gene gun", '#F59E0B', "Particle bombardment.", "DNA on gold or tungsten.", "Plant cells.", "Also called biolistics."),
+      node('n8', 20, 380, 130, 60, "Liposomes", '#10B981', "Lipid vesicles.", "Fuse with membrane.", "Lipofection.", "Mammalian cells."),
+    ],
+    edges: [],
+    steps: [
+      { title: "E. coli", text: "Prokaryote. Fast and cheap.", highlight: ['n0'] },
+      { title: "Yeast", text: "Eukaryote, single cell. Secretes proteins.", highlight: ['n1'] },
+      { title: "Insect cells", text: "Sf9 with baculovirus. Virus promoter drives gene.", highlight: ['n2'] },
+      { title: "Mammalian cells", text: "CHO, HEK293. Transfection.", highlight: ['n3'] },
+      { title: "CaCl2 heat shock", text: "Chemical competence. 0 °C then 42 °C.", highlight: ['n4'] },
+      { title: "Electroporation", text: "Electric pulse. Pores open briefly.", highlight: ['n5'] },
+      { title: "Microinjection", text: "Needle injection. DNA put into nucleus.", highlight: ['n6'] },
+      { title: "Gene gun", text: "Particle bombardment. DNA on gold or tungsten.", highlight: ['n7'] },
+      { title: "Liposomes", text: "Lipid vesicles. Fuse with membrane.", highlight: ['n8'] },
+    ],
+  },
+};
