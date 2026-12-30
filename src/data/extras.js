@@ -283,6 +283,82 @@ export const extras = {
       { text: 'Oncogene = accelerator stuck; suppressor = brake broken.', meaning: 'The two kinds of change.' },
     ],
   },
+  'cb-replication': {
+    tips: [
+      'Always label 5\' and 3\' ends.',
+      'Say RNA primer, not DNA primer, for replication in cells.',
+    ],
+    mnemonics: [
+      { text: 'Helicase, Primase, Polymerase, Ligase: "Hi, Please Pass the Ladle".', meaning: 'Order of the enzymes.' },
+    ],
+  },
+  'cb-expression': {
+    tips: [
+      'Transcription and translation use different "start" signals: promoter and start codon.',
+      'Bacteria do not splice most genes.',
+    ],
+    mnemonics: [
+      { text: 'TransCRIPtion makes a sCRIPt; transLATion changes LAnguage.', meaning: 'Which is which.' },
+    ],
+  },
+  'cb-sorting': {
+    tips: [
+      'State whether import is co- or post-translational.',
+    ],
+    mnemonics: [
+      { text: 'Signal is the postal address.', meaning: 'Role of targeting sequences.' },
+    ],
+  },
+  'cb-trafficking': {
+    tips: [
+      'Do not mix up COPI and COPII directions.',
+    ],
+    mnemonics: [
+      { text: 'COP two goes To, COP one comes back.', meaning: 'ER and Golgi traffic.' },
+    ],
+  },
+  'cb-respiration': {
+    tips: [
+      'Write which ATP total your university follows.',
+      'Count per glucose, not per pyruvate.',
+    ],
+    mnemonics: [
+      { text: 'Citrate Is Krebs\' Starting Substrate For Making Oxaloacetate.', meaning: 'Citrate, Isocitrate, Ketoglutarate, Succinyl CoA, Succinate, Fumarate, Malate, Oxaloacetate.' },
+    ],
+  },
+  'cb-photosynthesis': {
+    tips: [
+      'Oxygen comes from water.',
+      'Calvin cycle is often miscalled the dark reaction.',
+    ],
+    mnemonics: [
+      { text: 'Light in the Thylakoid, Sugar in the Stroma.', meaning: 'Where each stage occurs.' },
+    ],
+  },
+  'cb-stem': {
+    tips: [
+      'Give an example for every potency level.',
+    ],
+    mnemonics: [
+      { text: 'Toti = total, Pluri = plenty, Multi = many.', meaning: 'Potency levels.' },
+    ],
+  },
+  'cb-applications': {
+    tips: [
+      'Give a named product and host for each application.',
+    ],
+    mnemonics: [
+      { text: 'Up grows, Down purifies.', meaning: 'Upstream and downstream.' },
+    ],
+  },
+  'cb-culture': {
+    tips: [
+      'Mention aseptic technique in every culture answer.',
+    ],
+    mnemonics: [
+      { text: '37, 5 and 7.4.', meaning: 'Temperature, % CO2 and pH.' },
+    ],
+  },
   pcr: {
     tips: [
       'Know the three steps with temperatures: denaturation about 95 °C, annealing 50-65 °C, extension about 72 °C.',

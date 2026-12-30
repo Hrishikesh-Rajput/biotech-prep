@@ -13,10 +13,11 @@ import ExamPaper from '../components/ExamPaper';
 import StageSlider from '../components/StageSlider';
 import CellQuiz from '../components/CellQuiz';
 import OsmosisLab from '../components/OsmosisLab';
+import DnaToProtein from '../components/DnaToProtein';
 import { saveJSON, useBookmarks } from '../storage';
 import { useTheme } from '../theme';
 
-const EXPLORERS = { cellAnatomy: CellAnatomy, crossSection: CellCrossSection, sizeScale: SizeScale, stageSlider: StageSlider, cellQuiz: CellQuiz, osmosisLab: OsmosisLab };
+const EXPLORERS = { cellAnatomy: CellAnatomy, crossSection: CellCrossSection, sizeScale: SizeScale, stageSlider: StageSlider, cellQuiz: CellQuiz, osmosisLab: OsmosisLab, dnaToProtein: DnaToProtein };
 
 export default function TopicScreen({ route, navigation }) {
   const topic = findTopic(route.params.topicId);

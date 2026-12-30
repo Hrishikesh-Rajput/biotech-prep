@@ -40,6 +40,18 @@ import unit1Exam from './unit1/exam';
 import unit1Notes from './unit1/examNotes';
 import { whichCell } from './unit1/activities';
 import { osmosisLab } from './unit3/activities';
+import replication from './unit5/replication';
+import expression from './unit5/expression';
+import sorting from './unit5/sorting';
+import transport from './unit5/transport';
+import respiration from './unit5/respiration';
+import photosynthesis from './unit5/photosynthesis';
+import stemCells from './unit5/stemCells';
+import applications from './unit5/applications';
+import culture from './unit5/culture';
+import unit5Exam from './unit5/exam';
+import unit5Notes from './unit5/examNotes';
+import { dnaToProtein } from './unit5/activities';
 import { plantAnimalExplorer, componentsExplorer, sizeScaleExplorer } from './unit1/explorers';
 
 export default {
@@ -92,6 +104,17 @@ export default {
         unit4Exam,
       ],
     },
-    { id: 'cb-u5', title: 'Cellular Processes and Applications', topics: [] },
+    {
+      id: 'cb-u5',
+      title: 'Cellular Processes and Applications',
+      topics: [
+        ...[
+          replication,
+          { ...expression, explorer: dnaToProtein },
+          sorting, transport, respiration, photosynthesis, stemCells, applications, culture,
+        ].map((t) => ({ ...t, examNotes: unit5Notes[t.id] })),
+        unit5Exam,
+      ],
+    },
   ],
 };
