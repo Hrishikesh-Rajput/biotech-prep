@@ -3,6 +3,8 @@ export default {
   title: 'Cell Junctions and Adhesion',
   summary: 'How cells stick together, seal gaps and talk directly.',
 
+  what: 'Cell junctions are structures that join neighbouring cells. Cell adhesion is the sticking of cells to each other or to the matrix.',
+
   why: 'Tissues hold together and act as one because of junctions and adhesion molecules. Loss of adhesion is one step in the spread of cancer.',
 
   history: [
@@ -40,11 +42,11 @@ export default {
     width: 320,
     height: 200,
     nodes: [
-      { id: 'tj', type: 'rect', x: 8, y: 10, w: 148, h: 44, label: 'Tight junction\nseals', color: '#1D4ED8', info: 'Stops leakage between cells.' },
-      { id: 'aj', type: 'rect', x: 164, y: 10, w: 148, h: 44, label: 'Adherens\nactin link', color: '#047857', info: 'A belt that holds cells together.' },
-      { id: 'des', type: 'rect', x: 8, y: 78, w: 148, h: 44, label: 'Desmosome\nstrength', color: '#B45309', info: 'Spot welds, common in skin and heart.' },
-      { id: 'gap', type: 'rect', x: 164, y: 78, w: 148, h: 44, label: 'Gap junction\ncommunication', color: '#6D28D9', info: 'Lets heart muscle cells contract together.' },
-      { id: 'hemi', type: 'rect', x: 60, y: 146, w: 200, h: 44, label: 'Hemidesmosome\ncell to base', color: '#B91C1C', info: 'Anchors to the basal lamina.' },
+      { id: 'tj', type: 'rect', x: 8, y: 10, w: 148, h: 44, label: 'Tight junction\nseals', color: '#1D4ED8', info: 'What it is: Stops leakage between cells.\nHow: Strands of claudin and occludin stitch membranes together.\nExample: Intestinal lining and blood-brain barrier.\nExam line: Also keeps the two cell surfaces distinct.' },
+      { id: 'aj', type: 'rect', x: 164, y: 10, w: 148, h: 44, label: 'Adherens\nactin link', color: '#047857', info: 'What it is: A belt that holds cells together.\nHow: Cadherins bind across the gap and catenins link them to actin.\nExample: A belt around epithelial cells.\nExam line: Calcium dependent.' },
+      { id: 'des', type: 'rect', x: 8, y: 78, w: 148, h: 44, label: 'Desmosome\nstrength', color: '#B45309', info: 'What it is: Spot welds, common in skin and heart.\nHow: Cadherins join a plaque anchored to intermediate filaments.\nExample: Skin and heart muscle.\nExam line: Spot welding.' },
+      { id: 'gap', type: 'rect', x: 164, y: 78, w: 148, h: 44, label: 'Gap junction\ncommunication', color: '#6D28D9', info: 'What it is: Lets heart muscle cells contract together.\nHow: Two half channels of six connexins meet.\nExample: Electrical spread in the heart.\nExam line: Passes molecules up to about 1000 daltons.' },
+      { id: 'hemi', type: 'rect', x: 60, y: 146, w: 200, h: 44, label: 'Hemidesmosome\ncell to base', color: '#B91C1C', info: 'What it is: Anchors to the basal lamina.\nHow: Integrins grip laminin in the basal lamina.\nExample: Skin attached to the layer below.\nExam line: Half in appearance, but uses integrins.' },
     ],
     edges: [],
     steps: [

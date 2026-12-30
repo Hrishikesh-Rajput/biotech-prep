@@ -3,6 +3,8 @@ export default {
   title: 'Plant Cell vs Animal Cell',
   summary: 'What plant and animal cells share, and what makes each unique.',
 
+  what: 'Plant and animal cells are the two familiar types of eukaryotic cell. A plant cell has a wall and chloroplasts; an animal cell has neither.',
+
   why: 'Plant and animal cells are both eukaryotic but are built for different lifestyles. These differences decide how we grow them in culture, how we genetically modify them and how we regenerate whole organisms from them.',
 
   history: [
@@ -46,18 +48,18 @@ export default {
     width: 320,
     height: 205,
     nodes: [
-      { id: 'hp', type: 'rect', x: 8, y: 8, w: 96, h: 30, label: 'Plant only', color: '#16A34A', info: 'Features found in plant cells but not in animal cells.' },
-      { id: 'hs', type: 'rect', x: 112, y: 8, w: 96, h: 30, label: 'Both', color: '#64748B', info: 'Shared eukaryotic features.' },
-      { id: 'ha', type: 'rect', x: 216, y: 8, w: 96, h: 30, label: 'Animal only', color: '#DC2626', info: 'Features found in animal cells but not in plant cells.' },
-      { id: 'p1', type: 'rect', x: 8, y: 50, w: 96, h: 40, label: 'Cell wall\n(cellulose)', color: '#4ADE80', info: 'Gives shape and strength and protects against bursting.' },
-      { id: 'p2', type: 'rect', x: 8, y: 98, w: 96, h: 40, label: 'Chloroplasts', color: '#4ADE80', info: 'Site of photosynthesis.' },
-      { id: 'p3', type: 'rect', x: 8, y: 146, w: 96, h: 40, label: 'Large central\nvacuole', color: '#4ADE80', info: 'Stores water and ions and keeps the cell firm (turgor).' },
-      { id: 's1', type: 'rect', x: 112, y: 50, w: 96, h: 40, label: 'Nucleus', color: '#94A3B8', info: 'Holds the genetic material.' },
-      { id: 's2', type: 'rect', x: 112, y: 98, w: 96, h: 40, label: 'Mitochondria', color: '#94A3B8', info: 'Make ATP by aerobic respiration. Plants have them too.' },
-      { id: 's3', type: 'rect', x: 112, y: 146, w: 96, h: 40, label: 'ER, Golgi,\nribosomes', color: '#94A3B8', info: 'Protein and lipid synthesis and processing.' },
-      { id: 'a1', type: 'rect', x: 216, y: 50, w: 96, h: 40, label: 'Centrioles', color: '#F87171', info: 'Help organise the spindle during division in animal cells.' },
-      { id: 'a2', type: 'rect', x: 216, y: 98, w: 96, h: 40, label: 'Small vacuoles', color: '#F87171', info: 'Small, temporary vacuoles instead of one large one.' },
-      { id: 'a3', type: 'rect', x: 216, y: 146, w: 96, h: 40, label: 'Flexible,\nround shape', color: '#F87171', info: 'No cell wall, so shape is more irregular. Glycogen is the storage carbohydrate.' },
+      { id: 'hp', type: 'rect', x: 8, y: 8, w: 96, h: 30, label: 'Plant only', color: '#16A34A', info: 'What it is: Features found in plant cells but not in animal cells.\nHow: Compare the list with an animal cell and keep what is extra.\nExample: A leaf palisade cell.\nExam line: Wall, chloroplasts, large vacuole, plasmodesmata.' },
+      { id: 'hs', type: 'rect', x: 112, y: 8, w: 96, h: 30, label: 'Both', color: '#64748B', info: 'What it is: Shared eukaryotic features.\nHow: Both inherited these from a common eukaryotic ancestor.\nExample: Mitochondria in leaf cells and muscle cells.\nExam line: Plants have mitochondria too.' },
+      { id: 'ha', type: 'rect', x: 216, y: 8, w: 96, h: 30, label: 'Animal only', color: '#DC2626', info: 'What it is: Features found in animal cells but not in plant cells.\nHow: These features suit movement and flexible tissues.\nExample: A cheek cell or nerve cell.\nExam line: Centrioles, small vacuoles, no wall.' },
+      { id: 'p1', type: 'rect', x: 8, y: 50, w: 96, h: 40, label: 'Cell wall\n(cellulose)', color: '#4ADE80', info: 'What it is: Gives shape and strength and protects against bursting.\nHow: Cellulose is made at the plasma membrane and laid down outside it.\nExample: Cotton fibre is mostly cellulose wall.\nExam line: Cellulose is a polymer of glucose.' },
+      { id: 'p2', type: 'rect', x: 8, y: 98, w: 96, h: 40, label: 'Chloroplasts', color: '#4ADE80', info: 'What it is: Site of photosynthesis.\nHow: Chlorophyll in the thylakoids absorbs light.\nExample: Green leaf mesophyll.\nExam line: Site of photosynthesis.' },
+      { id: 'p3', type: 'rect', x: 8, y: 146, w: 96, h: 40, label: 'Large central\nvacuole', color: '#4ADE80', info: 'What it is: Stores water and ions and keeps the cell firm (turgor).\nHow: Water enters and presses the cytoplasm against the wall.\nExample: A wilted plant recovers after watering.\nExam line: The vacuole membrane is the tonoplast.' },
+      { id: 's1', type: 'rect', x: 112, y: 50, w: 96, h: 40, label: 'Nucleus', color: '#94A3B8', info: 'What it is: Holds the genetic material.\nHow: It controls which genes are read.\nExample: Present in both onion and cheek cells.\nExam line: Holds most of the cell\'s DNA.' },
+      { id: 's2', type: 'rect', x: 112, y: 98, w: 96, h: 40, label: 'Mitochondria', color: '#94A3B8', info: 'What it is: Make ATP by aerobic respiration. Plants have them too.\nHow: Food molecules are oxidised and ATP is made.\nExample: Abundant in muscle and growing root cells.\nExam line: Powerhouse of the cell.' },
+      { id: 's3', type: 'rect', x: 112, y: 146, w: 96, h: 40, label: 'ER, Golgi,\nribosomes', color: '#94A3B8', info: 'What it is: Protein and lipid synthesis and processing.\nHow: Proteins move from ER to Golgi in vesicles.\nExample: Secretion of digestive enzymes.\nExam line: The secretory pathway.' },
+      { id: 'a1', type: 'rect', x: 216, y: 50, w: 96, h: 40, label: 'Centrioles', color: '#F87171', info: 'What it is: Help organise the spindle during division in animal cells.\nHow: Two cylinders of microtubules sit in the centrosome.\nExample: Seen near the nucleus in animal cells.\nExam line: Nine triplets of microtubules.' },
+      { id: 'a2', type: 'rect', x: 216, y: 98, w: 96, h: 40, label: 'Small vacuoles', color: '#F87171', info: 'What it is: Small, temporary vacuoles instead of one large one.\nHow: Vesicles form and fuse as needed.\nExample: Food vacuoles.\nExam line: Temporary and small.' },
+      { id: 'a3', type: 'rect', x: 216, y: 146, w: 96, h: 40, label: 'Flexible,\nround shape', color: '#F87171', info: 'What it is: No cell wall, so shape is more irregular. Glycogen is the storage carbohydrate.\nHow: The cytoskeleton shapes the cell in place of a wall.\nExample: Red blood cells squeeze through capillaries.\nExam line: Stores glycogen, not starch.' },
     ],
     edges: [],
     steps: [

@@ -3,6 +3,8 @@ export default {
   title: 'Passive Transport and Facilitated Diffusion',
   summary: 'Movement down a gradient without spending ATP.',
 
+  what: 'Passive transport is movement across a membrane down a gradient without energy. Facilitated diffusion is passive transport that uses a protein.',
+
   why: 'Oxygen, carbon dioxide, water, ions and sugars must cross membranes all the time. Much of this needs no energy from the cell, only a difference in concentration or charge.',
 
   history: [
@@ -40,11 +42,11 @@ export default {
     width: 320,
     height: 200,
     nodes: [
-      { id: 'hi', type: 'rect', x: 60, y: 8, w: 200, h: 34, label: 'High concentration', color: '#B91C1C', info: 'The side the molecules move from.' },
-      { id: 'sim', type: 'rect', x: 8, y: 80, w: 96, h: 40, label: 'Lipid\nbilayer', color: '#047857', info: 'Simple diffusion of O2, CO2 and other small non-polar molecules.' },
-      { id: 'ch', type: 'rect', x: 112, y: 80, w: 96, h: 40, label: 'Channel', color: '#1D4ED8', info: 'Pore for ions or water.' },
-      { id: 'car', type: 'rect', x: 216, y: 80, w: 96, h: 40, label: 'Carrier', color: '#6D28D9', info: 'Changes shape to move sugars or amino acids.' },
-      { id: 'lo', type: 'rect', x: 60, y: 158, w: 200, h: 34, label: 'Low concentration', color: '#B45309', info: 'The side the molecules move to.' },
+      { id: 'hi', type: 'rect', x: 60, y: 8, w: 200, h: 34, label: 'High concentration', color: '#B91C1C', info: 'What it is: The side the molecules move from.\nHow: Random motion carries more molecules away from the crowded side.\nExample: Oxygen in lung air sacs.\nExam line: Gradient is the driving force.' },
+      { id: 'sim', type: 'rect', x: 8, y: 80, w: 96, h: 40, label: 'Lipid\nbilayer', color: '#047857', info: 'What it is: Simple diffusion of O2, CO2 and other small non-polar molecules.\nHow: The molecule dissolves in the lipid and passes through.\nExample: Carbon dioxide leaving a cell.\nExam line: No protein, no saturation.' },
+      { id: 'ch', type: 'rect', x: 112, y: 80, w: 96, h: 40, label: 'Channel', color: '#1D4ED8', info: 'What it is: Pore for ions or water.\nHow: The pore selects by size and charge and may be gated.\nExample: Potassium channels in nerves.\nExam line: Fast and selective.' },
+      { id: 'car', type: 'rect', x: 216, y: 80, w: 96, h: 40, label: 'Carrier', color: '#6D28D9', info: 'What it is: Changes shape to move sugars or amino acids.\nHow: Binding causes a shape change that faces the other side.\nExample: GLUT4 in muscle and fat.\nExam line: Saturable and specific.' },
+      { id: 'lo', type: 'rect', x: 60, y: 158, w: 200, h: 34, label: 'Low concentration', color: '#B45309', info: 'What it is: The side the molecules move to.\nHow: Net movement stops when both sides are equal.\nExample: Tissues using oxygen keep it low.\nExam line: Equilibrium still has movement both ways.' },
     ],
     edges: [
       { from: 'hi', to: 'sim' },

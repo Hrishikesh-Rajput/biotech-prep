@@ -5,6 +5,8 @@ export default {
   title: 'Mitosis',
   summary: 'One nucleus becomes two identical nuclei.',
 
+  what: 'Mitosis is the division of a nucleus into two nuclei with the same number and kind of chromosomes.',
+
   why: 'Mitosis gives growth, repair and asexual reproduction, and keeps the chromosome number constant. It is also the stage seen in chromosome analysis.',
 
   history: [

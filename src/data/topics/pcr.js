@@ -3,6 +3,8 @@ export default {
   title: 'Polymerase Chain Reaction (PCR)',
   summary: 'Copying a specific DNA segment millions of times in a few hours.',
 
+  what: 'The polymerase chain reaction is a laboratory method that makes many copies of a chosen piece of DNA.',
+
   why: 'Scientists often have only a tiny amount of DNA, from a crime scene, a patient swab or an ancient sample, which is too little to study. PCR makes billions of copies of one chosen region so it can be detected, sequenced or cloned.',
 
   history: [
@@ -44,11 +46,11 @@ export default {
     width: 320,
     height: 230,
     nodes: [
-      { id: 'dna', type: 'rect', x: 100, y: 10, w: 120, h: 40, label: 'Template DNA\n(double strand)', color: '#3B82F6', info: 'The starting DNA containing the target region.' },
-      { id: 'den', type: 'rect', x: 8, y: 95, w: 92, h: 48, label: 'Denature\n95°C', color: '#EF4444', info: 'High heat breaks hydrogen bonds and separates the strands.' },
-      { id: 'ann', type: 'rect', x: 114, y: 95, w: 92, h: 48, label: 'Anneal\n55–65°C', color: '#F59E0B', info: 'Primers bind to the complementary sequence on each strand.' },
-      { id: 'ext', type: 'rect', x: 220, y: 95, w: 92, h: 48, label: 'Extend\n72°C', color: '#10B981', info: 'Taq polymerase builds the new strand from the primer.' },
-      { id: 'copy', type: 'rect', x: 100, y: 180, w: 120, h: 40, label: '2 DNA copies\n(per cycle)', color: '#8B5CF6', info: 'Each cycle doubles the target DNA. Repeat 25–35 times.' },
+      { id: 'dna', type: 'rect', x: 100, y: 10, w: 120, h: 40, label: 'Template DNA\n(double strand)', color: '#3B82F6', info: 'What it is: The starting DNA containing the target region.\nHow: The sample is purified so that inhibitors are removed.\nExample: DNA from a swab.\nExam line: Only a tiny amount is needed.' },
+      { id: 'den', type: 'rect', x: 8, y: 95, w: 92, h: 48, label: 'Denature\n95°C', color: '#EF4444', info: 'What it is: High heat breaks hydrogen bonds and separates the strands.\nHow: Heat breaks the hydrogen bonds between base pairs.\nExample: The first cycle often has a longer heating step.\nExam line: About 95 C.' },
+      { id: 'ann', type: 'rect', x: 114, y: 95, w: 92, h: 48, label: 'Anneal\n55–65°C', color: '#F59E0B', info: 'What it is: Primers bind to the complementary sequence on each strand.\nHow: Short primers find matching sequences on each strand.\nExample: Temperature is chosen from primer melting temperature.\nExam line: About 50 to 65 C.' },
+      { id: 'ext', type: 'rect', x: 220, y: 95, w: 92, h: 48, label: 'Extend\n72°C', color: '#10B981', info: 'What it is: Taq polymerase builds the new strand from the primer.\nHow: The enzyme adds dNTPs to the 3 prime end of each primer.\nExample: Taq copies roughly 1 kb per minute.\nExam line: 72 C, 5 prime to 3 prime.' },
+      { id: 'copy', type: 'rect', x: 100, y: 180, w: 120, h: 40, label: '2 DNA copies\n(per cycle)', color: '#8B5CF6', info: 'What it is: Each cycle doubles the target DNA. Repeat 25–35 times.\nHow: Each new strand serves as a template in the next cycle.\nExample: 30 cycles give about a billion copies in theory.\nExam line: 2 to the power n.' },
     ],
     edges: [
       { from: 'dna', to: 'den' },

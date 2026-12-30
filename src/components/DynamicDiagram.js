@@ -107,7 +107,7 @@ export default function DynamicDiagram({ spec }) {
       <View style={{ backgroundColor: colors.accent, borderRadius: 10, padding: 10 }}>
         <Text style={{ color: colors.text, fontWeight: '700', fontSize: 15 * fs }}>{cardTitle}</Text>
         {!!cardText && cardText.split('\n').map((line, i) => {
-          const head = line.match(/^(What happens|How|Example|Exam line): /);
+          const head = line.match(/^(What it is|What happens|How|Example|Exam line): /);
           return (
             <Text key={i} style={{ color: colors.text, marginTop: 4, fontSize: 14 * fs, lineHeight: 20 * fs }}>
               {head && <Text style={{ fontWeight: '700' }}>{head[0]}</Text>}

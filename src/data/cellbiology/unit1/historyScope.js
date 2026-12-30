@@ -3,6 +3,8 @@ export default {
   title: 'History and Scope of Cell Biology',
   summary: 'An interactive timeline of the discoveries behind cell biology, and what the subject covers today.',
 
+  what: 'Cell biology is the branch of biology that studies the structure, function and life cycle of cells.',
+
   why: 'Cell biology did not appear overnight. It grew as better microscopes let people see more, and each discovery changed the questions scientists asked. Knowing this history helps you remember the key names and dates, and understanding the scope shows where the subject leads: medicine, drug production, agriculture and biotechnology.',
 
   timeline: {

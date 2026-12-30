@@ -5,6 +5,8 @@ export default {
   title: 'Cell Cycle Overview',
   summary: 'The ordered events by which one cell becomes two.',
 
+  what: 'The cell cycle is the series of stages a cell passes through to grow, copy its DNA and divide.',
+
   why: 'Growth, healing and reproduction depend on cells copying themselves accurately. Cell culture, cancer treatment and fermentation all depend on how fast and how faithfully cells divide.',
 
   history: [

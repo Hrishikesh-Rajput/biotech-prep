@@ -3,6 +3,8 @@ export default {
   title: 'Fluid Mosaic Model',
   summary: 'Why the membrane moves like a fluid and why its two faces differ.',
 
+  what: 'The fluid mosaic model describes the membrane as a fluid layer of lipids with proteins scattered in it.',
+
   why: 'Transport and signalling both depend on proteins that can move and meet inside the membrane. The model explains how this happens and why cells must control membrane fluidity.',
 
   history: [
@@ -40,11 +42,11 @@ export default {
     width: 320,
     height: 190,
     nodes: [
-      { id: 'lat', type: 'rect', x: 8, y: 12, w: 148, h: 44, label: 'Sideways movement\n(fast)', color: '#047857', info: 'A lipid can swap places with its neighbours very often.' },
-      { id: 'flip', type: 'rect', x: 164, y: 12, w: 148, h: 44, label: 'Flip-flop\n(rare unaided)', color: '#B91C1C', info: 'The polar head must cross the oily core, so enzymes help.' },
-      { id: 'unsat', type: 'rect', x: 8, y: 76, w: 148, h: 44, label: 'Unsaturated tails\nmore fluid', color: '#1D4ED8', info: 'Kinks in the tails stop close packing.' },
-      { id: 'chol', type: 'rect', x: 164, y: 76, w: 148, h: 44, label: 'Cholesterol\nbuffers', color: '#B45309', info: 'Steadies fluidity over a range of temperatures.' },
-      { id: 'asym', type: 'rect', x: 60, y: 140, w: 200, h: 44, label: 'Two faces differ\n(asymmetry)', color: '#6D28D9', info: 'Important for recognition and signalling.' },
+      { id: 'lat', type: 'rect', x: 8, y: 12, w: 148, h: 44, label: 'Sideways movement\n(fast)', color: '#047857', info: 'What it is: A lipid can swap places with its neighbours very often.\nHow: Molecules jostle and change places in the same layer.\nExample: Recovery after photobleaching (FRAP) measures it.\nExam line: Lateral diffusion.' },
+      { id: 'flip', type: 'rect', x: 164, y: 12, w: 148, h: 44, label: 'Flip-flop\n(rare unaided)', color: '#B91C1C', info: 'What it is: The polar head must cross the oily core, so enzymes help.\nHow: Flippases and scramblases use or allow this movement.\nExample: Phosphatidylserine appears outside in dying cells.\nExam line: Rare without enzymes.' },
+      { id: 'unsat', type: 'rect', x: 8, y: 76, w: 148, h: 44, label: 'Unsaturated tails\nmore fluid', color: '#1D4ED8', info: 'What it is: Kinks in the tails stop close packing.\nHow: Double bonds bend the tails.\nExample: Cold-adapted fish have more unsaturated lipids.\nExam line: More unsaturation, more fluid.' },
+      { id: 'chol', type: 'rect', x: 164, y: 76, w: 148, h: 44, label: 'Cholesterol\nbuffers', color: '#B45309', info: 'What it is: Steadies fluidity over a range of temperatures.\nHow: Its rigid rings sit beside the fatty acid tails.\nExample: Animal membranes.\nExam line: Fluidity buffer.' },
+      { id: 'asym', type: 'rect', x: 60, y: 140, w: 200, h: 44, label: 'Two faces differ\n(asymmetry)', color: '#6D28D9', info: 'What it is: Important for recognition and signalling.\nHow: Lipids are placed and kept on particular sides.\nExample: Sugar chains only outside.\nExam line: Asymmetry is kept using energy.' },
     ],
     edges: [],
     steps: [

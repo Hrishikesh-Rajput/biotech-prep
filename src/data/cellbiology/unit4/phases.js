@@ -5,6 +5,8 @@ export default {
   title: 'G1, S, G2 and M Phases',
   summary: 'What happens in each phase and how DNA content changes.',
 
+  what: 'G1, S, G2 and M are the four phases of the cell cycle: first growth, DNA copying, second growth and division.',
+
   why: 'Exam questions and laboratory methods both ask which phase a cell is in. The amount of DNA per cell is the simplest clue.',
 
   history: [

@@ -3,6 +3,8 @@ export default {
   title: 'Cytoskeleton',
   summary: 'Microtubules, microfilaments and intermediate filaments.',
 
+  what: 'The cytoskeleton is the network of protein fibres inside a cell that gives it shape and movement.',
+
   why: 'The cytoskeleton gives a cell shape, moves organelles and chromosomes, and lets cells crawl and divide. Several important cancer drugs act on it.',
 
   history: [
@@ -40,12 +42,12 @@ export default {
     width: 320,
     height: 190,
     nodes: [
-      { id: 'mf', type: 'circle', x: 55, y: 45, r: 36, label: 'Actin\n7 nm', color: '#B91C1C', info: 'Microfilaments: muscle contraction, crawling, cytokinesis in animal cells.' },
-      { id: 'if', type: 'circle', x: 160, y: 45, r: 40, label: 'Interm.\n10 nm', color: '#6D28D9', info: 'Intermediate filaments: mechanical strength.' },
-      { id: 'mt', type: 'circle', x: 265, y: 45, r: 44, label: 'Micro-\ntubule\n25 nm', color: '#1D4ED8', info: 'Hollow tubes: spindle, cilia, transport tracks.' },
-      { id: 'mfu', type: 'rect', x: 8, y: 120, w: 96, h: 56, label: 'Movement\nand\ndivision', color: '#991B1B', info: 'Works with the motor protein myosin.' },
-      { id: 'ifu', type: 'rect', x: 112, y: 120, w: 96, h: 56, label: 'Strength\nand\nsupport', color: '#5B21B6', info: 'Keratin in skin and lamins in the nucleus are examples.' },
-      { id: 'mtu', type: 'rect', x: 216, y: 120, w: 96, h: 56, label: 'Transport\nand\nspindle', color: '#1E40AF', info: 'Works with the motor proteins kinesin and dynein.' },
+      { id: 'mf', type: 'circle', x: 55, y: 45, r: 36, label: 'Actin\n7 nm', color: '#B91C1C', info: 'What it is: Microfilaments: muscle contraction, crawling, cytokinesis in animal cells.\nHow: Actin subunits add and leave at the two ends.\nExample: Microvilli in the intestine.\nExam line: Thinnest filament.' },
+      { id: 'if', type: 'circle', x: 160, y: 45, r: 40, label: 'Interm.\n10 nm', color: '#6D28D9', info: 'What it is: Intermediate filaments: mechanical strength.\nHow: Protein strands wind into rope-like fibres.\nExample: Keratin in hair and skin.\nExam line: Not polar and very stable.' },
+      { id: 'mt', type: 'circle', x: 265, y: 45, r: 44, label: 'Micro-\ntubule\n25 nm', color: '#1D4ED8', info: 'What it is: Hollow tubes: spindle, cilia, transport tracks.\nHow: Tubulin dimers form protofilaments that make a tube.\nExample: The mitotic spindle.\nExam line: Widest filament.' },
+      { id: 'mfu', type: 'rect', x: 8, y: 120, w: 96, h: 56, label: 'Movement\nand\ndivision', color: '#991B1B', info: 'What it is: Works with the motor protein myosin.\nHow: Myosin heads pull actin using ATP.\nExample: Muscle contraction.\nExam line: Sliding filament.' },
+      { id: 'ifu', type: 'rect', x: 112, y: 120, w: 96, h: 56, label: 'Strength\nand\nsupport', color: '#5B21B6', info: 'What it is: Keratin in skin and lamins in the nucleus are examples.\nHow: They spread stress across the cell and between cells.\nExample: Blistering disease when keratin is faulty.\nExam line: Mechanical strength.' },
+      { id: 'mtu', type: 'rect', x: 216, y: 120, w: 96, h: 56, label: 'Transport\nand\nspindle', color: '#1E40AF', info: 'What it is: Works with the motor proteins kinesin and dynein.\nHow: Motor proteins walk along the tube carrying vesicles.\nExample: Transport along nerve axons.\nExam line: Kinesin to plus end, dynein to minus end.' },
     ],
     edges: [
       { from: 'mf', to: 'mfu' },

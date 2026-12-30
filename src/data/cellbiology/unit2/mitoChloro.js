@@ -3,6 +3,8 @@ export default {
   title: 'Mitochondria and Chloroplasts',
   summary: 'The two energy-converting organelles.',
 
+  what: 'A mitochondrion is the organelle that releases energy from food. A chloroplast is the organelle that uses light to make food.',
+
   why: 'Mitochondria release usable energy from food and chloroplasts capture energy from light. Together they power nearly all complex life, and they matter for disease, crop yield and the study of evolution.',
 
   history: [
@@ -41,14 +43,14 @@ export default {
     width: 320,
     height: 215,
     nodes: [
-      { id: 'mh', type: 'rect', x: 10, y: 8, w: 140, h: 32, label: 'Mitochondrion', color: '#BE185D', info: 'Releases energy from food molecules.' },
-      { id: 'ch', type: 'rect', x: 170, y: 8, w: 140, h: 32, label: 'Chloroplast', color: '#15803D', info: 'Captures light energy and makes sugar.' },
-      { id: 'mat', type: 'rect', x: 10, y: 58, w: 140, h: 38, label: 'Matrix:\nKrebs cycle', color: '#9D174D', info: 'Fuel is oxidised and electron carriers are loaded.' },
-      { id: 'cri', type: 'rect', x: 10, y: 114, w: 140, h: 38, label: 'Cristae: electron\ntransport', color: '#9D174D', info: 'Electron flow pumps protons into the intermembrane space.' },
-      { id: 'atp', type: 'rect', x: 10, y: 170, w: 140, h: 38, label: 'ATP', color: '#B45309', info: 'Protons flow back through ATP synthase, making ATP.' },
-      { id: 'thy', type: 'rect', x: 170, y: 58, w: 140, h: 38, label: 'Thylakoid: light\nreactions', color: '#166534', info: 'Water is split, oxygen released, ATP and NADPH made.' },
-      { id: 'str', type: 'rect', x: 170, y: 114, w: 140, h: 38, label: 'Stroma:\nCalvin cycle', color: '#166534', info: 'ATP and NADPH are used to fix carbon dioxide.' },
-      { id: 'sug', type: 'rect', x: 170, y: 170, w: 140, h: 38, label: 'Sugar', color: '#B45309', info: 'The product used to build glucose, sucrose and starch.' },
+      { id: 'mh', type: 'rect', x: 10, y: 8, w: 140, h: 32, label: 'Mitochondrion', color: '#BE185D', info: 'What it is: Releases energy from food molecules.\nHow: Two membranes create a matrix and an intermembrane space.\nExample: Muscle cells have thousands.\nExam line: Site of aerobic respiration.' },
+      { id: 'ch', type: 'rect', x: 170, y: 8, w: 140, h: 32, label: 'Chloroplast', color: '#15803D', info: 'What it is: Captures light energy and makes sugar.\nHow: Two envelope membranes surround the stroma and thylakoids.\nExample: Spirogyra has ribbon-shaped chloroplasts.\nExam line: Site of photosynthesis.' },
+      { id: 'mat', type: 'rect', x: 10, y: 58, w: 140, h: 38, label: 'Matrix:\nKrebs cycle', color: '#9D174D', info: 'What it is: Fuel is oxidised and electron carriers are loaded.\nHow: Acetyl CoA enters the cycle and NADH and FADH2 are formed.\nExample: Also contains mitochondrial DNA and ribosomes.\nExam line: Matrix is the Krebs cycle site.' },
+      { id: 'cri', type: 'rect', x: 10, y: 114, w: 140, h: 38, label: 'Cristae: electron\ntransport', color: '#9D174D', info: 'What it is: Electron flow pumps protons into the intermembrane space.\nHow: Complexes pass electrons to oxygen and pump protons.\nExample: Cyanide blocks the last complex.\nExam line: Folds increase surface area.' },
+      { id: 'atp', type: 'rect', x: 10, y: 170, w: 140, h: 38, label: 'ATP', color: '#B45309', info: 'What it is: Protons flow back through ATP synthase, making ATP.\nHow: The flow turns part of ATP synthase like a motor.\nExample: Used for muscle contraction and pumps.\nExam line: Oxidative phosphorylation.' },
+      { id: 'thy', type: 'rect', x: 170, y: 58, w: 140, h: 38, label: 'Thylakoid: light\nreactions', color: '#166534', info: 'What it is: Water is split, oxygen released, ATP and NADPH made.\nHow: Chlorophyll passes excited electrons along a chain.\nExample: Oxygen we breathe comes from water split here.\nExam line: Photolysis of water.' },
+      { id: 'str', type: 'rect', x: 170, y: 114, w: 140, h: 38, label: 'Stroma:\nCalvin cycle', color: '#166534', info: 'What it is: ATP and NADPH are used to fix carbon dioxide.\nHow: Rubisco joins CO2 to a five-carbon sugar.\nExample: The cycle runs while light supplies ATP and NADPH.\nExam line: Rubisco is the key enzyme.' },
+      { id: 'sug', type: 'rect', x: 170, y: 170, w: 140, h: 38, label: 'Sugar', color: '#B45309', info: 'What it is: The product used to build glucose, sucrose and starch.\nHow: Three-carbon sugar phosphates are exported or converted.\nExample: Starch grains in potato.\nExam line: Stored as starch, moved as sucrose.' },
     ],
     edges: [
       { from: 'mat', to: 'cri' },

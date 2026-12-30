@@ -5,6 +5,8 @@ export default {
   title: 'Regulation and Checkpoints',
   summary: 'Cyclins, kinases and the points where the cycle can stop.',
 
+  what: 'A checkpoint is a control point where the cell cycle stops until conditions are right.',
+
   why: 'Checkpoints stop damaged cells from dividing. When they fail, mutations pile up and cancer can develop.',
 
   history: [

@@ -5,6 +5,8 @@ export default {
   title: 'Cancer',
   summary: 'Uncontrolled division, invasion and spread.',
 
+  what: 'Cancer is a disease in which cells divide without control and can invade other tissues.',
+
   why: 'Cancer is a major cause of death and a central target of biotechnology, from antibody drugs to cell therapy.',
 
   history: [

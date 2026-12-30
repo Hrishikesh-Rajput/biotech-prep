@@ -5,6 +5,8 @@ export default {
   title: 'Mitosis vs Meiosis',
   summary: 'The differences most often asked in exams.',
 
+  what: 'Mitosis makes two identical cells; meiosis makes four different cells with half the chromosomes.',
+
   why: 'Comparing the two shows why body growth keeps cells identical while sexual reproduction creates difference.',
 
   history: [

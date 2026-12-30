@@ -36,6 +36,10 @@ import cancer from './unit4/cancer';
 import unit4Exam from './unit4/exam';
 import unit4Notes from './unit4/examNotes';
 import { mitosisStages, meiosisStages } from './unit4/stages';
+import unit1Exam from './unit1/exam';
+import unit1Notes from './unit1/examNotes';
+import { whichCell } from './unit1/activities';
+import { osmosisLab } from './unit3/activities';
 import { plantAnimalExplorer, componentsExplorer, sizeScaleExplorer } from './unit1/explorers';
 
 export default {
@@ -48,12 +52,15 @@ export default {
       id: 'cb-u1',
       title: 'Introduction to Cell Biology',
       topics: [
-        cellTheory,
-        prokEuk,
-        { ...plantAnimal, explorer: plantAnimalExplorer },
-        { ...components, explorer: componentsExplorer },
-        { ...sizeShape, explorer: sizeScaleExplorer },
-        historyScope,
+        ...[
+          cellTheory,
+          { ...prokEuk, explorer: whichCell },
+          { ...plantAnimal, explorer: plantAnimalExplorer },
+          { ...components, explorer: componentsExplorer },
+          { ...sizeShape, explorer: sizeScaleExplorer },
+          historyScope,
+        ].map((t) => ({ ...t, examNotes: unit1Notes[t.id] })),
+        unit1Exam,
       ],
     },
     {
@@ -68,7 +75,7 @@ export default {
       id: 'cb-u3',
       title: 'Membrane Transport and Cell Communication',
       topics: [
-        ...[fluidMosaic, passive, active, osmosis, bulk, signalling, receptors, junctions].map((t) => ({ ...t, examNotes: unit3Notes[t.id] })),
+        ...[fluidMosaic, passive, active, { ...osmosis, explorer: osmosisLab }, bulk, signalling, receptors, junctions].map((t) => ({ ...t, examNotes: unit3Notes[t.id] })),
         unit3Exam,
       ],
     },

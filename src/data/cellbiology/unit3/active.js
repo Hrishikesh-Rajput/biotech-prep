@@ -3,6 +3,8 @@ export default {
   title: 'Active Transport',
   summary: 'Pumping substances against their gradient using energy.',
 
+  what: 'Active transport is the movement of a substance against its gradient using energy.',
+
   why: 'Cells must hold some substances at very different levels inside and outside. This powers nerve signals, nutrient uptake and kidney function, and it helps some cancer cells and bacteria pump out drugs.',
 
   history: [
@@ -40,11 +42,11 @@ export default {
     width: 320,
     height: 245,
     nodes: [
-      { id: 'bind', type: 'rect', x: 60, y: 8, w: 200, h: 34, label: '3 Na+ bind inside', color: '#1D4ED8', info: 'The pump is open to the cytoplasm.' },
-      { id: 'phos', type: 'rect', x: 60, y: 58, w: 200, h: 34, label: 'ATP phosphorylates pump', color: '#B45309', info: 'ATP gives a phosphate group to the pump.' },
-      { id: 'out', type: 'rect', x: 60, y: 108, w: 200, h: 34, label: '3 Na+ released outside', color: '#1D4ED8', info: 'The shape change lowers the grip on sodium.' },
-      { id: 'kbind', type: 'rect', x: 60, y: 158, w: 200, h: 34, label: '2 K+ bind outside', color: '#047857', info: 'Potassium binding releases the phosphate.' },
-      { id: 'in', type: 'rect', x: 60, y: 208, w: 200, h: 34, label: '2 K+ released inside', color: '#047857', info: 'The pump returns to its first shape.' },
+      { id: 'bind', type: 'rect', x: 60, y: 8, w: 200, h: 34, label: '3 Na+ bind inside', color: '#1D4ED8', info: 'What it is: The pump is open to the cytoplasm.\nHow: The inward-facing shape grips sodium strongly.\nExample: Happens in every animal cell.\nExam line: 3 Na+.' },
+      { id: 'phos', type: 'rect', x: 60, y: 58, w: 200, h: 34, label: 'ATP phosphorylates pump', color: '#B45309', info: 'What it is: ATP gives a phosphate group to the pump.\nHow: ATP phosphorylates an aspartate on the alpha subunit and the shape changes.\nExample: Ouabain and digoxin block the pump.\nExam line: P-type ATPase.' },
+      { id: 'out', type: 'rect', x: 60, y: 108, w: 200, h: 34, label: '3 Na+ released outside', color: '#1D4ED8', info: 'What it is: The shape change lowers the grip on sodium.\nHow: The new shape holds sodium weakly.\nExample: Keeps blood-facing fluid high in sodium.\nExam line: Against the gradient.' },
+      { id: 'kbind', type: 'rect', x: 60, y: 158, w: 200, h: 34, label: '2 K+ bind outside', color: '#047857', info: 'What it is: Potassium binding releases the phosphate.\nHow: Potassium binding triggers removal of the phosphate.\nExample: Outside has little potassium, yet the pump can capture it.\nExam line: 2 K+.' },
+      { id: 'in', type: 'rect', x: 60, y: 208, w: 200, h: 34, label: '2 K+ released inside', color: '#047857', info: 'What it is: The pump returns to its first shape.\nHow: Losing phosphate restores the first shape.\nExample: Keeps the inside high in potassium.\nExam line: Net one positive charge leaves per cycle.' },
     ],
     edges: [
       { from: 'bind', to: 'phos' },

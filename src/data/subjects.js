@@ -42,7 +42,7 @@ export const findTopic = (id) => allTopics.find((t) => t.id === id);
 
 export const topicText = (t) =>
   [
-    t.title, t.summary, t.why, t.now,
+    t.title, t.summary, t.what, t.why, t.now,
     (t.how || []).join(' '),
     (t.keyPoints || []).join(' '),
     (t.history || []).map((h) => h.event).join(' '),

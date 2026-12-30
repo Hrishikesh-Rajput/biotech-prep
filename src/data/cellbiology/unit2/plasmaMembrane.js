@@ -3,6 +3,8 @@ export default {
   title: 'Plasma Membrane',
   summary: 'The thin, selective boundary of every cell.',
 
+  what: 'The plasma membrane is the thin layer of lipids and proteins that surrounds a cell and controls what enters and leaves.',
+
   why: 'The plasma membrane decides what enters and leaves a cell, receives signals and keeps the inside different from the outside. Many medicines act on membrane proteins, and membranes must be broken or crossed to extract DNA, deliver genes or harvest products.',
 
   history: [
@@ -41,12 +43,12 @@ export default {
     width: 320,
     height: 200,
     nodes: [
-      { id: 'sugar', type: 'rect', x: 85, y: 6, w: 150, h: 34, label: 'Carbohydrate chain', color: '#7C3AED', info: 'Sugar chains on proteins and lipids face outside and help cells recognise each other.' },
-      { id: 'head1', type: 'rect', x: 8, y: 56, w: 196, h: 28, label: 'Hydrophilic heads', color: '#0369A1', info: 'Phosphate heads of the outer layer face the watery surroundings.' },
-      { id: 'tail', type: 'rect', x: 8, y: 92, w: 196, h: 28, label: 'Hydrophobic tails', color: '#B45309', info: 'Fatty acid tails hide from water in the middle of the bilayer.' },
-      { id: 'head2', type: 'rect', x: 8, y: 128, w: 196, h: 28, label: 'Hydrophilic heads', color: '#0369A1', info: 'Heads of the inner layer face the cytoplasm.' },
-      { id: 'prot', type: 'rect', x: 216, y: 56, w: 96, h: 100, label: 'Integral\nprotein', color: '#BE185D', info: 'Spans the bilayer and may work as a channel, carrier or receptor.' },
-      { id: 'peri', type: 'rect', x: 85, y: 166, w: 150, h: 28, label: 'Peripheral protein', color: '#047857', info: 'Attached to the surface, often on the cytoplasmic side.' },
+      { id: 'sugar', type: 'rect', x: 85, y: 6, w: 150, h: 34, label: 'Carbohydrate chain', color: '#7C3AED', info: 'What it is: Sugar chains on proteins and lipids face outside and help cells recognise each other.\nHow: Sugars are attached to proteins and lipids in the ER and Golgi.\nExample: ABO blood group antigens.\nExam line: Glycocalyx is on the outer face only.' },
+      { id: 'head1', type: 'rect', x: 8, y: 56, w: 196, h: 28, label: 'Hydrophilic heads', color: '#0369A1', info: 'What it is: Phosphate heads of the outer layer face the watery surroundings.\nHow: The charged phosphate group forms bonds with water.\nExample: Phosphatidylcholine is common in the outer layer.\nExam line: Hydrophilic means water-loving.' },
+      { id: 'tail', type: 'rect', x: 8, y: 92, w: 196, h: 28, label: 'Hydrophobic tails', color: '#B45309', info: 'What it is: Fatty acid tails hide from water in the middle of the bilayer.\nHow: They pack together away from water, which forms a barrier to ions.\nExample: Unsaturated tails have kinks.\nExam line: Hydrophobic core blocks polar molecules.' },
+      { id: 'head2', type: 'rect', x: 8, y: 128, w: 196, h: 28, label: 'Hydrophilic heads', color: '#0369A1', info: 'What it is: Heads of the inner layer face the cytoplasm.\nHow: The heads face the cytosol.\nExample: Phosphatidylserine is kept here.\nExam line: The two layers are not identical.' },
+      { id: 'prot', type: 'rect', x: 216, y: 56, w: 96, h: 100, label: 'Integral\nprotein', color: '#BE185D', info: 'What it is: Spans the bilayer and may work as a channel, carrier or receptor.\nHow: Water-fearing amino acids cross the lipid core, often as helices.\nExample: The sodium-potassium pump.\nExam line: Removed only with detergents.' },
+      { id: 'peri', type: 'rect', x: 85, y: 166, w: 150, h: 28, label: 'Peripheral protein', color: '#047857', info: 'What it is: Attached to the surface, often on the cytoplasmic side.\nHow: Weak bonds hold it to lipids or other proteins.\nExample: Spectrin under the red cell membrane.\nExam line: Removed by salt or pH change.' },
     ],
     edges: [],
     steps: [

@@ -3,6 +3,8 @@ export default {
   title: 'Lysosomes and Peroxisomes',
   summary: 'Digestion and oxidation inside sealed compartments.',
 
+  what: 'A lysosome is a sac of digestive enzymes. A peroxisome is a sac of oxidation enzymes that also destroys hydrogen peroxide.',
+
   why: 'Some cell reactions would be harmful if they happened in the open cytoplasm. Lysosomes keep digestive enzymes apart, and peroxisomes keep hydrogen peroxide chemistry apart. Faults in either cause serious inherited disease.',
 
   history: [
@@ -41,14 +43,14 @@ export default {
     width: 320,
     height: 215,
     nodes: [
-      { id: 'lh', type: 'rect', x: 10, y: 8, w: 140, h: 32, label: 'Lysosome', color: '#B91C1C', info: 'The digestive compartment.' },
-      { id: 'ph', type: 'rect', x: 170, y: 8, w: 140, h: 32, label: 'Peroxisome', color: '#0E7490', info: 'The oxidation compartment.' },
-      { id: 'in', type: 'rect', x: 10, y: 58, w: 140, h: 38, label: 'Food, microbes,\nold organelles', color: '#475569', info: 'Arrive by endocytosis, phagocytosis or autophagy.' },
-      { id: 'dig', type: 'rect', x: 10, y: 114, w: 140, h: 38, label: 'Acid hydrolases\ndigest (pH ~5)', color: '#991B1B', info: 'Break proteins, lipids, sugars and nucleic acids.' },
-      { id: 'rec', type: 'rect', x: 10, y: 170, w: 140, h: 38, label: 'Small molecules\nreused', color: '#047857', info: 'Return to the cytosol as raw material.' },
-      { id: 'sub', type: 'rect', x: 170, y: 58, w: 140, h: 38, label: 'Very long chain\nfatty acids', color: '#475569', info: 'Too long to be handled first by mitochondria.' },
-      { id: 'ox', type: 'rect', x: 170, y: 114, w: 140, h: 38, label: 'Oxidation makes\nH2O2', color: '#155E75', info: 'Hydrogen peroxide is reactive and harmful.' },
-      { id: 'cat', type: 'rect', x: 170, y: 170, w: 140, h: 38, label: 'Catalase: water\nand oxygen', color: '#047857', info: '2 H2O2 gives 2 H2O and O2.' },
+      { id: 'lh', type: 'rect', x: 10, y: 8, w: 140, h: 32, label: 'Lysosome', color: '#B91C1C', info: 'What it is: The digestive compartment.\nHow: A single membrane and proton pumps protect the cell.\nExample: White blood cells are rich in them.\nExam line: Suicide bag is an old nickname.' },
+      { id: 'ph', type: 'rect', x: 170, y: 8, w: 140, h: 32, label: 'Peroxisome', color: '#0E7490', info: 'What it is: The oxidation compartment.\nHow: A single membrane surrounds oxidases and catalase.\nExample: Numerous in liver cells.\nExam line: They do not have their own DNA.' },
+      { id: 'in', type: 'rect', x: 10, y: 58, w: 140, h: 38, label: 'Food, microbes,\nold organelles', color: '#475569', info: 'What it is: Arrive by endocytosis, phagocytosis or autophagy.\nHow: A vesicle carrying the material fuses with a lysosome.\nExample: A macrophage engulfing a bacterium.\nExam line: Autophagy digests the cell\'s own parts.' },
+      { id: 'dig', type: 'rect', x: 10, y: 114, w: 140, h: 38, label: 'Acid hydrolases\ndigest (pH ~5)', color: '#991B1B', info: 'What it is: Break proteins, lipids, sugars and nucleic acids.\nHow: Each enzyme breaks one kind of bond.\nExample: Proteases, lipases, nucleases.\nExam line: Optimum about pH 4.5 to 5.' },
+      { id: 'rec', type: 'rect', x: 10, y: 170, w: 140, h: 38, label: 'Small molecules\nreused', color: '#047857', info: 'What it is: Return to the cytosol as raw material.\nHow: Transport proteins move products into the cytosol.\nExample: Amino acids used for new proteins.\nExam line: Recycling role.' },
+      { id: 'sub', type: 'rect', x: 170, y: 58, w: 140, h: 38, label: 'Very long chain\nfatty acids', color: '#475569', info: 'What it is: Too long to be handled first by mitochondria.\nHow: They are imported and shortened step by step.\nExample: Build-up occurs in adrenoleukodystrophy.\nExam line: Beta oxidation in peroxisomes.' },
+      { id: 'ox', type: 'rect', x: 170, y: 114, w: 140, h: 38, label: 'Oxidation makes\nH2O2', color: '#155E75', info: 'What it is: Hydrogen peroxide is reactive and harmful.\nHow: Oxidases transfer hydrogen to oxygen.\nExample: Breaking down some alcohol in liver.\nExam line: Produces hydrogen peroxide.' },
+      { id: 'cat', type: 'rect', x: 170, y: 170, w: 140, h: 38, label: 'Catalase: water\nand oxygen', color: '#047857', info: 'What it is: 2 H2O2 gives 2 H2O and O2.\nHow: The enzyme splits two molecules of peroxide.\nExample: Bubbles when peroxide touches a cut.\nExam line: Catalase has a very high turnover rate.' },
     ],
     edges: [
       { from: 'in', to: 'dig' },

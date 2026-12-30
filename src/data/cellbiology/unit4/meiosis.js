@@ -5,6 +5,8 @@ export default {
   title: 'Meiosis',
   summary: 'Two divisions that halve the chromosome number and mix genes.',
 
+  what: 'Meiosis is a special division that produces four cells with half the parent chromosome number.',
+
   why: 'Meiosis makes gametes and spores, keeps the chromosome number steady across generations and creates variation. Plant and animal breeding depend on it.',
 
   history: [

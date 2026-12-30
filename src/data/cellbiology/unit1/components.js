@@ -3,6 +3,8 @@ export default {
   title: 'Cellular Components: Structure and Function',
   summary: 'A first overview of the main parts of a eukaryotic cell and what each does.',
 
+  what: 'Cellular components are the parts of a cell, each with its own structure and job, such as the membrane, nucleus and mitochondria.',
+
   why: 'A cell works like a tiny factory with specialised departments. This overview is your map for the whole course, because each organelle is studied in detail in Unit 2.',
 
   history: [
@@ -42,12 +44,12 @@ export default {
     width: 320,
     height: 200,
     nodes: [
-      { id: 'nuc', type: 'circle', x: 50, y: 50, r: 38, label: 'Nucleus', color: '#3B82F6', info: 'Stores DNA and sends out mRNA instructions.' },
-      { id: 'rer', type: 'circle', x: 160, y: 50, r: 38, label: 'Rough\nER', color: '#10B981', info: 'Ribosomes on its surface make proteins that enter the ER for folding.' },
-      { id: 'gol', type: 'circle', x: 270, y: 50, r: 38, label: 'Golgi', color: '#F59E0B', info: 'Modifies, sorts and packages proteins into vesicles.' },
-      { id: 'lys', type: 'circle', x: 270, y: 150, r: 38, label: 'Lysosome', color: '#EF4444', info: 'Contains digestive enzymes. Also, vesicles from the Golgi can carry proteins to the cell surface.' },
-      { id: 'pm', type: 'circle', x: 160, y: 150, r: 38, label: 'Plasma\nmembrane', color: '#8B5CF6', info: 'Secretory vesicles fuse here to release proteins outside the cell.' },
-      { id: 'mit', type: 'circle', x: 50, y: 150, r: 38, label: 'Mito-\nchondria', color: '#EC4899', info: 'Produce ATP, the energy that powers all these steps.' },
+      { id: 'nuc', type: 'circle', x: 50, y: 50, r: 38, label: 'Nucleus', color: '#3B82F6', info: 'What it is: Stores DNA and sends out mRNA instructions.\nHow: Genes are transcribed to mRNA, which leaves through pores.\nExample: The nucleus of a cheek cell stained with methylene blue.\nExam line: Control centre of the cell.' },
+      { id: 'rer', type: 'circle', x: 160, y: 50, r: 38, label: 'Rough\nER', color: '#10B981', info: 'What it is: Ribosomes on its surface make proteins that enter the ER for folding.\nHow: A signal sequence brings the ribosome to the ER membrane.\nExample: Plentiful in pancreas cells.\nExam line: Rough because of ribosomes.' },
+      { id: 'gol', type: 'circle', x: 270, y: 50, r: 38, label: 'Golgi', color: '#F59E0B', info: 'What it is: Modifies, sorts and packages proteins into vesicles.\nHow: Sugars are trimmed and added as cargo passes from cis to trans.\nExample: Mucus-secreting goblet cells.\nExam line: Post office of the cell.' },
+      { id: 'lys', type: 'circle', x: 270, y: 150, r: 38, label: 'Lysosome', color: '#EF4444', info: 'What it is: Contains digestive enzymes. Also, vesicles from the Golgi can carry proteins to the cell surface.\nHow: Acid hydrolases digest material at low pH.\nExample: White blood cells digesting bacteria.\nExam line: Named by de Duve.' },
+      { id: 'pm', type: 'circle', x: 160, y: 150, r: 38, label: 'Plasma\nmembrane', color: '#8B5CF6', info: 'What it is: Secretory vesicles fuse here to release proteins outside the cell.\nHow: The vesicle membrane joins it during exocytosis.\nExample: Insulin release from beta cells.\nExam line: Selectively permeable bilayer.' },
+      { id: 'mit', type: 'circle', x: 50, y: 150, r: 38, label: 'Mito-\nchondria', color: '#EC4899', info: 'What it is: Produce ATP, the energy that powers all these steps.\nHow: The electron transport chain pumps protons that drive ATP synthase.\nExample: Heart muscle is packed with them.\nExam line: Powerhouse of the cell.' },
     ],
     edges: [
       { from: 'nuc', to: 'rer' },

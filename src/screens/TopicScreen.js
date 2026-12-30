@@ -11,10 +11,12 @@ import SizeScale from '../components/SizeScale';
 import ExamDrawing from '../components/ExamDrawing';
 import ExamPaper from '../components/ExamPaper';
 import StageSlider from '../components/StageSlider';
+import CellQuiz from '../components/CellQuiz';
+import OsmosisLab from '../components/OsmosisLab';
 import { saveJSON, useBookmarks } from '../storage';
 import { useTheme } from '../theme';
 
-const EXPLORERS = { cellAnatomy: CellAnatomy, crossSection: CellCrossSection, sizeScale: SizeScale, stageSlider: StageSlider };
+const EXPLORERS = { cellAnatomy: CellAnatomy, crossSection: CellCrossSection, sizeScale: SizeScale, stageSlider: StageSlider, cellQuiz: CellQuiz, osmosisLab: OsmosisLab };
 
 export default function TopicScreen({ route, navigation }) {
   const topic = findTopic(route.params.topicId);
@@ -44,6 +46,10 @@ export default function TopicScreen({ route, navigation }) {
       <Text style={{ color: colors.text, fontSize: 24 * fs, fontWeight: '800', marginTop: 4 }}>{topic.title}</Text>
 
       {topic.exam && <ExamPaper exam={topic.exam} />}
+
+      {topic.what && (
+        <Section emoji="📘" title="What is it?"><P>{topic.what}</P></Section>
+      )}
 
       {topic.why && (
         <Section emoji="❓" title="Why it matters"><P>{topic.why}</P></Section>

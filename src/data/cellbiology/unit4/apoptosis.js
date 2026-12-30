@@ -5,6 +5,8 @@ export default {
   title: 'Apoptosis',
   summary: 'Programmed cell death that is tidy and controlled.',
 
+  what: 'Apoptosis is programmed cell death, in which a cell dismantles itself in a controlled way.',
+
   why: 'The body removes unwanted or damaged cells without causing inflammation. Too little apoptosis supports cancer; too much is linked to degeneration.',
 
   history: [

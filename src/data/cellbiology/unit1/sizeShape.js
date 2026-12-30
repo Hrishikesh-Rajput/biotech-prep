@@ -3,6 +3,8 @@ export default {
   title: 'Cell Size, Shape and Organization',
   summary: 'Why cells are small, why they take different shapes and how they build organisms.',
 
+  what: 'Cell size is how large a cell is, cell shape is its form, and cell organization is how cells are arranged to build an organism.',
+
   why: 'Cell size and shape are tied to function. Understanding the surface-area-to-volume limit explains why cells stay small, and shape explains why a neuron, a red blood cell and a muscle fibre each work the way they do.',
 
   history: [
@@ -41,11 +43,11 @@ export default {
     width: 320,
     height: 290,
     nodes: [
-      { id: 'virus', type: 'rect', x: 50, y: 8, w: 220, h: 40, label: 'Virus\n20–300 nm', color: '#EF4444', info: 'Viruses are not cells, but they are included here for scale.' },
-      { id: 'bact', type: 'rect', x: 50, y: 66, w: 220, h: 40, label: 'Bacterium\n1–5 µm', color: '#F59E0B', info: 'E. coli is about 2 µm long.' },
-      { id: 'rbc', type: 'rect', x: 50, y: 124, w: 220, h: 40, label: 'Red blood cell\n~7–8 µm', color: '#EC4899', info: 'A flexible biconcave disc without a nucleus in mature mammals.' },
-      { id: 'euk', type: 'rect', x: 50, y: 182, w: 220, h: 40, label: 'Typical eukaryotic cell\n10–100 µm', color: '#10B981', info: 'Most plant and animal cells fall in this range.' },
-      { id: 'egg', type: 'rect', x: 50, y: 240, w: 220, h: 40, label: 'Human egg\n~120 µm', color: '#3B82F6', info: 'The largest human cell, just visible to the naked eye.' },
+      { id: 'virus', type: 'rect', x: 50, y: 8, w: 220, h: 40, label: 'Virus\n20–300 nm', color: '#EF4444', info: 'What it is: Viruses are not cells, but they are included here for scale.\nHow: They are measured with an electron microscope.\nExample: Influenza virus is about 100 nm.\nExam line: 1000 nm = 1 um.' },
+      { id: 'bact', type: 'rect', x: 50, y: 66, w: 220, h: 40, label: 'Bacterium\n1–5 µm', color: '#F59E0B', info: 'What it is: E. coli is about 2 µm long.\nHow: Small size gives a large surface for its volume, so uptake is fast.\nExample: E. coli.\nExam line: Mycoplasma is among the smallest cells.' },
+      { id: 'rbc', type: 'rect', x: 50, y: 124, w: 220, h: 40, label: 'Red blood cell\n~7–8 µm', color: '#EC4899', info: 'What it is: A flexible biconcave disc without a nucleus in mature mammals.\nHow: The disc shape shortens the distance for oxygen to travel.\nExample: Used as a ruler when viewing blood smears.\nExam line: Biconcave, no nucleus in mammals.' },
+      { id: 'euk', type: 'rect', x: 50, y: 182, w: 220, h: 40, label: 'Typical eukaryotic cell\n10–100 µm', color: '#10B981', info: 'What it is: Most plant and animal cells fall in this range.\nHow: Compartments and transport allow a larger size.\nExample: Liver cell, about 20 to 30 um.\nExam line: Larger than bacteria by about ten times in diameter.' },
+      { id: 'egg', type: 'rect', x: 50, y: 240, w: 220, h: 40, label: 'Human egg\n~120 µm', color: '#3B82F6', info: 'What it is: The largest human cell, just visible to the naked eye.\nHow: It stores material for early development.\nExample: The ostrich egg yolk is a far larger single cell.\nExam line: Largest human cell.' },
     ],
     edges: [
       { from: 'virus', to: 'bact' },

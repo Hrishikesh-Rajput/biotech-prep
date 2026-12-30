@@ -9,7 +9,20 @@ export default function ExamDrawing({ drawing }) {
   const { colors, settings } = useTheme();
   const fs = settings.fontScale;
   const [sel, setSel] = useState(null);
-  const pick = (i) => setSel((cur) => (cur === i ? null : i));
+  const [test, setTest] = useState(false);
+  const [done, setDone] = useState(0);
+  const [miss, setMiss] = useState(false);
+  const total = drawing.labels.length;
+  // Ask the names in a mixed order (stepping by 3, or 2 when the count divides by 3).
+  const step = total % 3 === 0 ? (total % 5 === 0 ? 7 : 5) : 3;
+  const asked = (done * step + 1) % total;
+
+  const pick = (i) => {
+    if (!test) { setSel((cur) => (cur === i ? null : i)); return; }
+    if (done === total) return;
+    if (i === asked) { setDone(done + 1); setMiss(false); } else setMiss(true);
+  };
+  const toggleTest = () => { setTest(!test); setDone(0); setMiss(false); setSel(null); };
 
   return (
     <View style={{ backgroundColor: colors.card, borderRadius: 14, padding: 12, borderWidth: 1, borderColor: colors.border }}>
@@ -33,7 +46,26 @@ export default function ExamDrawing({ drawing }) {
           })}
         </Svg>
       </View>
-      {drawing.labels.map((l, i) => (
+      <TouchableOpacity onPress={toggleTest} style={{ alignSelf: 'center', marginVertical: 8, paddingVertical: 8, paddingHorizontal: 18, borderRadius: 8, backgroundColor: colors.accent }}>
+        <Text style={{ color: colors.primary, fontWeight: '700', fontSize: 14 * fs }}>{test ? 'Show the names' : 'Test me'}</Text>
+      </TouchableOpacity>
+      {test && (
+        <>
+          <Text style={{ color: colors.text, fontWeight: '700', fontSize: 15 * fs, textAlign: 'center' }}>
+            {done === total ? 'All labelled. Well done.' : `Tap the number for: ${drawing.labels[asked].name}`}
+          </Text>
+          {miss && <Text style={{ color: '#EF4444', textAlign: 'center', fontSize: 13 * fs }}>Not that one, try again.</Text>}
+          <View style={{ flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'center', marginTop: 8 }}>
+            {drawing.labels.map((l, i) => (
+              <TouchableOpacity key={l.name} onPress={() => pick(i)}
+                style={{ width: 40, height: 40, margin: 4, borderRadius: 20, alignItems: 'center', justifyContent: 'center', borderWidth: 1, borderColor: colors.border }}>
+                <Text style={{ color: colors.text, fontWeight: '700' }}>{i + 1}</Text>
+              </TouchableOpacity>
+            ))}
+          </View>
+        </>
+      )}
+      {!test && drawing.labels.map((l, i) => (
         <TouchableOpacity key={l.name} onPress={() => pick(i)}
           style={{ padding: 6, marginTop: 2, borderRadius: 8, backgroundColor: sel === i ? colors.accent : 'transparent' }}>
           <Text style={{ color: colors.text, fontWeight: '700', fontSize: 14 * fs }}>{i + 1}. {l.name}</Text>

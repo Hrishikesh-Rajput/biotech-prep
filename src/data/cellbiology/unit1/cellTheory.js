@@ -3,6 +3,8 @@ export default {
 title: 'Cell Theory',
 summary: 'The three ideas of cell theory and how they were established.',
 
+  what: 'Cell theory is the idea that all living things are made of cells, that the cell is their basic unit, and that new cells come only from existing cells.',
+
   why: 'Every living thing, from a bacterium to a blue whale, is built from cells. Cell theory gives biology its foundation: diseases, drugs, vaccines, cancer and genetic engineering are all understood and tested at the level of the cell. For a biotechnologist, the cell is the factory, the test subject and often the product.',
 
   history: [
@@ -42,11 +44,11 @@ summary: 'The three ideas of cell theory and how they were established.',
     width: 320,
     height: 290,
     nodes: [
-      { id: 'hooke', type: 'rect', x: 50, y: 8, w: 220, h: 40, label: '1665 Hooke\nSees and names "cells"', color: '#3B82F6', info: 'Hooke looked at cork and saw empty compartments, which were actually the walls of dead plant cells.' },
-      { id: 'leeuw', type: 'rect', x: 50, y: 66, w: 220, h: 40, label: '1674 Leeuwenhoek\nObserves living cells', color: '#06B6D4', info: 'Leeuwenhoek was the first to see bacteria and protozoa, which he called animalcules.' },
-      { id: 'schwann', type: 'rect', x: 50, y: 124, w: 220, h: 40, label: '1838–39 Schleiden & Schwann\nPlants and animals = cells', color: '#10B981', info: 'They concluded that the cell is the common unit of plant and animal structure.' },
-      { id: 'virchow', type: 'rect', x: 50, y: 182, w: 220, h: 40, label: '1855 Virchow\nCells come from cells', color: '#F59E0B', info: 'This ended the idea of spontaneous generation of cells.' },
-      { id: 'theory', type: 'rect', x: 50, y: 240, w: 220, h: 40, label: 'Modern Cell Theory', color: '#8B5CF6', info: 'The cell is the structural and functional unit of life, and all cells arise from existing cells.' },
+      { id: 'hooke', type: 'rect', x: 50, y: 8, w: 220, h: 40, label: '1665 Hooke\nSees and names "cells"', color: '#3B82F6', info: 'What it is: Hooke looked at cork and saw empty compartments, which were actually the walls of dead plant cells.\nHow: He cut thin slices of cork and viewed them with a compound microscope.\nExample: The boxes he drew in Micrographia.\nExam line: 1665, cork, the word "cell".' },
+      { id: 'leeuw', type: 'rect', x: 50, y: 66, w: 220, h: 40, label: '1674 Leeuwenhoek\nObserves living cells', color: '#06B6D4', info: 'What it is: Leeuwenhoek was the first to see bacteria and protozoa, which he called animalcules.\nHow: He ground very fine single lenses that magnified a few hundred times.\nExample: Organisms in pond water and scrapings from teeth.\nExam line: First to see living cells.' },
+      { id: 'schwann', type: 'rect', x: 50, y: 124, w: 220, h: 40, label: '1838–39 Schleiden & Schwann\nPlants and animals = cells', color: '#10B981', info: 'What it is: They concluded that the cell is the common unit of plant and animal structure.\nHow: They compared many plant and animal tissues under the microscope.\nExample: Onion skin and animal cartilage both show nuclei.\nExam line: Schleiden: plants, 1838. Schwann: animals, 1839.' },
+      { id: 'virchow', type: 'rect', x: 50, y: 182, w: 220, h: 40, label: '1855 Virchow\nCells come from cells', color: '#F59E0B', info: 'What it is: This ended the idea of spontaneous generation of cells.\nHow: He drew on observations of cell division, including work by Robert Remak.\nExample: A cut heals because existing cells divide.\nExam line: Omnis cellula e cellula.' },
+      { id: 'theory', type: 'rect', x: 50, y: 240, w: 220, h: 40, label: 'Modern Cell Theory', color: '#8B5CF6', info: 'What it is: The cell is the structural and functional unit of life, and all cells arise from existing cells.\nHow: The statements were combined and later extended to include DNA and metabolism.\nExample: Bacteria, yeast and humans all follow it.\nExam line: State all three classic points; viruses are the usual exception.' },
     ],
     edges: [
       { from: 'hooke', to: 'leeuw' },
