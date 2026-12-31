@@ -7,6 +7,7 @@ import { subjectExtras as enzymeExtras } from './enzyme';
 import { subjectExtras as plantExtras } from './plantbiotech';
 import { subjectExtras as animalExtras } from './animalbiotech';
 import { subjectExtras as envExtras } from './environmentalbiotech';
+import { subjectExtras as industrialExtras } from './industrialbiotech';
 
 const baseExtras = {
   'cb-cell-theory': {
@@ -909,4 +910,4 @@ const baseExtras = {
   },
 };
 
-export const extras = { ...baseExtras, ...geneticsExtras, ...biochemistryExtras, ...immunologyExtras, ...genengExtras, ...bioprocessExtras, ...enzymeExtras, ...plantExtras, ...animalExtras, ...envExtras };
+export const extras = { ...baseExtras, ...geneticsExtras, ...biochemistryExtras, ...immunologyExtras, ...genengExtras, ...bioprocessExtras, ...enzymeExtras, ...plantExtras, ...animalExtras, ...envExtras, ...industrialExtras };
