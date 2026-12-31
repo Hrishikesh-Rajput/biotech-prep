@@ -1,0 +1,58 @@
+// Short revision notes and a labelled drawing for each Bioinformatics Unit 3 topic.
+import { el, ci, re, pa, arrow, rungs, note, C } from '../../molbio/draw';
+
+export default {
+  'bi-gene-prediction': note(['Draw the six-frame idea: three forward frames with stop codons as bars.', 'Mark the long stretch with no stop between ATG and a stop as the ORF.'], 'ORF finding in a DNA sequence', [
+    re(20, 20, 280, 12, 3, C.lblue, C.blue, 1.5),
+    pa('M20 70 H300', C.grey, 1.5), pa('M20 100 H300', C.grey, 1.5), pa('M20 130 H300', C.grey, 1.5),
+    pa('M50 62 V78 M90 62 V78 M135 62 V78 M175 62 V78 M215 62 V78 M255 62 V78', C.red, 3),
+    pa('M30 92 V108 M270 92 V108 M292 92 V108', C.red, 3),
+    pa('M40 122 V138 M110 122 V138 M160 122 V138 M230 122 V138 M280 122 V138', C.red, 3),
+    pa('M70 100 H268', C.blue, 6),
+    ci(70, 100, 5, C.green, C.green, 1),
+    pa('M20 165 H300 l-8 -5 m8 5 l-8 5', C.grey, 2),
+  ], [[290, 48, 270, 32, 'DNA', 'Double-stranded DNA; the reverse strand gives three more frames.'], [10, 100, 20, 100, 'Frame 2', 'Contains the long gene-like stretch.'], [70, 82, 70, 98, 'Start ATG', 'Start codon that opens the ORF.'], [170, 82, 170, 98, 'ORF', 'Long run of codons with no in-frame stop: likely a gene.'],
+    [255, 82, 270, 98, 'Stop codon', 'TAA, TAG or TGA in frame ends the ORF.'], ]),
+  'bi-motifs-domains': note(['Draw a protein as a bar with two domains and short motifs inside them.', 'Under it draw conservation bars: tall bars are motif positions in a profile.'], 'Motif and domain search', [
+    re(20, 30, 280, 16, 3, C.lblue, C.blue, 1.5),
+    re(30, 70, 100, 26, 6, C.lgreen, C.green, 2), re(190, 70, 100, 26, 6, C.lviolet, C.violet, 2),
+    pa('M130 83 H190', C.grey, 2),
+    re(60, 106, 22, 12, 2, C.lamber, C.amber, 2), re(225, 106, 22, 12, 2, C.lred, C.red, 2),
+    pa('M71 96 V106 M236 96 V106', C.grey, 1.5),
+    pa('M40 190 H280', C.grey, 1.5),
+    pa('M60 190 V160 M80 190 V183 M100 190 V150 M120 190 V176 M140 190 V186 M160 190 V140 M180 190 V172 M200 190 V184 M220 190 V152 M240 190 V178 M260 190 V186', C.blue, 6),
+  ], [[10, 38, 22, 38, 'Sequence', 'Query protein sequence (N terminus left).'], [75, 55, 70, 72, 'Domain 1', 'Independently folding unit of 50 to 250 residues, e.g. kinase.'],
+    [240, 55, 240, 72, 'Domain 2', 'Second domain, e.g. SH2; found by Pfam profile HMM.'], [160, 100, 150, 84, 'Linker', 'Flexible region between domains.'],
+    [71, 140, 71, 117, 'Motif', 'Short conserved pattern such as a P-loop inside a domain.'], [236, 140, 236, 118, 'PROSITE hit', 'Pattern match, e.g. glycosylation site N-{P}-[ST]-{P}.'],
+    [290, 160, 262, 178, 'Profile columns', 'Tall bars: highly conserved positions scored in a PSSM or HMM.']]),
+  'bi-structure-prediction': note(['Draw boxes: query, BLAST against PDB, template, alignment, model, validation.', 'If no template, use threading, ab initio or AlphaFold.'], 'Homology modelling workflow', [
+    re(15, 25, 80, 34, 6, C.lblue, C.blue), re(120, 25, 80, 34, 6, C.lamber, C.amber), re(225, 25, 80, 34, 6, C.lgreen, C.green),
+    arrow(97, 42, 118), arrow(202, 42, 223),
+    pa('M265 59 V85 H55 V108 l-5 -6 m5 6 l5 -6', '#334155', 2.5),
+    re(15, 110, 80, 34, 6, C.lviolet, C.violet), re(120, 110, 80, 34, 6, C.lgreen, C.green), re(225, 110, 80, 34, 6, C.lred, C.red),
+    arrow(97, 127, 118), arrow(202, 127, 223),
+  ], [[20, 12, 40, 28, 'Query sequence', 'Amino acid sequence of the target protein.'], [125, 12, 140, 28, 'BLAST vs PDB', 'Search for a related protein with known structure.'],
+    [230, 12, 250, 28, 'Template', 'Best hit; identity above about 30 percent gives a reliable model.'], [20, 160, 40, 144, 'Alignment', 'Query is aligned to the template residue by residue.'],
+    [125, 160, 145, 144, '3D model', 'Backbone copied, loops and side chains added, then refined (MODELLER).'], [230, 160, 250, 144, 'Validation', 'Ramachandran plot and energy checks.']]),
+  'bi-structure-visualisation': note(['Draw phi on the x axis and psi on the y axis from -180 to +180.', 'Shade beta, right-handed alpha and left-handed alpha regions and mark one outlier.'], 'Ramachandran plot', [
+    re(60, 10, 200, 170, 0, 'none', C.grey, 1.5),
+    pa('M60 95 H260 M160 10 V180', C.grey, 1),
+    el(95, 34, 26, 20, C.lblue, C.blue, 2), el(128, 117, 16, 20, C.lred, C.red, 2), el(192, 73, 10, 12, C.lgreen, C.green, 2),
+    ci(95, 36, 2.5, C.blue, C.blue, 1), ci(127, 117, 2.5, C.red, C.red, 1), ci(192, 73, 2.5, C.green, C.green, 1),
+    ci(230, 140, 4, C.amber, C.red, 2),
+  ], [[160, 192, 215, 180, 'Phi axis', 'Phi from -180 to +180 degrees.'], [30, 165, 60, 160, 'Psi axis', 'Psi from -180 to +180 degrees.'],
+    [30, 34, 72, 34, 'Beta region', 'Extended strands near phi -120, psi +130.'], [30, 117, 112, 117, 'Right alpha helix', 'Near phi -57, psi -47; the largest populated area.'],
+    [290, 73, 202, 73, 'Left alpha', 'Near phi +57, psi +47; mostly glycine.'], [290, 150, 234, 142, 'Outlier', 'Disallowed region: steric clash; good models have under 10 percent outside favoured areas.'],
+    [290, 30, 262, 12, 'Plot box', 'Each point is one residue; glycine is allowed in more areas, proline only near phi -63.']]),
+  'bi-primer-design': note(['Draw the template with a forward primer on the left and a reverse primer on the right.', 'Mark the 3 prime GC clamp, the amplicon between primers and avoid hairpins.'], 'Primer design rules', [
+    pa('M20 70 H300', C.blue, 3), pa('M20 90 H300', C.grey, 3), rungs(20, 70, 90, 29, 10),
+    re(40, 47, 10, 16, 2, C.lamber, C.amber, 1.5),
+    pa('M50 55 H110 l-7 -5 m7 5 l-7 5', C.green, 3.5), ci(108, 55, 5, C.amber, C.amber, 1),
+    pa('M250 105 H190 l7 -5 m-7 5 l7 5', C.red, 3.5),
+    pa('M50 140 H250 M50 134 V146 M250 134 V146', C.violet, 3),
+    pa('M285 170 H260 q-12 0 -12 -9 q0 -9 12 -9 H285', C.red, 2),
+  ], [[290, 30, 270, 70, 'Template DNA', 'Double-stranded target; primers anneal to opposite strands.'], [80, 28, 80, 53, 'Forward primer', '18 to 25 nt, GC 40 to 60 percent, Tm 55 to 65 degrees Celsius.'],
+    [130, 28, 109, 53, 'GC clamp', '1 or 2 G or C in the last five bases at the 3 prime end.'], [20, 28, 45, 47, 'Enzyme site tail', 'Restriction site plus extra bases added at the 5 prime end for cloning.'],
+    [265, 125, 240, 106, 'Reverse primer', 'Reverse complement of the template end; Tm within 5 degrees of forward.'], [150, 168, 150, 142, 'Amplicon', 'Product between primers; 100 to 1000 bp for PCR.'],
+    [300, 190, 287, 170, 'Hairpin', 'Self-pairing structure to avoid; also avoid primer-dimers.']]),
+};
