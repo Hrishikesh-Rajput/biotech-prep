@@ -39,3 +39,17 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# secrets and signing files (never commit these)
+.env
+.env.*
+!.env.example
+credentials.json
+google-services.json
+GoogleService-Info.plist
+*.keystore
+*.pfx
+*.cer
+*.crt
+service-account*.json
+*.secret
