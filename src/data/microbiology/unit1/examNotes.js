@@ -1,36 +1,51 @@
 // Short revision notes and a labelled drawing for each Unit 1 topic.
-import { el, ci, re, pa, arrow, down, note, C } from '../../molbio/draw';
+import { el, ci, re, pa, arrow, note, C } from '../../molbio/draw';
 
 export default {
-  'mc-history': note(['Give names, years and one contribution each.'], "Pasteur's swan-neck flask", [
-    el(110, 130, 55, 50, C.lblue, C.blue), pa('M95 83 V55 C95 30 130 30 150 55 C175 100 195 100 215 60 L230 45', C.grey, 6),
-    pa('M62 130 q48 -12 96 0', C.blue), ci(180, 88, 4, C.lred, C.red), ci(188, 91, 4, C.lred, C.red), ci(195, 87, 3, C.lred, C.red), pa('M240 40 h30 M245 30 h30', C.grey),
-  ], [[25, 100, 75, 140, 'Broth', 'Boiled to kill microbes.'], [40, 35, 95, 60, 'Neck', 'Long and curved.'], [190, 150, 188, 92, 'Trapped dust', 'Microbes settle in the bend.'],
-    [290, 70, 232, 45, 'Open end', 'Air still enters.']]),
-  'mc-koch': note(['Draw the four steps as a cycle.', 'Add limitations.'], "Koch's postulates cycle", [
-    el(60, 55, 35, 25, C.lred, C.red), ci(260, 55, 30, C.cream, C.amber), el(260, 155, 35, 25, C.lred, C.red), ci(60, 155, 30, C.cream, C.amber),
-    arrow(105, 55, 220), down(260, 90, 122), pa('M220 155 H105 l6 -5 m-6 5 l6 5', C.grey, 2.5), pa('M60 120 V88 l-5 6 m5 -6 l5 6', C.grey, 2.5),
-    ci(252, 50, 4, C.violet, C.violet), ci(268, 62, 4, C.violet, C.violet), ci(50, 150, 4, C.violet, C.violet), ci(70, 160, 4, C.violet, C.violet),
-  ], [[20, 20, 45, 45, 'Diseased host', 'Organism is present.'], [305, 20, 275, 45, 'Pure culture', 'Isolated on media.'],
-    [305, 190, 285, 165, 'Healthy host infected', 'Same disease appears.'], [20, 190, 40, 170, 'Re-isolation', 'Same organism again.']]),
-  'mc-classification': note(['Draw the three-domain tree.'], 'Three domain tree', [
-    pa('M160 180 V130 L70 50 M160 130 V100 L140 50 M160 100 L250 50', C.grey, 4), el(70, 35, 40, 18, C.lblue, C.blue), el(150, 35, 35, 18, C.lamber, C.amber), el(250, 35, 40, 18, C.lgreen, C.green),
-  ], [[20, 75, 55, 40, 'Bacteria', 'Peptidoglycan walls.'], [110, 75, 145, 45, 'Archaea', 'Ether lipids.'], [300, 80, 260, 42, 'Eukarya', 'Has a nucleus.'],
-    [220, 170, 160, 160, 'Common ancestor', 'Root of the tree.']]),
-  'mc-microscopy': note(['Label the light path from lamp to eye.'], 'Compound light microscope', [
-    re(150, 15, 30, 45, 4, C.lblue, C.blue), re(155, 60, 20, 35, 3, C.lamber, C.amber), re(100, 110, 130, 10, 2, C.grey, C.grey), re(145, 125, 40, 18, 4, C.lviolet, C.violet),
-    ci(165, 165, 12, C.lamber, C.amber), pa('M230 180 H100 M215 180 C250 150 250 60 182 40', C.grey, 7),
-  ], [[90, 20, 152, 25, 'Eyepiece', 'Usually 10x.'], [90, 75, 157, 80, 'Objective', 'Up to 100x.'], [50, 115, 105, 115, 'Stage', 'Holds the slide.'],
-    [90, 150, 147, 135, 'Condenser', 'Focuses light.'], [280, 165, 175, 168, 'Light source', 'Illuminates.']]),
-  'mc-staining': note(['Show colour after each reagent for both groups.'], 'Gram stain colours', [
-    ci(50, 60, 20, C.lviolet, C.violet), ci(130, 60, 20, C.violet, C.violet), ci(210, 60, 20, C.violet, C.violet), ci(280, 60, 20, C.violet, C.violet),
-    re(30, 130, 40, 22, 11, C.lviolet, C.violet), re(110, 130, 40, 22, 11, C.violet, C.violet), re(190, 130, 40, 22, 11, '#FFFFFF', C.grey), re(260, 130, 40, 22, 11, '#F472B6', C.red),
-  ], [[50, 20, 50, 45, 'Crystal violet', 'All purple.'], [130, 20, 130, 45, 'Iodine', 'Complex forms.'], [210, 185, 210, 150, 'After alcohol', 'Gram-negative is colourless.'],
-    [305, 20, 285, 45, 'Gram-positive result', 'Stays purple.'], [290, 185, 282, 150, 'Gram-negative result', 'Pink after safranin.']]),
-  'mc-bacterial-structure': note(['Draw a rod and label seven parts.'], 'Bacterial cell', [
-    re(60, 55, 180, 90, 45, C.lgreen, C.green), re(68, 63, 164, 74, 37, C.lamber, C.amber), re(75, 70, 150, 60, 30, C.cream, C.blue),
-    pa('M110 100 q20 -25 45 0 t40 0 q-20 25 -45 5 t-40 -5', C.violet, 3), ci(200, 115, 6, 'none', C.red), pa('M240 100 q15 -20 25 0 t25 0', C.grey, 3),
-    ci(95, 90, 2.5, C.grey, C.grey), ci(105, 115, 2.5, C.grey, C.grey),
-  ], [[30, 30, 70, 70, 'Capsule', 'Outer layer.'], [110, 25, 115, 66, 'Cell wall', 'Peptidoglycan.'], [190, 25, 180, 72, 'Membrane', 'Selective barrier.'],
-    [130, 180, 140, 100, 'Nucleoid', 'DNA region.'], [220, 180, 200, 118, 'Plasmid', 'Extra DNA.'], [300, 150, 280, 102, 'Flagellum', 'Movement.'], [40, 165, 95, 92, 'Ribosome', 'Makes protein.']]),
+  'mb-history-scope': note(['Draw a timeline with five dated dots and one name beside each.'], 'Timeline of microbial biotechnology', [
+    pa('M15 100 H305', C.grey, 4), ci(40, 100, 9, C.lblue, C.blue), ci(105, 100, 9, C.lgreen, C.green), ci(170, 100, 9, C.lamber, C.amber),
+    ci(235, 100, 9, C.lviolet, C.violet), ci(295, 100, 9, C.lred, C.red),
+    pa('M40 91 V70 M105 91 V70 M170 91 V70 M235 91 V70 M295 91 V70', C.grey, 2),
+  ], [[40, 40, 40, 70, '1676 Leeuwenhoek', 'First sight of bacteria with a microscope.'], [105, 40, 105, 70, '1857-1881 Pasteur, Koch', 'Living cells ferment; pure cultures on agar.'],
+    [170, 40, 170, 70, '1897 Buchner', 'Cell-free yeast extract ferments sugar.'], [235, 150, 235, 109, '1928-1943 Antibiotics', 'Fleming, deep-tank penicillin, streptomycin.'],
+    [295, 40, 295, 70, '1973-1982 rDNA', 'Cohen and Boyer; insulin in E. coli.'], [150, 175, 150, 102, 'Branches', 'Industrial, medical, agricultural, environmental, food, molecular.']]),
+  'mb-industrial-microbes': note(['Draw a rod bacterium, a budding yeast, a mould hypha and an actinomycete with spores.'], 'Four groups of industrial microbes', [
+    re(15, 40, 50, 20, 10, C.lblue, C.blue), el(115, 50, 18, 13, C.lamber, C.amber), el(142, 38, 9, 7, C.lamber, C.amber),
+    pa('M185 70 H245 M205 70 V35 M225 70 V30 M245 70 V45', C.green, 4), pa('M185 70 H245', C.green, 5),
+    pa('M20 150 q15 -20 30 0 t30 0 t30 0 t30 0 t30 0', C.violet, 3), ci(200, 130, 5, C.lviolet, C.violet), ci(215, 120, 5, C.lviolet, C.violet), ci(232, 112, 5, C.lviolet, C.violet),
+    pa('M185 150 Q215 150 232 117', C.violet, 3),
+  ], [[40, 20, 40, 40, 'Bacterium', 'Prokaryote with peptidoglycan wall; binary fission.'], [125, 20, 118, 40, 'Yeast', 'Eukaryote that reproduces by budding.'],
+    [215, 15, 225, 40, 'Mould hypha', 'Branching hyphae; acids, enzymes, penicillin.'], [100, 185, 80, 148, 'Actinomycete filament', 'Thin hyphae; antibiotic producers.'],
+    [250, 100, 232, 113, 'Spores', 'Dormant cells that survive storage.'], [160, 100, 142, 45, 'Bud', 'Daughter cell growing from the yeast.']]),
+  'mb-isolation': note(['Draw four tubes of ten-fold dilution and a plate with isolated colonies.'], 'Serial dilution and plating', [
+    re(15, 30, 28, 70, 6, C.lblue, C.blue), re(60, 30, 28, 70, 6, C.lblue, C.blue), re(105, 30, 28, 70, 6, C.lblue, C.blue), re(150, 30, 28, 70, 6, C.lblue, C.blue),
+    arrow(44, 65, 58), arrow(89, 65, 103), arrow(134, 65, 148),
+    ci(250, 110, 55, C.cream, C.amber, 3), ci(225, 90, 4, C.red, C.red), ci(260, 80, 4, C.red, C.red), ci(240, 130, 4, C.red, C.red), ci(275, 120, 4, C.red, C.red), ci(215, 120, 4, C.red, C.red),
+    arrow(180, 65, 192),
+  ], [[29, 15, 29, 32, 'Original sample', 'Mixed cells from soil or water.'], [74, 15, 74, 32, 'Tube 1 of 1:10', '1 mL into 9 mL saline.'], [120, 15, 120, 32, '10-fold steps', 'Each tube is ten times more dilute.'],
+    [164, 130, 164, 98, 'Last tube', 'Few cells left to plate.'], [250, 185, 250, 150, 'Agar plate', 'Plate by streak, spread or pour method.'], [300, 55, 275, 82, 'Single colony', 'Count plates with 30 to 300 colonies.']]),
+  'mb-screening': note(['Draw a funnel from many isolates to one best strain and a plate with a clear zone.'], 'Screening funnel', [
+    pa('M20 25 H200 L135 140 H85 Z', C.amber, 3, C.lamber), pa('M85 140 V170 H135 V140', C.amber, 3, C.lamber),
+    ci(260, 100, 45, C.cream, C.grey, 3), ci(260, 100, 22, '#FFFFFF', C.blue, 2), ci(260, 100, 7, C.red, C.red),
+  ], [[20, 12, 60, 40, 'Many isolates', 'Hundreds to thousands from soil plates.'], [20, 85, 70, 85, 'Primary screening', 'Qualitative plate test: crowded plate, zones, auxanography.'],
+    [235, 185, 110, 115, 'Secondary screening', 'Flask tests: identify then measure titre.'], [160, 185, 110, 160, 'Best strain', 'Goes to pilot trial.'],
+    [310, 40, 275, 82, 'Colony', 'Producer colony on the plate.'], [215, 40, 250, 80, 'Clear zone', 'Zone diameter divided by colony diameter is the ratio.']]),
+  'mb-strain-improvement': note(['Draw two cells, wall removal, fusion with PEG and a recombinant colony.'], 'Protoplast fusion', [
+    ci(45, 50, 22, C.lblue, C.blue, 3), ci(45, 130, 22, C.lgreen, C.green, 3), ci(45, 50, 14, C.lblue, C.blue, 1), ci(45, 130, 14, C.lgreen, C.green, 1),
+    arrow(75, 55, 105), arrow(75, 125, 105),
+    ci(130, 55, 14, C.lblue, C.blue, 1), ci(130, 125, 14, C.lgreen, C.green, 1),
+    pa('M145 60 L185 90 m0 0 l-8 -2 m8 2 l-3 -8 M145 120 L185 95', '#334155', 2.5),
+    el(215, 92, 28, 18, C.lviolet, C.violet, 3), pa('M243 92 H270 l-6 -5 m6 5 l-6 5', '#334155', 2.5), ci(290, 92, 14, C.lviolet, C.violet, 3),
+  ], [[20, 12, 45, 30, 'Strain A cell', 'Parent with wall.'], [20, 188, 45, 150, 'Strain B cell', 'Second parent with wall.'], [105, 165, 130, 125, 'Protoplast', 'Wall digested in 0.5 to 0.6 M sorbitol.'],
+    [215, 40, 215, 75, 'Fused cell', 'PEG with Ca2+ joins protoplasts.'], [290, 40, 290, 78, 'Regenerated hybrid', 'Grows a new wall; screen recombinants.'], [190, 150, 210, 108, 'Mixed genes', 'Combines traits of both strains.']]),
+  'mb-preservation': note(['Draw bars of storage time rising from slant to cryopreservation.'], 'Preservation methods compared', [
+    pa('M30 15 V170 H310', C.grey, 2.5), re(45, 145, 38, 25, 2, C.lblue, C.blue), re(95, 120, 38, 50, 2, C.lamber, C.amber), re(145, 105, 38, 65, 2, C.lgreen, C.green),
+    re(195, 55, 38, 115, 2, C.lviolet, C.violet), re(245, 25, 38, 145, 2, C.lred, C.red),
+  ], [[64, 188, 64, 146, 'Slant at 4 C', 'Months; frequent transfer.'], [114, 188, 114, 121, 'Mineral oil', 'Years; less drying and oxygen.'], [164, 188, 164, 106, 'Soil culture', 'Years; spore formers.'],
+    [214, 188, 214, 56, 'Lyophilization', '10 to 30 years; vacuum-sealed ampoule.'], [264, 188, 264, 26, 'Cryopreservation', 'Decades in liquid nitrogen at minus 196 C.'], [12, 100, 30, 100, 'Storage time', 'Increases from left to right.']]),
+  'mb-inoculum-development': note(['Draw growing vessels from flask to production fermenter with transfer percentages.'], 'Inoculum scale-up', [
+    pa('M18 140 L12 165 H38 L32 140 Z', C.blue, 2.5, C.lblue), re(65, 125, 32, 40, 6, C.lgreen, C.green), re(120, 100, 44, 65, 8, C.lamber, C.amber), re(190, 40, 100, 125, 12, C.lviolet, C.violet),
+    arrow(40, 150, 62), arrow(98, 145, 118), arrow(166, 135, 188),
+  ], [[25, 100, 25, 142, 'Stock and flask', 'Pure culture grown in shake flask.'], [80, 80, 80, 125, 'Seed fermenter', 'Log-phase cells; 10 to 100 L.'], [142, 60, 142, 100, 'Inoculum fermenter', 'About 1000 L; 1 to 10 percent transfer.'],
+    [240, 15, 240, 40, 'Production fermenter', '10000 L or more; makes the product.'], [52, 185, 52, 148, '1 to 10 percent', 'Transfer size at each step.'], [240, 185, 240, 150, 'Fungi: spores', 'Start with spore suspension in Tween 80.']]),
 };

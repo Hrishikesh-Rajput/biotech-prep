@@ -1,35 +1,64 @@
 // Short revision notes and a labelled drawing for each Unit 3 topic.
-import { el, ci, re, pa, arrow, note, C } from '../../molbio/draw';
+import { el, ci, re, pa, arrow, down, note, C } from '../../molbio/draw';
 
 export default {
-  'mc-virus-structure': note(['Draw one phage and one enveloped virus.'], 'Phage and enveloped virus', [
-    pa('M75 25 L105 42 V76 L75 93 L45 76 V42 Z', C.blue, 3, C.lblue), pa('M62 50 q13 -12 26 0 t-13 18', C.red, 3), re(68, 95, 14, 50, 2, C.grey, C.grey), pa('M75 145 L45 170 L35 188 M75 145 L105 170 L115 188 M75 145 V175', C.grey, 3),
-    ci(230, 100, 55, C.lamber, C.amber), pa('M230 70 L256 85 V115 L230 130 L204 115 V85 Z', C.blue, 2, C.lblue), pa('M230 45 V30 M285 100 H300 M230 155 V170 M175 100 H160 M269 61 l11 -11 M191 61 l-11 -11 M269 139 l11 11 M191 139 l-11 11', C.green, 4),
-  ], [[20, 25, 60, 42, 'Head capsid', 'Holds DNA.'], [130, 40, 85, 55, 'Genome', 'DNA or RNA.'], [130, 120, 82, 120, 'Tail sheath', 'Contracts.'], [20, 140, 42, 172, 'Tail fibres', 'Attach.'],
-    [305, 40, 280, 50, 'Spike', 'Binds receptor.'], [160, 185, 195, 135, 'Envelope', 'From the host.']]),
-  'mc-phage': note(['Show both cycles from one infection.'], 'Lytic and lysogenic', [
-    re(115, 15, 90, 45, 22, C.cream, C.amber), pa('M160 62 L85 100 M160 62 L235 100', C.grey), re(35, 105, 100, 55, 27, C.cream, C.amber), re(185, 105, 100, 55, 27, C.cream, C.amber),
-    ci(60, 132, 7, C.lblue, C.blue), ci(85, 120, 7, C.lblue, C.blue), ci(108, 138, 7, C.lblue, C.blue), ci(235, 132, 18, 'none', C.blue, 3), pa('M222 120 q8 -6 18 -4', C.red, 5),
-  ], [[50, 25, 120, 30, 'Infected cell', 'DNA injected.'], [25, 185, 60, 135, 'New phages', 'Lytic cycle.'], [140, 180, 108, 150, 'Cell bursts', 'Release.'],
-    [300, 40, 240, 120, 'Prophage', 'In the chromosome.'], [275, 185, 250, 140, 'Host chromosome', 'Copied with prophage.']]),
-  'mc-prions': note(['Show normal protein turning misfolded.'], 'Prion conversion', [
-    pa('M30 70 q10 -20 20 0 t20 0 t20 0', C.blue, 4), pa('M140 90 l12 -40 l12 40 l12 -40 l12 40', C.red, 4), arrow(105, 130, 140),
-    pa('M180 150 l10 -30 l10 30 l10 -30 l10 30 M225 150 l10 -30 l10 30 l10 -30 l10 30', C.red, 4),
-  ], [[40, 25, 55, 62, 'Normal PrP', 'Mostly helices.'], [230, 30, 178, 65, 'Misfolded PrP', 'Rich in sheets.'], [110, 180, 122, 130, 'Contact', 'Converts normal form.'],
-    [290, 185, 250, 140, 'Aggregate', 'Damages neurons.']]),
-  'mc-fungi': note(['Draw hyphae with a spore head.'], 'Bread mould', [
-    pa('M20 150 H300 M60 150 q-10 20 -30 30 M160 150 q10 25 40 35 M250 150 q10 15 35 20', C.green, 5), pa('M110 150 V65 M220 150 V90', C.green, 4),
-    ci(110, 48, 22, C.lviolet, C.violet), ci(220, 78, 15, C.lviolet, C.violet), ci(75, 25, 4, C.violet, C.violet), ci(140, 20, 4, C.violet, C.violet),
-  ], [[40, 60, 95, 40, 'Sporangium', 'Holds spores.'], [180, 25, 143, 20, 'Spore', 'Spreads.'], [170, 110, 110, 105, 'Sporangiophore', 'Raises the spores.'],
-    [285, 110, 265, 150, 'Hypha', 'Thread.'], [110, 190, 185, 178, 'Rhizoid', 'Anchors and absorbs.']]),
-  'mc-algae': note(['Label cup-shaped chloroplast and eyespot.'], 'Chlamydomonas', [
-    el(160, 115, 70, 70, C.cream, C.green, 4), pa('M105 90 C90 185 230 185 215 90 C205 160 115 160 105 90 Z', C.green, 2, C.lgreen), ci(160, 110, 17, C.lviolet, C.violet),
-    ci(160, 155, 8, C.lamber, C.amber), ci(110, 100, 6, C.lred, C.red), pa('M145 47 C125 20 90 25 70 10 M175 47 C195 20 230 25 250 10', C.grey, 2.5),
-  ], [[40, 40, 100, 25, 'Flagellum', 'Swimming.'], [40, 110, 107, 100, 'Eyespot', 'Senses light.'], [280, 100, 175, 108, 'Nucleus', 'Controls the cell.'],
-    [280, 165, 212, 140, 'Chloroplast', 'Cup shaped.'], [70, 190, 155, 160, 'Pyrenoid', 'Starch site.']]),
-  'mc-protozoa': note(['Draw Amoeba and Paramecium.'], 'Amoeba and Paramecium', [
-    pa('M40 80 q20 -40 50 -15 q40 -25 35 20 q30 20 -5 35 q10 40 -30 30 q-30 30 -40 -10 q-45 -5 -10 -60 Z', C.amber, 3, C.cream), ci(78, 100, 14, C.lviolet, C.violet), ci(100, 125, 8, C.lblue, C.blue),
-    el(230, 100, 40, 75, C.lgreen, C.green, 3), pa('M190 70 h-10 M188 100 h-10 M190 130 h-10 M270 70 h10 M272 100 h10 M270 130 h10 M230 25 v-10 M230 175 v10', C.green), ci(230, 95, 15, C.lviolet, C.violet), ci(230, 140, 9, C.lblue, C.blue),
-  ], [[20, 30, 55, 60, 'Pseudopodium', 'Movement and feeding.'], [20, 170, 72, 108, 'Nucleus', 'Control.'], [130, 180, 102, 128, 'Vacuole', 'Digestion or water.'],
-    [305, 30, 275, 70, 'Cilia', 'Beat together.'], [305, 170, 235, 140, 'Contractile vacuole', 'Removes water.']]),
+  'mb-citric-lactic': note(['Draw the TCA cycle with the block after citrate.', 'Label glucose, citrate, aconitase block and the excreted acid.'], 'Why citric acid accumulates', [
+    pa('M18 100 L26 88 L40 88 L48 100 L40 112 L26 112 Z', C.amber, 3, C.lamber), arrow(50, 100, 70),
+    ci(125, 105, 42, C.lblue, C.blue, 3), ci(125, 105, 20, '#FFFFFF', C.blue),
+    ci(125, 63, 11, C.lamber, C.amber, 3),
+    pa('M150 66 l16 14 m0 -14 l-16 14', C.red, 4),
+    arrow(172, 105, 215),
+    pa('M238 80 H262 V105 L276 140 H224 L238 105 Z', C.green, 3, C.lgreen),
+    re(215, 150, 90, 28, 6, C.lviolet, C.violet),
+  ], [[20, 55, 33, 92, 'Glucose', 'Sugar from molasses; glycolysis gives pyruvate.'], [125, 18, 125, 52, 'Citrate', 'Made by citrate synthase from acetyl-CoA and oxaloacetate.'],
+    [190, 55, 158, 73, 'Aconitase block', 'Low Mn2+ and Fe and pH below 2 stop the cycle here.'], [75, 165, 105, 135, 'TCA cycle', 'Rest of the cycle is slowed.'],
+    [190, 130, 194, 105, 'Excretion', 'Citric acid leaves into the broth.'], [250, 55, 250, 90, 'Citric acid', 'Then calcium citrate and H2SO4 recovery.'],
+    [260, 190, 260, 180, 'Ca salt', 'Calcium citrate or lactate precipitate.']]),
+  'mb-amino-acids': note(['Draw the aspartate branch point.', 'Mark the homoserine block and the feedback arrow.'], 'Lysine branch point in Corynebacterium', [
+    re(120, 8, 80, 24, 6, C.lamber, C.amber), down(160, 34, 52),
+    re(110, 54, 100, 26, 6, C.lblue, C.blue),
+    pa('M130 82 L80 112', C.grey, 3), pa('M190 82 L240 112', C.grey, 3),
+    re(30, 115, 100, 28, 6, C.lred, C.red), pa('M60 150 l40 20 m0 -20 l-40 20', C.red, 4),
+    re(190, 115, 100, 28, 6, C.lgreen, C.green),
+    pa('M290 130 H305 V20 H204', C.red, 2.5),
+    pa('M200 20 l8 -5 m-8 5 l8 5', C.red, 2.5),
+  ], [[18, 20, 120, 20, 'Aspartate', 'From oxaloacetate; aspartokinase makes aspartyl-P.'], [60, 70, 112, 67, 'Semialdehyde', 'Aspartate semialdehyde, the branch point.'],
+    [60, 185, 80, 143, 'Homoserine to Thr', 'Blocked in the mutant; threonine is limited.'], [150, 150, 195, 130, 'Lysine', 'Through diaminopimelate; overproduced.'],
+    [250, 170, 245, 144, 'DAP branch', 'Dihydrodipicolinate then diaminopimelate.'], [290, 60, 305, 70, 'Feedback', 'Lysine plus threonine inhibit aspartokinase; AEC-resistant enzyme ignores it.']]),
+  'mb-vitamins-b12-riboflavin': note(['Draw B12 with cobalt in the corrin ring and the DMB tail.', 'Add the three-ring riboflavin.'], 'Vitamin B12 and riboflavin structures', [
+    re(60, 55, 80, 80, 20, C.lred, C.red, 3), ci(100, 95, 12, C.lamber, C.amber, 3),
+    pa('M100 83 V45', C.grey, 3), ci(100, 38, 7, C.lviolet, C.violet),
+    pa('M100 107 V150', C.grey, 3), el(100, 165, 28, 14, C.lgreen, C.green),
+    re(190, 60, 30, 36, 6, C.lblue, C.blue, 3), re(222, 60, 30, 36, 6, C.lamber, C.amber, 3), re(254, 60, 30, 36, 6, C.lblue, C.blue, 3),
+    pa('M237 96 V120 M237 106 H258 M237 114 H258 M237 122 H258', C.grey, 3),
+  ], [[20, 20, 62, 70, 'Corrin ring', 'Four reduced pyrrole rings.'], [150, 40, 108, 90, 'Cobalt', 'Co2+ fed as CoCl2.'], [140, 25, 106, 36, 'Cyanide', 'Upper ligand in stable cyanocobalamin.'],
+    [150, 175, 126, 165, 'DMB', 'Lower base added in the aerobic stage.'], [240, 30, 236, 62, 'Isoalloxazine', 'Three fused rings of riboflavin.'],
+    [290, 130, 258, 114, 'Ribitol chain', 'Sugar alcohol side chain.']]),
+  'mb-antibiotics': note(['Draw the penicillin nucleus with the beta-lactam ring.', 'Draw streptomycin as three joined units.'], 'Penicillin and streptomycin structures', [
+    re(60, 50, 36, 36, 2, C.lred, C.red, 3), pa('M96 50 L128 42 L146 68 L128 94 L96 86', C.blue, 3, C.lblue),
+    pa('M60 68 H35', C.grey, 3), re(10, 56, 25, 24, 4, C.lamber, C.amber),
+    pa('M146 68 H162', C.grey, 3), pa('M118 42 V25', C.grey, 3), ci(118, 20, 7, C.lviolet, C.violet),
+    re(190, 130, 36, 36, 6, C.lgreen, C.green), re(230, 130, 36, 36, 6, C.lamber, C.amber), re(270, 130, 36, 36, 6, C.lviolet, C.violet),
+    pa('M226 148 H230 M266 148 H270', C.grey, 3),
+  ], [[40, 20, 22, 56, 'Side chain', 'Phenylacetyl for penicillin G; removed to give 6-APA.'], [90, 120, 78, 72, 'Beta-lactam ring', 'Blocks transpeptidase and cell wall.'],
+    [150, 20, 125, 60, 'Thiazolidine ring', 'Fused ring with the beta-lactam.'], [180, 80, 118, 22, 'Carboxyl', 'Free acid extracted at pH 2-2.5.'],
+    [208, 185, 208, 167, 'Streptidine', 'From inositol and arginine.'], [248, 185, 248, 167, 'Streptose', 'From dTDP-glucose.'], [288, 185, 288, 167, 'N-methylglucosamine', 'Binds the 30S ribosome with the others.']]),
+  'mb-industrial-enzymes': note(['Draw the five immobilization methods side by side.', 'Show enzyme as small blue dots.'], 'Enzyme immobilization methods', [
+    re(12, 70, 40, 50, 6, C.lamber, C.amber), ci(12, 85, 5, C.lblue, C.blue), ci(12, 105, 5, C.lblue, C.blue), ci(52, 85, 5, C.lblue, C.blue), ci(52, 105, 5, C.lblue, C.blue),
+    re(80, 70, 40, 50, 6, C.lamber, C.amber), ci(72, 95, 5, C.lblue, C.blue), ci(128, 95, 5, C.lblue, C.blue), pa('M77 95 H80 M120 95 H123', C.red, 3),
+    ci(190, 95, 32, C.lgreen, C.green, 3), ci(180, 85, 5, C.lblue, C.blue), ci(198, 95, 5, C.lblue, C.blue), ci(182, 106, 5, C.lblue, C.blue),
+    ci(246, 95, 26, '#FFFFFF', C.violet, 3), ci(246, 95, 18, C.lviolet, C.violet), ci(246, 95, 5, C.lblue, C.blue),
+    ci(290, 80, 6, C.lblue, C.blue), ci(306, 95, 6, C.lblue, C.blue), ci(290, 110, 6, C.lblue, C.blue), ci(274, 95, 6, C.lblue, C.blue),
+    pa('M290 86 V104 M280 95 H300', C.red, 2),
+  ], [[32, 150, 32, 118, 'Adsorption', 'Weak bonds to resin; may leak.'], [100, 150, 100, 118, 'Covalent', 'Strong bonds to an activated support.'],
+    [190, 150, 190, 128, 'Entrapment', 'Held in a gel such as alginate.'], [246, 150, 246, 122, 'Encapsulation', 'Inside a semi-permeable membrane.'],
+    [290, 150, 290, 112, 'Cross-linking', 'Glutaraldehyde links the enzymes.']]),
+  'mb-ethanol-polymers-scp': note(['Draw four icons: still, viscous gum, PHB cell, SCP cells.', 'Label the key process or product of each.'], 'Four products and their forms', [
+    re(20, 40, 24, 100, 4, C.lamber, C.amber, 3), pa('M44 50 H62 V130', C.grey, 3), re(54, 130, 18, 30, 4, C.lgreen, C.green),
+    pa('M95 90 q12 -25 24 0 t24 0 t24 0', C.violet, 5), pa('M95 110 q12 -25 24 0 t24 0 t24 0', C.violet, 3),
+    el(215, 95, 36, 24, C.lblue, C.blue, 3), ci(205, 95, 7, '#FFFFFF', C.grey), ci(222, 90, 7, '#FFFFFF', C.grey), ci(225, 106, 6, '#FFFFFF', C.grey),
+    el(270, 75, 10, 7, C.lgreen, C.green), el(292, 90, 10, 7, C.lgreen, C.green), el(272, 105, 10, 7, C.lgreen, C.green), el(296, 118, 10, 7, C.lgreen, C.green),
+  ], [[32, 175, 32, 142, 'Ethanol still', 'Beer column and rectifier to 95.6 percent.'], [65, 175, 63, 160, 'Distillate', 'Then dehydrate to 99.5 percent.'],
+    [120, 40, 120, 80, 'Xanthan', 'Viscous gum from Xanthomonas; isopropanol precipitation.'], [215, 40, 215, 71, 'C. necator cell', 'Makes PHB under N or P limitation.'],
+    [190, 160, 205, 99, 'PHB granule', 'Stored polyester, up to 80 percent of dry weight.'], [285, 165, 285, 126, 'SCP cells', 'Whole biomass is the product.']]),
 };

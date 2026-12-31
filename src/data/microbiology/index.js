@@ -1,130 +1,120 @@
-import history from './unit1/history';
-import koch from './unit1/koch';
-import classification from './unit1/classification';
-import microscopy from './unit1/microscopy';
-import staining from './unit1/staining';
-import bacterialStructure from './unit1/bacterialStructure';
+import historyScope from './unit1/historyScope';
+import industrialMicrobes from './unit1/industrialMicrobes';
+import isolation from './unit1/isolation';
+import screening from './unit1/screening';
+import strainImprovement from './unit1/strainImprovement';
+import preservation from './unit1/preservation';
+import inoculumDevelopment from './unit1/inoculumDevelopment';
 import unit1Exam from './unit1/exam';
 import unit1Notes from './unit1/examNotes';
-import nutrition from './unit2/nutrition';
-import media from './unit2/media';
-import sterilization from './unit2/sterilization';
-import pureCulture from './unit2/pureCulture';
-import growthCurve from './unit2/growthCurve';
-import measureGrowth from './unit2/measureGrowth';
-import growthFactors from './unit2/growthFactors';
+import unit1Extras from './unit1/extras';
+import unit1Glossary from './unit1/glossary';
+import fermentationTypes from './unit2/fermentationTypes';
+import fermentationModes from './unit2/fermentationModes';
+import growthKinetics from './unit2/growthKinetics';
+import bioreactors from './unit2/bioreactors';
+import oxygenControl from './unit2/oxygenControl';
+import mediaDesign from './unit2/mediaDesign';
+import sterilizationKinetics from './unit2/sterilizationKinetics';
+import downstream from './unit2/downstream';
 import unit2Exam from './unit2/exam';
 import unit2Notes from './unit2/examNotes';
-import virus from './unit3/virus';
-import phage from './unit3/phage';
-import prions from './unit3/prions';
-import fungi from './unit3/fungi';
-import algae from './unit3/algae';
-import protozoa from './unit3/protozoa';
+import unit2Extras from './unit2/extras';
+import unit2Glossary from './unit2/glossary';
+import citricLactic from './unit3/citricLactic';
+import aminoAcids from './unit3/aminoAcids';
+import vitaminsB12Riboflavin from './unit3/vitaminsB12Riboflavin';
+import antibiotics from './unit3/antibiotics';
+import industrialEnzymes from './unit3/industrialEnzymes';
+import ethanolPolymersScp from './unit3/ethanolPolymersScp';
 import unit3Exam from './unit3/exam';
 import unit3Notes from './unit3/examNotes';
-import energy from './unit4/energy';
-import fermentation from './unit4/fermentation';
-import nitrogen from './unit4/nitrogen';
-import conjugation from './unit4/conjugation';
-import transfer from './unit4/transfer';
-import antimicrobials from './unit4/antimicrobials';
-import resistance from './unit4/resistance';
+import unit3Extras from './unit3/extras';
+import unit3Glossary from './unit3/glossary';
+import biofertilizers from './unit4/biofertilizers';
+import biopesticides from './unit4/biopesticides';
+import bioremediation from './unit4/bioremediation';
+import wastewater from './unit4/wastewater';
+import leaching from './unit4/leaching';
+import biofuels from './unit4/biofuels';
+import fermentedFoods from './unit4/fermentedFoods';
 import unit4Exam from './unit4/exam';
 import unit4Notes from './unit4/examNotes';
-import industrial from './unit5/industrial';
-import food from './unit5/food';
-import water from './unit5/water';
-import soil from './unit5/soil';
-import flora from './unit5/flora';
-import vaccines from './unit5/vaccines';
-import biofertilizers from './unit5/biofertilizers';
-import unit5Exam from './unit5/exam';
-import unit5Notes from './unit5/examNotes';
-import { gramStages, growthStages, lyticStages, sewageStages } from './activities';
+import unit4Extras from './unit4/extras';
+import unit4Glossary from './unit4/glossary';
+
+// Study tips and glossary terms for this subject are merged in src/data/extras.js and glossary.js.
+export const subjectExtras = { ...unit1Extras, ...unit2Extras, ...unit3Extras, ...unit4Extras };
+export const subjectGlossary = [...unit1Glossary, ...unit2Glossary, ...unit3Glossary, ...unit4Glossary];
 
 export default {
-  id: 'microbio',
-  title: 'Microbiology',
-  icon: '🦠',
-  color: '#F59E0B',
+  id: "microbio",
+  title: "Microbiology",
+  icon: "🦠",
+  color: "#F59E0B",
   chapters: [
     {
-      id: 'mc-u1',
-      title: 'History and the Microbial World',
+      id: 'mb-u1',
+      title: "Basics and Industrial Strains",
       topics: [
         ...[
-          history,
-          koch,
-          classification,
-          microscopy,
-          { ...staining, explorer: gramStages },
-          bacterialStructure,
+          historyScope,
+          industrialMicrobes,
+          isolation,
+          screening,
+          strainImprovement,
+          preservation,
+          inoculumDevelopment,
         ].map((t) => ({ ...t, examNotes: unit1Notes[t.id] })),
         unit1Exam,
       ],
     },
     {
-      id: 'mc-u2',
-      title: 'Nutrition, Culture and Growth',
+      id: 'mb-u2',
+      title: "Fermentation Technology",
       topics: [
         ...[
-          nutrition,
-          media,
-          sterilization,
-          pureCulture,
-          { ...growthCurve, explorer: growthStages },
-          measureGrowth,
-          growthFactors,
+          fermentationTypes,
+          fermentationModes,
+          growthKinetics,
+          bioreactors,
+          oxygenControl,
+          mediaDesign,
+          sterilizationKinetics,
+          downstream,
         ].map((t) => ({ ...t, examNotes: unit2Notes[t.id] })),
         unit2Exam,
       ],
     },
     {
-      id: 'mc-u3',
-      title: 'Viruses, Fungi, Algae and Protozoa',
+      id: 'mb-u3',
+      title: "Industrial Products",
       topics: [
         ...[
-          virus,
-          { ...phage, explorer: lyticStages },
-          prions,
-          fungi,
-          algae,
-          protozoa,
+          citricLactic,
+          aminoAcids,
+          vitaminsB12Riboflavin,
+          antibiotics,
+          industrialEnzymes,
+          ethanolPolymersScp,
         ].map((t) => ({ ...t, examNotes: unit3Notes[t.id] })),
         unit3Exam,
       ],
     },
     {
-      id: 'mc-u4',
-      title: 'Metabolism, Genetics and Control',
+      id: 'mb-u4',
+      title: "Applications and Safety",
       topics: [
         ...[
-          energy,
-          fermentation,
-          nitrogen,
-          conjugation,
-          transfer,
-          antimicrobials,
-          resistance,
+          biofertilizers,
+          biopesticides,
+          bioremediation,
+          wastewater,
+          leaching,
+          biofuels,
+          fermentedFoods,
         ].map((t) => ({ ...t, examNotes: unit4Notes[t.id] })),
         unit4Exam,
-      ],
-    },
-    {
-      id: 'mc-u5',
-      title: 'Applied Microbiology',
-      topics: [
-        ...[
-          industrial,
-          food,
-          { ...water, explorer: sewageStages },
-          soil,
-          flora,
-          vaccines,
-          biofertilizers,
-        ].map((t) => ({ ...t, examNotes: unit5Notes[t.id] })),
-        unit5Exam,
       ],
     },
   ],
