@@ -1,0 +1,33 @@
+// Unit 4 exam practice. answer is the index of the correct option (0 = A).
+export default {
+  id: 'ab-u4-exam',
+  title: 'Exam: Unit 4',
+  summary: '15 MCQs and 6 theory questions.',
+  exam: {
+    mcqs: [
+      {"q":"Vero cells are derived from","options":["African green monkey kidney","Chinese hamster ovary","human cervix","baby hamster kidney"],"answer":0,"why":"Used for polio, rabies and COVID vaccines."},
+      {"q":"FMD vaccine for cattle is commonly made in","options":["CHO cells","HeLa cells","chicken eggs only","BHK-21 cells"],"answer":3,"why":"Suspension BHK-21 cells."},
+      {"q":"Multiplicity of infection means","options":["cells per millilitre","doses per vial","virus particles per cell","viable cells per dish"],"answer":2,"why":"Used when infecting a culture."},
+      {"q":"Salk polio vaccine is","options":["live attenuated","inactivated","a DNA vaccine","a subunit peptide"],"answer":1,"why":"Sabin OPV is the live one."},
+      {"q":"The most common host for therapeutic antibody drugs is","options":["CHO cells","E. coli","yeast","Vero cells"],"answer":0,"why":"Gives human-like glycosylation."},
+      {"q":"Methotrexate is used with DHFR-deficient CHO cells to","options":["kill all cells","inactivate viruses","adjust pH","amplify the transgene"],"answer":3,"why":"Gene copy number rises."},
+      {"q":"The usual capture step for antibody purification is","options":["paper chromatography","dialysis only","Protein A chromatography","distillation"],"answer":2,"why":"Protein A binds the Fc region."},
+      {"q":"The first recombinant protein drug made in CHO cells was","options":["insulin","tPA","growth hormone","interferon"],"answer":1,"why":"Approved in 1987."},
+      {"q":"The three components of tissue engineering are","options":["cells, scaffold and signals","DNA, RNA and protein","media, serum and agar","vector, host and marker"],"answer":0,"why":"The triad."},
+      {"q":"A synthetic scaffold polymer is","options":["collagen","chitosan","fibrin","PLGA"],"answer":3,"why":"The others are natural."},
+      {"q":"Organoids are best described as","options":["dead tissue","synthetic drugs","3D mini-organs grown from stem cells","bacterial colonies"],"answer":2,"why":"Self-organising structures."},
+      {"q":"The MTT assay measures","options":["DNA sequence","live cell metabolic activity","protein mass","cell size"],"answer":1,"why":"Formazan is purple."},
+      {"q":"If treated absorbance is 0.45 and control 0.90, viability is","options":["50 per cent","45 per cent","90 per cent","200 per cent"],"answer":0,"why":"0.45 / 0.90 x 100."},
+      {"q":"The 3Rs of Russell and Burch are","options":["repeat, record, report","read, revise, review","replicate, rank, recover","replace, reduce, refine"],"answer":3,"why":"For humane research."},
+      {"q":"In India, ethical approval of animal experiments is given by the","options":["Patent Office","ICAR only","IAEC under CPCSEA","state police"],"answer":2,"why":"Each institute has its own IAEC."},
+    ],
+    theory: [
+      {"marks":2,"q":"State the 3Rs and give one example of each.","points":["Replacement means using cell culture or computer models instead of animals","reduction means using fewer animals by good design","refinement means lessening pain and distress","example is using reconstructed human skin for irritation tests"],"more":{"what":"Principles of humane research","where":"Ethics and toxicity testing","how":"Proposed by Russell and Burch in 1959","real":"Cosmetics testing without animals"}},
+      {"marks":5,"q":"Describe the production of a viral vaccine in cell culture, taking FMD as an example.","points":["Working cell bank of BHK-21 thawed and expanded in suspension","infected at set multiplicity of infection","harvest at cytopathic effect","clarify and purify","inactivate with BEI","add adjuvant","potency and sterility tests","serotypes O, A, Asia 1 must match field strains"],"more":{"what":"Making a vaccine in cultured cells","where":"Veterinary vaccine plants","how":"Grow cells, infect, harvest, inactivate, formulate","real":"FMD control in cattle in India"}},
+      {"marks":5,"q":"Explain why CHO cells are widely used to make monoclonal antibody drugs and outline the process.","points":["Suspension growth in serum-free medium","human-like glycosylation","safe as few human viruses grow in CHO","DHFR-deficient clones with methotrexate give gene amplification","seed train then fed-batch bioreactor for about two weeks","Protein A capture then polishing and virus removal"],"more":{"what":"Large-scale protein production","where":"Biopharma factories","how":"Transfect, select, expand, produce, purify","real":"Trastuzumab and erythropoietin"}},
+      {"marks":5,"q":"Describe the steps of tissue engineering using cells, scaffold and signals, with skin or cartilage as an example.","points":["Collect and expand cells","make porous biodegradable scaffold of collagen or PLGA","seed the scaffold","culture in a bioreactor with growth factors and mechanical stress","implant as the scaffold degrades","autologous cells avoid rejection"],"more":{"what":"Growing new tissue in the lab","where":"Tissue banks and hospitals","how":"Scaffold, seed, culture, implant","real":"Cultured skin for burns and chondrocyte implantation for knee"}},
+      {"marks":10,"q":"Describe how cell culture is used for toxicity testing and drug screening, explaining the MTT assay and the calculation of viability and IC50.","points":["Cells in 96-well plates","dose range with controls","incubate 24 to 72 hours","MTT reduced to purple formazan, read near 570 nm","viability = A treated / A control x 100","plot dose against viability to get IC50","NCI-60 and high-throughput screening","alternatives such as reconstructed epidermis, spheroids and organ-on-chip"],"more":{"what":"Using cells instead of animals to test chemicals","where":"Toxicology and cancer drug labs","how":"Seed, dose, incubate, add reagent, read, analyse","real":"Cosmetic safety tests and anticancer drug discovery"}},
+      {"marks":10,"q":"Discuss the ethics, regulation and patenting of animal biotechnology in India.","points":["PCA Act 1960 and CPCSEA formed in 1964","1998 Rules require registration and IAEC approval","3Rs and Five Freedoms","biosafety by IBSC, RCGM and GEAC and BSL-1 to 4","oncomouse patent in the USA 1988","Indian Patents Act Section 3(j) excludes animals","cell lines and microbes may be patented"],"more":{"what":"Rules that govern animal use and animal inventions","where":"Institutes, animal houses and patent offices","how":"Protocol, IAEC review, CPCSEA inspection, biosafety approval","real":"Research institute approving a mouse study"}},
+    ],
+  },
+};
