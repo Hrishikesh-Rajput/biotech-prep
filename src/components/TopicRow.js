@@ -12,11 +12,11 @@ export default function TopicRow({ topic, onPress, subtitle, number, opened }) {
     <TouchableOpacity onPress={onPress}
       style={[card(colors), { flexDirection: 'row', alignItems: 'center', marginBottom: 10 }, exam && { borderColor: colors.primary }]}>
       {number !== undefined && (
-        <View style={{ width: 32, height: 32, borderRadius: 16, marginRight: 12, alignItems: 'center', justifyContent: 'center',
+        <View style={{ width: 34, height: 34, borderRadius: 6, marginRight: 12, borderWidth: 1, borderColor: colors.primary, alignItems: 'center', justifyContent: 'center',
           backgroundColor: opened ? colors.primary : colors.accent }}>
           {opened
             ? <Icon name="check" size={18} color={colors.onPrimary} />
-            : <Text allowFontScaling={false} style={{ color: colors.primary, fontWeight: '800' }}>{exam ? '✎' : number}</Text>}
+            : <Text allowFontScaling={false} style={{ color: colors.primary, fontWeight: '800', fontFamily: colors.mono, fontSize: 13 }}>{exam ? '✎' : String(number).padStart(2, '0')}</Text>}
         </View>
       )}
       <View style={{ flex: 1 }}>

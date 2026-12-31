@@ -1,16 +1,18 @@
 import React, { createContext, useContext, useEffect, useState } from 'react';
-import { useColorScheme } from 'react-native';
+import { useColorScheme, Platform } from 'react-native';
 import { loadJSON, saveJSON } from './storage';
 
-const light = { bg: '#F6F8FA', card: '#FFFFFF', text: '#14202B', sub: '#5B6B7A', primary: '#0E9F6E', onPrimary: '#FFFFFF', border: '#E1E7EC', accent: '#E8F7F0' };
-const dark = { bg: '#0F1720', card: '#18222D', text: '#E8EEF3', sub: '#9AA9B8', primary: '#34D399', onPrimary: '#06281C', border: '#25323F', accent: '#12332A' };
+// Research-console look: deep ink background, cyan signal colour, thin borders and a monospace font for labels.
+export const MONO = Platform.select({ ios: 'Menlo', android: 'monospace', default: 'ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' });
+const light = { bg: '#EEF3F8', card: '#FFFFFF', text: '#0A1A2B', sub: '#556A82', primary: '#0E7490', onPrimary: '#FFFFFF', border: '#CBD8E5', accent: '#E0F2F7', glow: '#0891B2', mono: MONO };
+const dark = { bg: '#060B14', card: '#0C1523', text: '#E4F0FF', sub: '#7C90AB', primary: '#22D3EE', onPrimary: '#021419', border: '#1B2B42', accent: '#0A2633', glow: '#22D3EE', mono: MONO };
 
 const Ctx = createContext();
 
 export function ThemeProvider({ children }) {
   const system = useColorScheme();
-  const [settings, setSettings] = useState({ mode: 'system', fontScale: 1 });
-  useEffect(() => { loadJSON('settings', { mode: 'system', fontScale: 1 }).then(setSettings); }, []);
+  const [settings, setSettings] = useState({ mode: 'dark', fontScale: 1 });
+  useEffect(() => { loadJSON('settings', { mode: 'dark', fontScale: 1 }).then(setSettings); }, []);
   const update = (patch) => {
     const next = { ...settings, ...patch };
     setSettings(next);

@@ -3,13 +3,17 @@ import { View, Text } from 'react-native';
 import { useTheme } from '../theme';
 import { GlossaryText } from './GlossaryText';
 
-export function Section({ emoji, title, children }) {
+export function Section({ title, children }) {
   const { colors, settings } = useTheme();
   return (
     <View style={{ marginTop: 24 }}>
-      <Text style={{ fontSize: 19 * settings.fontScale, fontWeight: '800', color: colors.text, marginBottom: 10 }}>
-        {emoji} {title}
-      </Text>
+      <View style={{ flexDirection: 'row', alignItems: 'center', marginBottom: 10 }}>
+        <View style={{ width: 8, height: 8, backgroundColor: colors.primary, marginRight: 9 }} />
+        <Text style={{ fontSize: 15 * settings.fontScale, fontWeight: '800', color: colors.text, fontFamily: colors.mono, letterSpacing: 1.2 }}>
+          {String(title).toUpperCase()}
+        </Text>
+        <View style={{ flex: 1, height: 1, backgroundColor: colors.border, marginLeft: 10 }} />
+      </View>
       {children}
     </View>
   );

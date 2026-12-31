@@ -30,9 +30,9 @@ export default function SubjectScreen({ route, navigation }) {
               style={[card(colors), { marginBottom: 10 }, isOpen && { borderColor: subject.color }]}>
               <View style={{ flexDirection: 'row', alignItems: 'center' }}>
                 <View style={{ flex: 1 }}>
-                  <Text style={{ color: colors.primary, fontWeight: '800', fontSize: 12 * fs, letterSpacing: 1 }}>UNIT {i + 1}</Text>
+                  <Text style={{ color: colors.primary, fontWeight: '800', fontSize: 11.5 * fs, letterSpacing: 1.5, fontFamily: colors.mono }}>UNIT {String(i + 1).padStart(2, '0')}</Text>
                   <Text style={{ color: colors.text, fontWeight: '800', fontSize: 16 * fs, marginTop: 2 }}>{c.title}</Text>
-                  <Text style={{ color: colors.sub, fontSize: 12.5 * fs, marginTop: 3 }}>
+                  <Text style={{ color: colors.sub, fontSize: 12 * fs, marginTop: 3, fontFamily: colors.mono }}>
                     {lessons.length ? `${plural(lessons.length, 'topic')} · ${done} opened` : 'Coming soon'}
                   </Text>
                 </View>

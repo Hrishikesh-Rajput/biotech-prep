@@ -29,12 +29,17 @@ function Root() {
   return (
     <NavigationContainer theme={navTheme}>
       <StatusBar style={isDark ? 'light' : 'dark'} />
-      <Stack.Navigator>
+      <Stack.Navigator screenOptions={{
+        headerStyle: { backgroundColor: colors.bg },
+        headerShadowVisible: false,
+        headerTintColor: colors.text,
+        headerTitleStyle: { fontFamily: colors.mono, fontWeight: '700', fontSize: 15, color: colors.text },
+      }}>
         <Stack.Screen
           name="Home"
           component={HomeScreen}
           options={({ navigation }) => ({
-            title: 'Biotech Notes',
+            title: 'BIOTECH//NOTES',
             headerRight: () => (
               <View style={{ flexDirection: 'row', gap: 18 }}>
                 {HOME_ICONS.map(([icon, screen]) => (
